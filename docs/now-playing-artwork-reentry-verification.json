@@ -1,0 +1,1553 @@
+{
+  "scope": "iOS Simulator debug UI position trace; not physical-device playback or release FPS measurement",
+  "passes": [
+    {
+      "queue": false,
+      "closing_route_active_on_tap": true,
+      "observed_frames": 62,
+      "hero_flights": 0,
+      "max_relative_art_top_error_pt": 1.4210854715202004e-14,
+      "first_page_top_pt": 935.5511078394949
+    },
+    {
+      "queue": false,
+      "closing_route_active_on_tap": true,
+      "observed_frames": 63,
+      "hero_flights": 0,
+      "max_relative_art_top_error_pt": 1.4210854715202004e-14,
+      "first_page_top_pt": 935.5511078394949
+    },
+    {
+      "queue": true,
+      "closing_route_active_on_tap": true,
+      "observed_frames": 63,
+      "hero_flights": 0,
+      "max_relative_art_top_error_pt": 1.4210854715202004e-14,
+      "first_page_top_pt": 935.5511078394949
+    }
+  ],
+  "raw_records": [
+    {
+      "queue": false,
+      "closingRouteActiveOnTap": true,
+      "frames": [
+        {
+          "ms": 63.85,
+          "pageTop": 935.5511078394949,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 86.509,
+          "pageTop": 922.4313238525391,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 102.404,
+          "pageTop": 903.9262037666142,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 117.983,
+          "pageTop": 880.5011598999798,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 134.426,
+          "pageTop": 849.9979885332286,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 151.439,
+          "pageTop": 811.4971576593816,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 169.586,
+          "pageTop": 762.0256014347077,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 184.842,
+          "pageTop": 700.5761551010609,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 203.746,
+          "pageTop": 618.8940275871754,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 219.408,
+          "pageTop": 522.075996016264,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 236.341,
+          "pageTop": 418.1807098388672,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 253.817,
+          "pageTop": 322.03724020957947,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 268.738,
+          "pageTop": 241.50571684837345,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.47999999999999,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 287.642,
+          "pageTop": 179.17622517421842,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 298.936,
+          "pageTop": 129.4391836757958,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 316.234,
+          "pageTop": 91.19833111763,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 332.459,
+          "pageTop": 62.92953944802282,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 349.539,
+          "pageTop": 41.69339741349227,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.47999999999999,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 365.94,
+          "pageTop": 25.413710559457545,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 382.584,
+          "pageTop": 13.992298941593617,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 400.785,
+          "pageTop": 6.322580296546221,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 415.921,
+          "pageTop": 1.7365655387937853,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 432.181,
+          "pageTop": 0.04168663620944546,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 461.481,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 480.461,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 497.579,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 514.448,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 531.321,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 547.94,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 564.743,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 581.426,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 598.097,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 615.271,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 631.647,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 648.776,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 665.05,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 681.862,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 698.5,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 715.314,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 731.84,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 748.406,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 764.594,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 781.662,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 797.876,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 814.79,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 831.385,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 848.358,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 864.711,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 881.498,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 898.363,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 915.217,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 932.26,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 948.892,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 965.452,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 982.098,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 998.913,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1015.04,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1030.964,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1047.659,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1064.137,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1080.967,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1097.728,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        }
+      ]
+    },
+    {
+      "queue": false,
+      "closingRouteActiveOnTap": true,
+      "frames": [
+        {
+          "ms": 68.988,
+          "pageTop": 935.5511078394949,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 81.065,
+          "pageTop": 922.4313238525391,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 98.61,
+          "pageTop": 903.9262037666142,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 113.091,
+          "pageTop": 880.5011598999798,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 128.717,
+          "pageTop": 849.9979885332286,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 149.156,
+          "pageTop": 811.4971576593816,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 162.134,
+          "pageTop": 762.0256014347077,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 179.424,
+          "pageTop": 700.5761551010609,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 197.366,
+          "pageTop": 618.8940275871754,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 213.682,
+          "pageTop": 522.075996016264,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 230.891,
+          "pageTop": 418.1807098388672,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 247.23,
+          "pageTop": 322.03724020957947,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 263.255,
+          "pageTop": 241.50571684837345,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.47999999999999,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 277.668,
+          "pageTop": 179.17622517421842,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 296.827,
+          "pageTop": 129.4391836757958,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 311.115,
+          "pageTop": 91.19833111763,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 326.471,
+          "pageTop": 62.92953944802282,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 343.932,
+          "pageTop": 41.69339741349227,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.47999999999999,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 362.093,
+          "pageTop": 25.413710559457545,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 377.765,
+          "pageTop": 13.992298941593617,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 393.534,
+          "pageTop": 6.322580296546221,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 409.527,
+          "pageTop": 1.7365655387937853,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 426.451,
+          "pageTop": 0.04168663620944546,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 445.202,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 458.649,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 475.389,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 492.067,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 508.809,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 525.661,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 542.759,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 558.879,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 575.182,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 591.901,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 608.726,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 625.248,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 642.119,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 658.545,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 676.273,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 698.246,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 709.116,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 725.59,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 742.18,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 758.937,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 775.816,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 792.235,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 808.919,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 825.992,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 842.429,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 859.072,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 875.694,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 892.338,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 909.069,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 926.193,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 942.727,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 959.938,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 975.786,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 992.204,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1009.178,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1025.583,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1042.447,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1059.647,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1075.732,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1092.953,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        }
+      ]
+    },
+    {
+      "queue": true,
+      "closingRouteActiveOnTap": true,
+      "frames": [
+        {
+          "ms": 48.874,
+          "pageTop": 935.5511078394949,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 72.896,
+          "pageTop": 922.4313238525391,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 89.78,
+          "pageTop": 903.9262037666142,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 106.001,
+          "pageTop": 880.5011598999798,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 124.662,
+          "pageTop": 849.9979885332286,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 140.088,
+          "pageTop": 811.4971576593816,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 157.047,
+          "pageTop": 762.0256014347077,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 174.772,
+          "pageTop": 700.5761551010609,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 195.393,
+          "pageTop": 618.8940275871754,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 207.504,
+          "pageTop": 522.075996016264,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 224.525,
+          "pageTop": 418.1807098388672,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 239.932,
+          "pageTop": 322.03724020957947,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 264.148,
+          "pageTop": 241.50571684837345,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.47999999999999,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 280.999,
+          "pageTop": 179.17622517421842,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 310.602,
+          "pageTop": 129.4391836757958,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48000000000002,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 321.192,
+          "pageTop": 62.92953944802282,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 337.975,
+          "pageTop": 41.69339741349227,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.47999999999999,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 354.815,
+          "pageTop": 25.413710559457545,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 371.839,
+          "pageTop": 13.992298941593617,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 388.518,
+          "pageTop": 6.322580296546221,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 404.058,
+          "pageTop": 1.7365655387937853,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 420.694,
+          "pageTop": 0.04168663620944546,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 440.907,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 452.618,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 469.479,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 486.092,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 503.22,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 519.931,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 536.398,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 552.857,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 569.773,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 586.1,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 602.7,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 619.576,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 636.044,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 653.175,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 669.572,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 686.31,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 702.762,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 719.521,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 735.942,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 752.678,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 769.43,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 786.36,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 802.78,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 819.449,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 836.473,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 852.985,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 869.692,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 886.254,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 903.202,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 920.327,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 936.274,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 953.121,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 969.629,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 986.369,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1002.941,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1019.74,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1036.17,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1053.375,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1069.41,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1086.132,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        },
+        {
+          "ms": 1102.771,
+          "pageTop": 0.0,
+          "artPresent": true,
+          "heroFlights": 0,
+          "relativeArtTop": 76.48,
+          "expectedArtTop": 76.48
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "c68e48cb0599c7270115779492af64d2f4f4252c370aa898e49abb9ab7ec86ef",
+  "versionName": "1.0.146",
+  "versionCode": 150,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "rootCause": "Missing data child in an optional MP4 freeform tag incorrectly aborted the entire tag read",
+  "scan": {
+    "files": 616,
+    "failuresBefore": 46,
+    "failuresAfter": 0,
+    "emptyCoreTagsAfter": 0
+  },
+  "nativeVerification": {
+    "emulator": "Google API37 ARM64",
+    "priorReleaseFailedRealFiles": 3,
+    "updatedReleaseRecoveredExistingFiles": 3,
+    "existingLibraryCountPreserved": 9,
+    "freshFolderImportedCorrectly": 3,
+    "finalLibraryCount": 12,
+    "userOriginalsWritten": false
+  },
+  "flutterTestsPassed": 300,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesAndDexUnchanged": true,
+  "userOriginals": [
+    {
+      "group": "provided",
+      "file": "01.m4a",
+      "sha256": "cbc76b0509742275d7412cc7d0b4f675436292a0b1927ec7057939b50a8f2dc4",
+      "unchanged": true
+    },
+    {
+      "group": "provided",
+      "file": "02.m4a",
+      "sha256": "481882541ee6c0da4ffb38e0d7b9d3317d19c295975b4623bf066b8eb305a3b3",
+      "unchanged": true
+    },
+    {
+      "group": "provided",
+      "file": "03.m4a",
+      "sha256": "9968426cb91ff734a84ea5aa7aeba66440b6256cec806b172c9c2b8d6a3605f0",
+      "unchanged": true
+    },
+    {
+      "group": "provided",
+      "file": "04.m4a",
+      "sha256": "b5e25b6977c2c6727497abe45e518a99cadbbf7ec7ee2ce728856350ef5ae5a2",
+      "unchanged": true
+    },
+    {
+      "group": "provided",
+      "file": "05.m4a",
+      "sha256": "de3be7c5440f12fab7c9b522be9bd99fb9669980b750192c320877da8be1a00d",
+      "unchanged": true
+    },
+    {
+      "group": "provided",
+      "file": "06.m4a",
+      "sha256": "cba3d93c47869fa7427bdf565c5344a5a63b96235e486946e0a84a93361f48c4",
+      "unchanged": true
+    },
+    {
+      "group": "problem",
+      "file": "01.m4a",
+      "sha256": "dfc79c147df08f7c90b271b6bb5240f2bddecbba5aabeb98764761fb3eef433c",
+      "unchanged": true
+    },
+    {
+      "group": "problem",
+      "file": "02.m4a",
+      "sha256": "94da6dd5040d39413126b5c6fb8bfafba538b9c8979cc47115a78f0f267f9178",
+      "unchanged": true
+    },
+    {
+      "group": "problem",
+      "file": "03.m4a",
+      "sha256": "198dbe88df255a0e09afc9327ca85db0e24f2818eb002c0038969eb7e0b4b24b",
+      "unchanged": true
+    }
+  ],
+  "tagSaveCodeAndDocumentAccessUnchanged": true,
+  "limitations": [
+    "Android API37 ARM64 emulator for native import tests",
+    "User originals read only; emulator imports used copies",
+    "No physical-phone listening test or iOS rebuild"
+  ]
+}

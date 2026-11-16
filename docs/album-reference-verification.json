@@ -1,0 +1,65 @@
+{
+  "version": "1.0.82+86",
+  "reference": "user attached full-cover album screen",
+  "platform": "iOS Simulator iPhone 18 Pro Max",
+  "geometry": {
+    "echo": {
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "titleTop": 458.0,
+      "playTop": 552.0
+    },
+    "beautiful": {
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "titleTop": 458.0,
+      "playTop": 553.0
+    }
+  },
+  "full_cover_source_visible": true,
+  "expanded_header_transparent": true,
+  "cover_background_continues_through_header_and_list": true,
+  "unit_tests_passed": 148,
+  "ios_ui_test_passed": true,
+  "preserved": "album genre/year/date/count/time/copyright and expansion, Now Playing, library, lyrics, audio engine",
+  "baseline_source_files_changed": [
+    "sonora/README.md",
+    "sonora/lib/ui/album_detail.dart",
+    "sonora/pubspec.yaml",
+    "sonora/test/album_detail_test.dart"
+  ],
+  "physical_device_audio_or_fps_test": false,
+  "preview": [
+    "sonora-ios-album-reference-beautiful.png",
+    "sonora-ios-album-reference-echo.png"
+  ],
+  "notes": "Real embedded artwork. Temporary UI fixture metadata and fake paused player; no user audio or reference-only copyright injected into production."
+}

@@ -1,0 +1,36 @@
+{
+  "fileLoadingBackend": "original Musicolet initialization + transplanted observer/dirty/scheduling methods + original bq and IncludedFoldersActivity; Sonora display destination only",
+  "inputHashes": {
+    "Musicolet.apk": "8c2e559d06cd59def64260b59867071f3344cd99ce15fe41ab2de2a36b0ef210"
+  },
+  "rebuiltSonoraHash": "2f4495818c0aea9ae22af7e33e147394b0c1a67472e6bba35e8bc7c31bef6361",
+  "tagReadBackend": "unmodified original AudioFileIO.read/getFirst/getFirstArtwork; original Tag2Activity.q reads editor tags; original URI resolver; Flutter value serialization only",
+  "readOpenAdapters": [],
+  "tagSaveBackend": "unmodified original Tag2Activity.u controller: field edits, writeAs, file helper, SAF wait, native DB and playlists; no custom Kotlin writer",
+  "basePackage": "in.krosbits.musicolet",
+  "applicationId": "dev.sonora.sonora",
+  "versionName": "1.0.146",
+  "versionCode": 150,
+  "minSdk": 24,
+  "targetSdk": 28,
+  "applicationLabel": "Sonora",
+  "setupCompletionToastRemoved": true,
+  "permissionDecisionLogicUnchanged": true,
+  "permissionDeclarationsUnchanged": true,
+  "permissionMethodsUnchanged": {
+    "givePermissionClick": "bf03d56713906011f3f7fedc6e6f232f1382156c0337885598186a0785ea1855",
+    "onCreate": "1b71772eeb53c2defd9fa6bd499bd0edb06622b965f1478eb01f32ef0cd0e249"
+  },
+  "sonoraClassesTransferred": 1671,
+  "resourceIdsRemapped": 121,
+  "originalResourceIdsPreserved": true,
+  "runtimeAssetsUnmodified": true,
+  "changedBaseMethods": [
+    "MusicActivity.t (non-permission UI entry)",
+    "MyApplication.onCreate (defer original initialization until original folder Save)",
+    "MyApplication.b (final old-player destination only)",
+    "MusicActivity.onRequestPermissionsResult (completion toast only; grant/denial logic unchanged)"
+  ],
+  "sonoraClassesModified": "resource ID constants; UI/source adapters only; Android tag edits launch original Tag2Activity; no custom saveMusicoletTags endpoint",
+  "unsupported": "Android below API24 (Flutter runtime requirement)"
+}

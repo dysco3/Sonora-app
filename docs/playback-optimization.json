@@ -1,0 +1,369 @@
+{
+  "apk_version": "1.0.43+45",
+  "apk_sha256": "e9b468ca32cacf7227ac3fe04c0abbe4c296c0d0359346f2d56a6c872f204b76",
+  "device": "Android API 37 ARM64 emulator",
+  "source": "Original ALAC 96000 Hz 16-bit stereo; no transcoding",
+  "monitored_seconds": 671.191,
+  "position_samples": 336,
+  "full_wraps": 3,
+  "state_values": [
+    3
+  ],
+  "pids": [
+    "19684"
+  ],
+  "initial_underrun_frames": 0,
+  "maximum_underrun_frames": 0,
+  "output_samples": [
+    {
+      "elapsed": 0.0,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0005C710   8720    8720 A         0        0      false        false  180.84 t"
+    },
+    {
+      "elapsed": 10.011,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00147410   8720    8720 A         0        0      false        false  179.50 t"
+    },
+    {
+      "elapsed": 20.023,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00232110   8720    8720 A         0        0      false        false  179.82 t"
+    },
+    {
+      "elapsed": 30.041,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0031CE10   8720    8720 A         0        0      false        false  180.12 t"
+    },
+    {
+      "elapsed": 40.054,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00407B10   8720    8720 A         0        0      false        false  180.73 t"
+    },
+    {
+      "elapsed": 50.077,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 004F2810   8720    8720 A         0        0      false        false  181.04 t"
+    },
+    {
+      "elapsed": 60.092,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 005DD510   8720    8320 A         0        0      false        false  176.66 t"
+    },
+    {
+      "elapsed": 70.108,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 006C8210   8720    8448 A         0        0      false        false  178.33 t"
+    },
+    {
+      "elapsed": 80.124,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 007B2690   8720    8720 A         0        0      false        false  181.08 t"
+    },
+    {
+      "elapsed": 90.136,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0089D390   8720    8720 A         0        0      false        false  181.16 t"
+    },
+    {
+      "elapsed": 100.156,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00988090   8720    8720 A         0        0      false        false  180.54 t"
+    },
+    {
+      "elapsed": 110.168,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00A72D90   8720    8720 A         0        0      false        false  179.97 t"
+    },
+    {
+      "elapsed": 120.18,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00B5D210   8720    8720 A         0        0      false        false  180.24 t"
+    },
+    {
+      "elapsed": 130.2,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00C48790   8720    7552 A         0        0      false        false  169.08 t"
+    },
+    {
+      "elapsed": 140.214,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00D32C10   8720    8720 A         0        0      false        false  181.06 t"
+    },
+    {
+      "elapsed": 150.226,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00E1D910   8720    8720 A         0        0      false        false  180.92 t"
+    },
+    {
+      "elapsed": 160.239,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00F08610   8720    8720 A         0        0      false        false  181.11 t"
+    },
+    {
+      "elapsed": 170.257,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 00FF3310   8720    8720 A         0        0      false        false  180.86 t"
+    },
+    {
+      "elapsed": 180.267,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 010DD790   8720    8720 A         0        0      false        false  180.26 t"
+    },
+    {
+      "elapsed": 190.284,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 011C8490   8720    8720 A         0        0      false        false  180.60 t"
+    },
+    {
+      "elapsed": 200.3,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 012B3190   8720    8720 A         0        0      false        false  181.03 t"
+    },
+    {
+      "elapsed": 210.314,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0139DE90   8720    8720 A         0        0      false        false  180.86 t"
+    },
+    {
+      "elapsed": 220.333,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01488B90   8720    8720 A         0        0      false        false  180.93 t"
+    },
+    {
+      "elapsed": 230.358,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01573890   8720    8720 A         0        0      false        false  181.06 t"
+    },
+    {
+      "elapsed": 240.376,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0165E590   8720    8720 A         0        0      false        false  180.99 t"
+    },
+    {
+      "elapsed": 250.392,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01749290   8720    7680 A         0        0      false        false  170.24 t"
+    },
+    {
+      "elapsed": 260.412,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01833F90   8720    7808 A         0        0      false        false  171.75 t"
+    },
+    {
+      "elapsed": 270.421,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0191E410   8720    8720 A         0        0      false        false  180.70 t"
+    },
+    {
+      "elapsed": 280.435,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01A09110   8720    8720 A         0        0      false        false  180.77 t"
+    },
+    {
+      "elapsed": 290.452,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01AF3E10   8720    8720 A         0        0      false        false  180.90 t"
+    },
+    {
+      "elapsed": 300.472,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01BDEB10   8720    8720 A         0        0      false        false  180.64 t"
+    },
+    {
+      "elapsed": 310.484,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01CC9810   8720    8704 A         0        0      false        false  180.44 t"
+    },
+    {
+      "elapsed": 320.504,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01DB4510   8720    8720 A         0        0      false        false  180.83 t"
+    },
+    {
+      "elapsed": 330.521,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01E9F210   8720    8720 A         0        0      false        false  180.87 t"
+    },
+    {
+      "elapsed": 340.544,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 01F89F10   8720    8720 A         0        0      false        false  181.08 t"
+    },
+    {
+      "elapsed": 350.568,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02075490   8720    8720 A         0        0      false        false  181.17 t"
+    },
+    {
+      "elapsed": 360.589,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02160190   8720    8720 A         0        0      false        false  180.68 t"
+    },
+    {
+      "elapsed": 370.612,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0224AE90   8720    7296 A         0        0      false        false  166.37 t"
+    },
+    {
+      "elapsed": 380.641,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02335B90   8720    8720 A         0        0      false        false  181.03 t"
+    },
+    {
+      "elapsed": 390.656,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02420890   8720    8720 A         0        0      false        false  180.59 t"
+    },
+    {
+      "elapsed": 400.677,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0250BE10   8720    7424 A         0        0      false        false  167.47 t"
+    },
+    {
+      "elapsed": 410.697,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 025F6290   8720    8720 A         0        0      false        false  180.79 t"
+    },
+    {
+      "elapsed": 420.715,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 026E1810   8720    7680 A         0        0      false        false  170.09 t"
+    },
+    {
+      "elapsed": 430.734,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 027CC510   8720    7808 A         0        0      false        false  171.64 t"
+    },
+    {
+      "elapsed": 440.75,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 028B6990   8720    8192 A         0        0      false        false  175.07 t"
+    },
+    {
+      "elapsed": 450.772,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 029A1F10   8720    8064 A         0        0      false        false  174.19 t"
+    },
+    {
+      "elapsed": 460.792,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02A8CC10   8720    8192 A         0        0      false        false  175.27 t"
+    },
+    {
+      "elapsed": 470.81,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02B77910   8720    8720 A         0        0      false        false  181.09 t"
+    },
+    {
+      "elapsed": 480.831,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02C62610   8720    8720 A         0        0      false        false  180.64 t"
+    },
+    {
+      "elapsed": 490.855,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02D4D310   8720    8720 A         0        0      false        false  181.03 t"
+    },
+    {
+      "elapsed": 500.873,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02E38010   8720    8720 A         0        0      false        false  179.91 t"
+    },
+    {
+      "elapsed": 510.89,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 02F22D10   8720    8720 A         0        0      false        false  180.91 t"
+    },
+    {
+      "elapsed": 520.9,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0300DA10   8720    8720 A         0        0      false        false  181.13 t"
+    },
+    {
+      "elapsed": 530.916,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 030F7E90   8720    8720 A         0        0      false        false  180.73 t"
+    },
+    {
+      "elapsed": 540.934,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 031E2B90   8720    8720 A         0        0      false        false  180.31 t"
+    },
+    {
+      "elapsed": 550.956,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 032CE110   8720    7424 A         0        0      false        false  167.68 t"
+    },
+    {
+      "elapsed": 560.974,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 033B8E10   8720    8720 A         0        0      false        false  180.49 t"
+    },
+    {
+      "elapsed": 570.992,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 034A3B10   8720    7680 A         0        0      false        false  170.32 t"
+    },
+    {
+      "elapsed": 581.014,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0358DF90   8720    8720 A         0        0      false        false  180.93 t"
+    },
+    {
+      "elapsed": 591.032,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03679D90   8720    7680 A         0        0      false        false  169.70 t"
+    },
+    {
+      "elapsed": 601.053,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03764210   8720    8064 A         0        0      false        false  174.28 t"
+    },
+    {
+      "elapsed": 611.074,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 0384EF10   8720    8192 A         0        0      false        false  175.63 t"
+    },
+    {
+      "elapsed": 621.093,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03939390   8720    8720 A         0        0      false        false  180.71 t"
+    },
+    {
+      "elapsed": 631.114,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03A24910   8720    8720 A         0        0      false        false  180.11 t"
+    },
+    {
+      "elapsed": 641.134,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03B0F610   8720    8720 A         0        0      false        false  180.98 t"
+    },
+    {
+      "elapsed": 651.154,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03BFA310   8720    8720 A         0        0      false        false  181.00 t"
+    },
+    {
+      "elapsed": 661.168,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03CE5010   8720    8720 A         0        0      false        false  180.90 t"
+    },
+    {
+      "elapsed": 671.191,
+      "underrun_frames": 0,
+      "track": "83    yes   19684/  10234     249      43 A  0x000 00000001 00000003  96000 1  3   1  0   -33     0     0     0          -33      false 03DD0590   8720    8704 A         0        0      false        false  180.99 t"
+    }
+  ],
+  "integration_80sec_events": {
+    "decoder": 424,
+    "service": 80,
+    "reduction_percent": 81.13
+  },
+  "limitations": [
+    "Emulator only; no physical phone or speaker measurement.",
+    "A clean repeat run cannot prove elimination of rare or device-specific underruns.",
+    "Previous v42 had playback-capture overhead; no controlled device performance comparison."
+  ]
+}

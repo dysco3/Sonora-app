@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "88a4306b338c9e650b6f1c0f6dd2008a051106da64de6cfb1fcabfea8fda8c7f",
+  "versionName": "1.0.150",
+  "versionCode": 151,
+  "nextPublicVersion": "1.0.151",
+  "nextBuildNumber": 152,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "changes": [
+    "Paint mini player above bottom navigation in library and album detail",
+    "Keep card fade while dragging over the tabs",
+    "Set mobile card-to-navigation gap to -3 logical pixels; keep side margins and red progress bar"
+  ],
+  "flutterTestsPassed": 301,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "tagAndPlaybackCodeUnchanged": true,
+  "actualIOSSimulator": {
+    "actualIOSSimulator": true,
+    "device": "4C468660-4B12-4007-818C-5AE8F88B2237",
+    "runtime": "iOS 27.0",
+    "nativeScreenshotCaptured": true,
+    "previewData": true,
+    "metrics": {
+      "platform": "iOS",
+      "width": 1320.0,
+      "height": 2868.0,
+      "scale": 3.0,
+      "progress": 0.3964757709251101
+    },
+    "productionFilesUnchanged": true,
+    "changedFiles": [],
+    "gapLogicalPixels": -3,
+    "priorGapLogicalPixels": -1,
+    "verticalShiftLogicalPixels": 2
+  },
+  "limitations": [
+    "iOS screenshot uses preview data with fixed 1:30 position, not an audio-output test",
+    "Android ARM64 release build; no physical-device validation",
+    "No distribution IPA generated"
+  ]
+}

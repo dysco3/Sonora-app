@@ -1,0 +1,444 @@
+{
+  "version": "1.0.88+92",
+  "cause": "separately clipped header/list backgrounds create a full-width seam below album controls",
+  "fix": "one full-canvas scrolling edge field and clamped gradient; sharp cover keeps the same gradient coordinates",
+  "full_tests": 148,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "audio_engine_unchanged": true,
+  "physical_audio_or_fps_test": false,
+  "android_ui_test": "passed",
+  "android_scroll_measurements": [
+    {
+      "album": "echo",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "echo",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "echo",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "ocean",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "ocean",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "ocean",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    }
+  ],
+  "android_collapsed_material": [
+    {
+      "album": "echo",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "beautiful",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "ocean",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    }
+  ],
+  "android_initial_geometry": [
+    {
+      "album": "echo",
+      "imageRegion": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 578.4761904761905,
+      "titleTop": 398.4761904761905,
+      "playTop": 498.4761904761905
+    },
+    {
+      "album": "beautiful",
+      "imageRegion": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 578.4761904761905,
+      "titleTop": 396.4761904761905,
+      "playTop": 498.4761904761905
+    },
+    {
+      "album": "ocean",
+      "imageRegion": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 608.4761904761905,
+      "titleTop": 397.4761904761905,
+      "playTop": 528.4761904761905
+    }
+  ],
+  "ios_ui_test": "passed",
+  "ios_scroll_measurements": [
+    {
+      "album": "echo",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "echo",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "echo",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "ocean",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "ocean",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "ocean",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    }
+  ],
+  "ios_collapsed_material": [
+    {
+      "album": "echo",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "beautiful",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "ocean",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    }
+  ],
+  "ios_initial_geometry": [
+    {
+      "album": "echo",
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 638.0,
+      "titleTop": 458.0,
+      "playTop": 558.0
+    },
+    {
+      "album": "beautiful",
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 639.0,
+      "titleTop": 458.0,
+      "playTop": 559.0
+    },
+    {
+      "album": "ocean",
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 668.0,
+      "titleTop": 457.0,
+      "playTop": 588.0
+    }
+  ],
+  "boundary_pixel_checks": {
+    "android": [
+      {
+        "album": "echo",
+        "boundary_pixel_row": 1098,
+        "mean_adjacent_row_rgb_deltas": [
+          0.0054869684499314125,
+          0.012002743484224965,
+          0.008573388203017833,
+          0.009602194787379973,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximum": 0.012002743484224965
+      },
+      {
+        "album": "beautiful",
+        "boundary_pixel_row": 1098,
+        "mean_adjacent_row_rgb_deltas": [
+          0.3333333333333333,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximum": 0.6666666666666666
+      },
+      {
+        "album": "ocean",
+        "boundary_pixel_row": 1177,
+        "mean_adjacent_row_rgb_deltas": [
+          0.03463648834019204,
+          0.08367626886145405,
+          0.032578875171467764,
+          0.11282578875171467,
+          0.0003429355281207133,
+          0.0006858710562414266,
+          0.0003429355281207133,
+          0.0006858710562414266,
+          0.0
+        ],
+        "maximum": 0.11282578875171467
+      }
+    ],
+    "ios": [
+      {
+        "album": "echo",
+        "boundary_pixel_row": 1434,
+        "mean_adjacent_row_rgb_deltas": [
+          1.9901795735129069,
+          1.9755892255892256,
+          1.9674523007856342,
+          1.9828843995510663,
+          1.9929854096520763,
+          1.9955106621773289,
+          1.9980359147025815,
+          1.995791245791246,
+          1.994388327721661
+        ],
+        "maximum": 1.9980359147025815
+      },
+      {
+        "album": "beautiful",
+        "boundary_pixel_row": 1437,
+        "mean_adjacent_row_rgb_deltas": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "maximum": 2.0
+      },
+      {
+        "album": "ocean",
+        "boundary_pixel_row": 1524,
+        "mean_adjacent_row_rgb_deltas": [
+          1.9952300785634118,
+          1.9966329966329965,
+          1.994949494949495,
+          1.9924242424242424,
+          1.994949494949495,
+          1.9977553310886644,
+          1.9966329966329965,
+          1.994388327721661,
+          1.9932659932659933
+        ],
+        "maximum": 1.9977553310886644
+      }
+    ],
+    "user_video": {
+      "frame_seconds": 3,
+      "boundary_pixel_row": 1610,
+      "mean_adjacent_row_rgb_delta": 77.77194787379973
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": "1.0.139+143",
+  "apk_sha256": "18d76859007d433200da4fd9e8b8e84bf51889869baf7aa7fd57048cdf10f928",
+  "arm64_only": true,
+  "same_signer_as_installed_test_baseline": true,
+  "native_audio_libraries_unchanged": true,
+  "compared_audio_libraries": [
+    "lib/arm64-v8a/libmediakitandroidhelper.so",
+    "lib/arm64-v8a/libmpv.so"
+  ],
+  "profile_release_binary_differences": [
+    "lib/arm64-v8a/libapp.so",
+    "lib/arm64-v8a/libdartjni.so",
+    "lib/arm64-v8a/libflutter.so"
+  ],
+  "update_install_preserves_seeded_library_settings": true,
+  "update_baseline": "139 profile (previous release APK is no longer present)",
+  "release_cold_queue_restore": {
+    "trackIds": [
+      "qa0",
+      "qa1",
+      "qa2",
+      "qa3",
+      "qa4"
+    ],
+    "shuffleOrder": [
+      2,
+      0,
+      3,
+      1,
+      4
+    ],
+    "index": 3,
+    "positionMs": 3000
+  },
+  "release_media_session": "Prepared paused QA 3; first mini-player tap starts playing",
+  "release_first_tap_observed_playing_ms": 58.24220800423063,
+  "existing_repeat_lyrics_sort_preserved": true,
+  "saved_source_prepared_on_launch": true,
+  "physical_phone": false
+}

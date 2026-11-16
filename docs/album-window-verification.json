@@ -1,0 +1,2518 @@
+{
+  "version": "1.0.89+93",
+  "cause": "only the cover Hero scales while the rest of the full-size page is revealed by a clip",
+  "fix": "translate and uniformly scale the entire page from the selected cover, using the same bounds for clipping",
+  "opening_ms": 550,
+  "closing_ms": 380,
+  "opening_curve": [
+    0.16,
+    1,
+    0.3,
+    1
+  ],
+  "full_tests": 149,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "audio_engine_unchanged": true,
+  "physical_audio_or_fps_test": false,
+  "android_ui_test": "passed",
+  "android_opening_frames": [
+    {
+      "album": "echo",
+      "frames": [
+        {
+          "ms": 273.078,
+          "top": 50.614573052287774,
+          "pageWidth": 357.4113415309361,
+          "revealWidth": 357.4113415309361,
+          "revealTop": 50.614573052287774,
+          "radius": 24.37945556640625,
+          "coverWidth": 357.4113415309361,
+          "titleScale": 0.8687081217765809,
+          "playScale": 0.868708121776581,
+          "scale": 0.8687081217765807
+        },
+        {
+          "ms": 312.613,
+          "top": 17.504275508045268,
+          "pageWidth": 392.74753912325417,
+          "revealWidth": 392.74753912325417,
+          "revealTop": 17.504275508045268,
+          "radius": 25.73200311773178,
+          "coverWidth": 392.74753912325417,
+          "titleScale": 0.9545947131467983,
+          "playScale": 0.9545947131467979,
+          "scale": 0.9545947131467983
+        },
+        {
+          "ms": 414.964,
+          "top": 5.624521392395856,
+          "pageWidth": 405.4259313430105,
+          "revealWidth": 405.4259313430105,
+          "revealTop": 5.624521392395856,
+          "radius": 3.8955387612692647,
+          "coverWidth": 405.4259313430105,
+          "titleScale": 0.9854102497920394,
+          "playScale": 0.9854102497920394,
+          "scale": 0.9854102497920394
+        },
+        {
+          "ms": 488.633,
+          "top": 1.3841888818316206,
+          "pageWidth": 409.951327928475,
+          "revealWidth": 409.951327928475,
+          "revealTop": 1.3841888818316206,
+          "radius": 0.29446287627457934,
+          "coverWidth": 409.951327928475,
+          "titleScale": 0.9964094776039322,
+          "playScale": 0.9964094776039332,
+          "scale": 0.9964094776039323
+        },
+        {
+          "ms": 739.904,
+          "top": 0.0,
+          "pageWidth": 411.42857142857144,
+          "revealWidth": 411.42857142857144,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 411.42857142857144,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 947.819,
+          "top": 0.0,
+          "pageWidth": 411.42857142857144,
+          "revealWidth": 411.42857142857144,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 411.42857142857144,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        }
+      ],
+      "baseColor": 4279970867,
+      "tracks": 1
+    },
+    {
+      "album": "beautiful",
+      "frames": [
+        {
+          "ms": 262.771,
+          "top": 132.26245672052556,
+          "pageWidth": 343.9623543875558,
+          "revealWidth": 343.9623543875558,
+          "revealTop": 132.26245672052556,
+          "radius": 23.47802734375,
+          "coverWidth": 343.9623543875558,
+          "titleScale": 0.8360196113586422,
+          "playScale": 0.836019611358643,
+          "scale": 0.8360196113586426
+        },
+        {
+          "ms": 289.179,
+          "top": 56.4651279568064,
+          "pageWidth": 382.62607771690404,
+          "revealWidth": 382.62607771690404,
+          "revealTop": 56.4651279568064,
+          "radius": 26.069491744041443,
+          "coverWidth": 382.62607771690404,
+          "titleScale": 0.9299939388952527,
+          "playScale": 0.929993938895253,
+          "scale": 0.9299939388952528
+        },
+        {
+          "ms": 315.686,
+          "top": 36.62276225261985,
+          "pageWidth": 392.74753912325417,
+          "revealWidth": 392.74753912325417,
+          "revealTop": 36.62276225261985,
+          "radius": 25.73200311773178,
+          "coverWidth": 392.74753912325417,
+          "titleScale": 0.9545947131467987,
+          "playScale": 0.9545947131467979,
+          "scale": 0.9545947131467983
+        },
+        {
+          "ms": 491.301,
+          "top": 2.896025048779645,
+          "pageWidth": 409.951327928475,
+          "revealWidth": 409.951327928475,
+          "revealTop": 2.896025048779645,
+          "radius": 0.29446287627457934,
+          "coverWidth": 409.951327928475,
+          "titleScale": 0.9964094776039332,
+          "playScale": 0.9964094776039322,
+          "scale": 0.9964094776039323
+        },
+        {
+          "ms": 665.013,
+          "top": 0.0,
+          "pageWidth": 411.42857142857144,
+          "revealWidth": 411.42857142857144,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 411.42857142857144,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 847.377,
+          "top": 0.0,
+          "pageWidth": 411.42857142857144,
+          "revealWidth": 411.42857142857144,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 411.42857142857144,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        }
+      ],
+      "baseColor": 4281543208,
+      "tracks": 1
+    },
+    {
+      "album": "ocean",
+      "frames": [
+        {
+          "ms": 200.7,
+          "top": 63.2163807262074,
+          "pageWidth": 343.9623543875558,
+          "revealWidth": 343.9623543875558,
+          "revealTop": 63.2163807262074,
+          "radius": 23.47802734375,
+          "coverWidth": 343.9623543875558,
+          "titleScale": 0.8360196113586426,
+          "playScale": 0.836019611358643,
+          "scale": 0.8360196113586426
+        },
+        {
+          "ms": 262.803,
+          "top": 21.627951278619072,
+          "pageWidth": 388.3466417395643,
+          "revealWidth": 388.3466417395643,
+          "revealTop": 21.627951278619072,
+          "radius": 26.452916741371155,
+          "coverWidth": 388.3466417395643,
+          "titleScale": 0.943898087561441,
+          "playScale": 0.9438980875614403,
+          "scale": 0.943898087561441
+        },
+        {
+          "ms": 326.577,
+          "top": 8.931531655517492,
+          "pageWidth": 401.89660129270385,
+          "revealWidth": 401.89660129270385,
+          "revealTop": 8.931531655517492,
+          "radius": 8.582156217554116,
+          "coverWidth": 401.89660129270385,
+          "titleScale": 0.9768320170308774,
+          "playScale": 0.9768320170308767,
+          "scale": 0.9768320170308774
+        },
+        {
+          "ms": 485.757,
+          "top": 0.30057796457495567,
+          "pageWidth": 411.107786562959,
+          "revealWidth": 411.107786562959,
+          "revealTop": 0.30057796457495567,
+          "radius": 0.015546236263931368,
+          "coverWidth": 411.107786562959,
+          "titleScale": 0.9992203145627475,
+          "playScale": 0.9992203145627485,
+          "scale": 0.9992203145627475
+        },
+        {
+          "ms": 774.179,
+          "top": 0.0,
+          "pageWidth": 411.42857142857144,
+          "revealWidth": 411.42857142857144,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 411.42857142857144,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        }
+      ],
+      "baseColor": 4280430131,
+      "tracks": 1
+    }
+  ],
+  "android_scroll_measurements": [
+    {
+      "album": "echo",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "echo",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "echo",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "ocean",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "ocean",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "ocean",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    }
+  ],
+  "android_collapsed_material": [
+    {
+      "album": "echo",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "beautiful",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "ocean",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    }
+  ],
+  "android_initial_geometry": [
+    {
+      "album": "echo",
+      "imageRegion": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 578.4761904761905,
+      "titleTop": 398.4761904761905,
+      "playTop": 498.4761904761905
+    },
+    {
+      "album": "beautiful",
+      "imageRegion": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 578.4761904761905,
+      "titleTop": 396.4761904761905,
+      "playTop": 498.4761904761905
+    },
+    {
+      "album": "ocean",
+      "imageRegion": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        411.42857142857144,
+        411.42857142857144
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 608.4761904761905,
+      "titleTop": 397.4761904761905,
+      "playTop": 528.4761904761905
+    }
+  ],
+  "ios_ui_test": "passed",
+  "ios_opening_frames": [
+    {
+      "album": "echo",
+      "frames": [
+        {
+          "ms": 112.352,
+          "top": 61.69262695312498,
+          "pageWidth": 368.4963073730469,
+          "revealWidth": 368.4963073730469,
+          "revealTop": 61.69262695312498,
+          "radius": 23.47802734375,
+          "coverWidth": 368.4963073730469,
+          "titleScale": 0.8374916076660156,
+          "playScale": 0.837491607666016,
+          "scale": 0.8374916076660156
+        },
+        {
+          "ms": 150.236,
+          "top": 36.47226681028093,
+          "pageWidth": 397.72749704122543,
+          "revealWidth": 397.72749704122543,
+          "revealTop": 36.47226681028093,
+          "radius": 25.326640129089355,
+          "coverWidth": 397.72749704122543,
+          "titleScale": 0.9039261296391488,
+          "playScale": 0.9039261296391479,
+          "scale": 0.9039261296391488
+        },
+        {
+          "ms": 172.814,
+          "top": 21.10663588557924,
+          "pageWidth": 415.5367459729314,
+          "revealWidth": 415.5367459729314,
+          "revealTop": 21.10663588557924,
+          "radius": 26.452916741371155,
+          "coverWidth": 415.5367459729314,
+          "titleScale": 0.9444016953930259,
+          "playScale": 0.9444016953930259,
+          "scale": 0.9444016953930259
+        },
+        {
+          "ms": 207.713,
+          "top": 17.082356291157854,
+          "pageWidth": 420.2010124400258,
+          "revealWidth": 420.2010124400258,
+          "revealTop": 17.082356291157854,
+          "radius": 25.73200311773178,
+          "coverWidth": 420.2010124400258,
+          "titleScale": 0.9550023010000587,
+          "playScale": 0.9550023010000582,
+          "scale": 0.9550023010000587
+        },
+        {
+          "ms": 277.729,
+          "top": 6.661551339285713,
+          "pageWidth": 432.279052734375,
+          "revealWidth": 432.279052734375,
+          "revealTop": 6.661551339285713,
+          "radius": 5.435430312994868,
+          "coverWidth": 432.279052734375,
+          "titleScale": 0.982452392578125,
+          "playScale": 0.982452392578125,
+          "scale": 0.982452392578125
+        },
+        {
+          "ms": 315.741,
+          "top": 3.2533221244812003,
+          "pageWidth": 436.2292974591255,
+          "revealWidth": 436.2292974591255,
+          "revealTop": 3.2533221244812003,
+          "radius": 1.532124785030291,
+          "coverWidth": 436.2292974591255,
+          "titleScale": 0.9914302214980125,
+          "playScale": 0.991430221498013,
+          "scale": 0.9914302214980125
+        },
+        {
+          "ms": 343.957,
+          "top": 2.4734831282070697,
+          "pageWidth": 437.13315535336733,
+          "revealWidth": 437.13315535336733,
+          "revealTop": 2.4734831282070697,
+          "radius": 0.9255778511842436,
+          "coverWidth": 437.13315535336733,
+          "titleScale": 0.9934844439849257,
+          "playScale": 0.9934844439849257,
+          "scale": 0.9934844439849257
+        },
+        {
+          "ms": 374.016,
+          "top": 1.3508246966770714,
+          "pageWidth": 438.4343517422676,
+          "revealWidth": 438.4343517422676,
+          "revealTop": 1.3508246966770714,
+          "radius": 0.29446287627457934,
+          "coverWidth": 438.4343517422676,
+          "titleScale": 0.9964417085051537,
+          "playScale": 0.9964417085051532,
+          "scale": 0.9964417085051537
+        },
+        {
+          "ms": 387.736,
+          "top": 0.9812633043953348,
+          "pageWidth": 438.86268500518054,
+          "revealWidth": 438.86268500518054,
+          "revealTop": 0.9812633043953348,
+          "radius": 0.1570629672475267,
+          "coverWidth": 438.86268500518054,
+          "titleScale": 0.9974151931935922,
+          "playScale": 0.9974151931935913,
+          "scale": 0.9974151931935922
+        },
+        {
+          "ms": 404.463,
+          "top": 0.6861186453274316,
+          "pageWidth": 439.2047669366002,
+          "revealWidth": 439.2047669366002,
+          "revealTop": 0.6861186453274316,
+          "radius": 0.08017799702793127,
+          "coverWidth": 439.2047669366002,
+          "titleScale": 0.9981926521286368,
+          "playScale": 0.9981926521286368,
+          "scale": 0.9981926521286368
+        },
+        {
+          "ms": 421.447,
+          "top": 0.4570243411830492,
+          "pageWidth": 439.47029443178326,
+          "revealWidth": 439.47029443178326,
+          "revealTop": 0.4570243411830492,
+          "radius": 0.034803224177027275,
+          "coverWidth": 439.47029443178326,
+          "titleScale": 0.9987961237085983,
+          "playScale": 0.9987961237085992,
+          "scale": 0.9987961237085983
+        },
+        {
+          "ms": 440.468,
+          "top": 0.2933328992554119,
+          "pageWidth": 439.6600179551169,
+          "revealWidth": 439.6600179551169,
+          "revealTop": 0.2933328992554119,
+          "radius": 0.015546236263931368,
+          "coverWidth": 439.6600179551169,
+          "titleScale": 0.9992273135343567,
+          "playScale": 0.9992273135343562,
+          "scale": 0.9992273135343567
+        },
+        {
+          "ms": 454.143,
+          "top": 0.17986188616071425,
+          "pageWidth": 439.7915344238281,
+          "revealWidth": 439.7915344238281,
+          "revealTop": 0.17986188616071425,
+          "radius": 0.005097848828881979,
+          "coverWidth": 439.7915344238281,
+          "titleScale": 0.9995262145996093,
+          "playScale": 0.9995262145996102,
+          "scale": 0.9995262145996093
+        },
+        {
+          "ms": 472.183,
+          "top": 0.10023207430328639,
+          "pageWidth": 439.88382787723094,
+          "revealWidth": 439.88382787723094,
+          "revealTop": 0.10023207430328639,
+          "radius": 0.0012780649846870773,
+          "coverWidth": 439.88382787723094,
+          "titleScale": 0.9997359724482522,
+          "playScale": 0.9997359724482513,
+          "scale": 0.9997359724482522
+        },
+        {
+          "ms": 487.103,
+          "top": 0.04845075096402848,
+          "pageWidth": 439.9438440576196,
+          "revealWidth": 439.9438440576196,
+          "revealTop": 0.04845075096402848,
+          "radius": 0.0003199767485835281,
+          "coverWidth": 439.9438440576196,
+          "titleScale": 0.9998723728582263,
+          "playScale": 0.9998723728582267,
+          "scale": 0.9998723728582263
+        },
+        {
+          "ms": 503.505,
+          "top": 0.01978786502565656,
+          "pageWidth": 439.97706524282694,
+          "revealWidth": 439.97706524282694,
+          "revealTop": 0.01978786502565656,
+          "radius": 8.005234153229956e-05,
+          "coverWidth": 439.97706524282694,
+          "titleScale": 0.9999478755518794,
+          "playScale": 0.9999478755518802,
+          "scale": 0.9999478755518794
+        },
+        {
+          "ms": 520.453,
+          "top": 0.0054889491626194525,
+          "pageWidth": 439.9936381354928,
+          "revealWidth": 439.9936381354928,
+          "revealTop": 0.0054889491626194525,
+          "radius": 8.005533818411514e-05,
+          "coverWidth": 439.9936381354928,
+          "titleScale": 0.9999855412170291,
+          "playScale": 0.9999855412170291,
+          "scale": 0.9999855412170291
+        },
+        {
+          "ms": 537.464,
+          "top": 0.0006861186453274316,
+          "pageWidth": 439.9992047669366,
+          "revealWidth": 439.9992047669366,
+          "revealTop": 0.0006861186453274316,
+          "radius": 2.0020605426992327e-05,
+          "coverWidth": 439.9992047669366,
+          "titleScale": 0.9999981926521286,
+          "playScale": 0.9999981926521286,
+          "scale": 0.9999981926521286
+        },
+        {
+          "ms": 560.587,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 568.571,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 584.808,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 601.46,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 618.65,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 634.641,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 651.385,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 668.504,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 684.749,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 701.628,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 718.64,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 734.973,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 751.774,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 768.574,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 785.128,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 801.708,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 818.69,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 835.593,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 851.801,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 868.806,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 885.17,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 902.085,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        }
+      ],
+      "baseColor": 4279905331,
+      "tracks": 1
+    },
+    {
+      "album": "beautiful",
+      "frames": [
+        {
+          "ms": 109.419,
+          "top": 135.982177734375,
+          "pageWidth": 368.4963073730469,
+          "revealWidth": 368.4963073730469,
+          "revealTop": 135.982177734375,
+          "radius": 23.47802734375,
+          "coverWidth": 368.4963073730469,
+          "titleScale": 0.8374916076660164,
+          "playScale": 0.837491607666016,
+          "scale": 0.8374916076660156
+        },
+        {
+          "ms": 125.881,
+          "top": 88.33709777253014,
+          "pageWidth": 393.5495842769742,
+          "revealWidth": 393.5495842769742,
+          "revealTop": 88.33709777253014,
+          "radius": 25.062424302101135,
+          "coverWidth": 393.5495842769742,
+          "titleScale": 0.8944308733567603,
+          "playScale": 0.89443087335676,
+          "scale": 0.8944308733567595
+        },
+        {
+          "ms": 164.229,
+          "top": 71.34639476878301,
+          "pageWidth": 402.48382864147425,
+          "revealWidth": 402.48382864147425,
+          "revealTop": 71.34639476878301,
+          "radius": 25.62743580341339,
+          "coverWidth": 402.48382864147425,
+          "titleScale": 0.9147359741851695,
+          "playScale": 0.9147359741851692,
+          "scale": 0.9147359741851687
+        },
+        {
+          "ms": 175.376,
+          "top": 58.05314112561089,
+          "pageWidth": 409.4738382026553,
+          "revealWidth": 409.4738382026553,
+          "revealTop": 58.05314112561089,
+          "radius": 26.069491744041443,
+          "coverWidth": 409.4738382026553,
+          "titleScale": 0.9306223595514909,
+          "playScale": 0.9306223595514902,
+          "scale": 0.9306223595514893
+        },
+        {
+          "ms": 208.187,
+          "top": 37.65273297684533,
+          "pageWidth": 420.2010124400258,
+          "revealWidth": 420.2010124400258,
+          "revealTop": 37.65273297684533,
+          "radius": 25.73200311773178,
+          "coverWidth": 420.2010124400258,
+          "titleScale": 0.9550023010000579,
+          "playScale": 0.9550023010000582,
+          "scale": 0.9550023010000587
+        },
+        {
+          "ms": 225.223,
+          "top": 30.433693477085658,
+          "pageWidth": 423.9970097541809,
+          "revealWidth": 423.9970097541809,
+          "revealTop": 30.433693477085658,
+          "radius": 18.300241233305314,
+          "coverWidth": 423.9970097541809,
+          "titleScale": 0.9636295676231377,
+          "playScale": 0.963629567623138,
+          "scale": 0.9636295676231384
+        },
+        {
+          "ms": 241.455,
+          "top": 24.201906144618988,
+          "pageWidth": 427.2738789245486,
+          "revealWidth": 427.2738789245486,
+          "revealTop": 24.201906144618988,
+          "radius": 12.642212505455177,
+          "coverWidth": 427.2738789245486,
+          "titleScale": 0.9710769975557916,
+          "playScale": 0.9710769975557919,
+          "scale": 0.9710769975557924
+        },
+        {
+          "ms": 259.473,
+          "top": 19.212253391742706,
+          "pageWidth": 429.8975947871804,
+          "revealWidth": 429.8975947871804,
+          "revealTop": 19.212253391742706,
+          "radius": 8.582156217554116,
+          "coverWidth": 429.8975947871804,
+          "titleScale": 0.9770399881526828,
+          "playScale": 0.9770399881526828,
+          "scale": 0.9770399881526828
+        },
+        {
+          "ms": 308.18,
+          "top": 9.4210957799639,
+          "pageWidth": 435.04609245061874,
+          "revealWidth": 435.04609245061874,
+          "revealTop": 9.4210957799639,
+          "radius": 2.5058422646775824,
+          "coverWidth": 435.04609245061874,
+          "titleScale": 0.9887411192059513,
+          "playScale": 0.9887411192059525,
+          "scale": 0.9887411192059516
+        },
+        {
+          "ms": 344.037,
+          "top": 5.452023020812443,
+          "pageWidth": 437.13315535336733,
+          "revealWidth": 437.13315535336733,
+          "revealTop": 5.452023020812443,
+          "radius": 0.9255778511842436,
+          "coverWidth": 437.13315535336733,
+          "titleScale": 0.9934844439849257,
+          "playScale": 0.9934844439849257,
+          "scale": 0.9934844439849257
+        },
+        {
+          "ms": 359.383,
+          "top": 4.090845062264374,
+          "pageWidth": 437.8489054022357,
+          "revealWidth": 437.8489054022357,
+          "revealTop": 4.090845062264374,
+          "radius": 0.5317386022085717,
+          "coverWidth": 437.8489054022357,
+          "titleScale": 0.9951111486414451,
+          "playScale": 0.9951111486414439,
+          "scale": 0.9951111486414448
+        },
+        {
+          "ms": 398.851,
+          "top": 2.162889273038932,
+          "pageWidth": 438.86268500518054,
+          "revealWidth": 438.86268500518054,
+          "revealTop": 2.162889273038932,
+          "radius": 0.1570629672475267,
+          "coverWidth": 438.86268500518054,
+          "titleScale": 0.9974151931935925,
+          "playScale": 0.9974151931935913,
+          "scale": 0.9974151931935922
+        },
+        {
+          "ms": 427.51,
+          "top": 1.007367788680962,
+          "pageWidth": 439.47029443178326,
+          "revealWidth": 439.47029443178326,
+          "revealTop": 1.007367788680962,
+          "radius": 0.034803224177027275,
+          "coverWidth": 439.47029443178326,
+          "titleScale": 0.9987961237085979,
+          "playScale": 0.9987961237085992,
+          "scale": 0.9987961237085983
+        },
+        {
+          "ms": 474.086,
+          "top": 0.22093038367373602,
+          "pageWidth": 439.88382787723094,
+          "revealWidth": 439.88382787723094,
+          "revealTop": 0.22093038367373602,
+          "radius": 0.0012780649846870773,
+          "coverWidth": 439.88382787723094,
+          "titleScale": 0.9997359724482525,
+          "playScale": 0.9997359724482513,
+          "scale": 0.9997359724482522
+        },
+        {
+          "ms": 491.052,
+          "top": 0.10679458720343453,
+          "pageWidth": 439.9438440576196,
+          "revealWidth": 439.9438440576196,
+          "revealTop": 0.10679458720343453,
+          "radius": 0.0003199767485835281,
+          "coverWidth": 439.9438440576196,
+          "titleScale": 0.999872372858227,
+          "playScale": 0.9998723728582267,
+          "scale": 0.9998723728582263
+        },
+        {
+          "ms": 507.308,
+          "top": 0.043616184166499546,
+          "pageWidth": 439.97706524282694,
+          "revealWidth": 439.97706524282694,
+          "revealTop": 0.043616184166499546,
+          "radius": 8.005234153229956e-05,
+          "coverWidth": 439.97706524282694,
+          "titleScale": 0.999947875551879,
+          "playScale": 0.9999478755518802,
+          "scale": 0.9999478755518794
+        },
+        {
+          "ms": 524.23,
+          "top": 0.012098678520747592,
+          "pageWidth": 439.9936381354928,
+          "revealWidth": 439.9936381354928,
+          "revealTop": 0.012098678520747592,
+          "radius": 8.005533818411514e-05,
+          "coverWidth": 439.9936381354928,
+          "titleScale": 0.9999855412170291,
+          "playScale": 0.9999855412170291,
+          "scale": 0.9999855412170291
+        },
+        {
+          "ms": 540.528,
+          "top": 0.001512334815093449,
+          "pageWidth": 439.9992047669366,
+          "revealWidth": 439.9992047669366,
+          "revealTop": 0.001512334815093449,
+          "radius": 2.0020605426992327e-05,
+          "coverWidth": 439.9992047669366,
+          "titleScale": 0.9999981926521286,
+          "playScale": 0.9999981926521286,
+          "scale": 0.9999981926521286
+        },
+        {
+          "ms": 557.3,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 578.662,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 589.13,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 606.645,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 622.567,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 639.17,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 656.568,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 672.58,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 689.299,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 706.25,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 722.722,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 739.463,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 757.01,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 772.933,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 789.941,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 806.404,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 823.166,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 839.796,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 856.4,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 872.982,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 889.667,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 906.299,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        }
+      ],
+      "baseColor": 4281543464,
+      "tracks": 1
+    },
+    {
+      "album": "ocean",
+      "frames": [
+        {
+          "ms": 109.494,
+          "top": 61.69262695312498,
+          "pageWidth": 368.4963073730469,
+          "revealWidth": 368.4963073730469,
+          "revealTop": 61.69262695312498,
+          "radius": 23.47802734375,
+          "coverWidth": 368.4963073730469,
+          "titleScale": 0.8374916076660156,
+          "playScale": 0.837491607666016,
+          "scale": 0.8374916076660156
+        },
+        {
+          "ms": 131.72,
+          "top": 40.07692559276307,
+          "pageWidth": 393.5495842769742,
+          "revealWidth": 393.5495842769742,
+          "revealTop": 40.07692559276307,
+          "radius": 25.062424302101135,
+          "coverWidth": 393.5495842769742,
+          "titleScale": 0.8944308733567595,
+          "playScale": 0.89443087335676,
+          "scale": 0.8944308733567595
+        },
+        {
+          "ms": 158.852,
+          "top": 32.36855439628873,
+          "pageWidth": 402.48382864147425,
+          "revealWidth": 402.48382864147425,
+          "revealTop": 32.36855439628873,
+          "radius": 25.62743580341339,
+          "coverWidth": 402.48382864147425,
+          "titleScale": 0.9147359741851687,
+          "playScale": 0.9147359741851692,
+          "scale": 0.9147359741851687
+        },
+        {
+          "ms": 198.72,
+          "top": 17.082356291157854,
+          "pageWidth": 420.2010124400258,
+          "revealWidth": 420.2010124400258,
+          "revealTop": 17.082356291157854,
+          "radius": 25.73200311773178,
+          "coverWidth": 420.2010124400258,
+          "titleScale": 0.9550023010000587,
+          "playScale": 0.9550023010000582,
+          "scale": 0.9550023010000587
+        },
+        {
+          "ms": 224.554,
+          "top": 13.807210104806078,
+          "pageWidth": 423.9970097541809,
+          "revealWidth": 423.9970097541809,
+          "revealTop": 13.807210104806078,
+          "radius": 18.300241233305314,
+          "coverWidth": 423.9970097541809,
+          "titleScale": 0.9636295676231384,
+          "playScale": 0.963629567623138,
+          "scale": 0.9636295676231384
+        },
+        {
+          "ms": 290.421,
+          "top": 10.97996217012405,
+          "pageWidth": 427.2738789245486,
+          "revealWidth": 427.2738789245486,
+          "revealTop": 10.97996217012405,
+          "radius": 12.642212505455177,
+          "coverWidth": 427.2738789245486,
+          "titleScale": 0.9710769975557914,
+          "playScale": 0.9710769975557919,
+          "scale": 0.9710769975557924
+        },
+        {
+          "ms": 344.41,
+          "top": 2.953214032309395,
+          "pageWidth": 436.577132165432,
+          "revealWidth": 436.577132165432,
+          "revealTop": 2.953214032309395,
+          "radius": 1.265996726957951,
+          "coverWidth": 436.577132165432,
+          "titleScale": 0.9922207549214354,
+          "playScale": 0.9922207549214355,
+          "scale": 0.9922207549214364
+        },
+        {
+          "ms": 378.198,
+          "top": 1.3508246966770714,
+          "pageWidth": 438.4343517422676,
+          "revealWidth": 438.4343517422676,
+          "revealTop": 1.3508246966770714,
+          "radius": 0.29446287627457934,
+          "coverWidth": 438.4343517422676,
+          "titleScale": 0.9964417085051537,
+          "playScale": 0.9964417085051532,
+          "scale": 0.9964417085051537
+        },
+        {
+          "ms": 393.687,
+          "top": 0.6861186453274316,
+          "pageWidth": 439.2047669366002,
+          "revealWidth": 439.2047669366002,
+          "revealTop": 0.6861186453274316,
+          "radius": 0.08017799702793127,
+          "coverWidth": 439.2047669366002,
+          "titleScale": 0.9981926521286378,
+          "playScale": 0.9981926521286368,
+          "scale": 0.9981926521286368
+        },
+        {
+          "ms": 424.702,
+          "top": 0.4570243411830492,
+          "pageWidth": 439.47029443178326,
+          "revealWidth": 439.47029443178326,
+          "revealTop": 0.4570243411830492,
+          "radius": 0.034803224177027275,
+          "coverWidth": 439.47029443178326,
+          "titleScale": 0.9987961237085974,
+          "playScale": 0.9987961237085992,
+          "scale": 0.9987961237085983
+        },
+        {
+          "ms": 441.96,
+          "top": 0.2933328992554119,
+          "pageWidth": 439.6600179551169,
+          "revealWidth": 439.6600179551169,
+          "revealTop": 0.2933328992554119,
+          "radius": 0.015546236263931368,
+          "coverWidth": 439.6600179551169,
+          "titleScale": 0.9992273135343567,
+          "playScale": 0.9992273135343562,
+          "scale": 0.9992273135343567
+        },
+        {
+          "ms": 456.998,
+          "top": 0.17986188616071425,
+          "pageWidth": 439.7915344238281,
+          "revealWidth": 439.7915344238281,
+          "revealTop": 0.17986188616071425,
+          "radius": 0.005097848828881979,
+          "coverWidth": 439.7915344238281,
+          "titleScale": 0.9995262145996084,
+          "playScale": 0.9995262145996102,
+          "scale": 0.9995262145996093
+        },
+        {
+          "ms": 473.8,
+          "top": 0.10023207430328639,
+          "pageWidth": 439.88382787723094,
+          "revealWidth": 439.88382787723094,
+          "revealTop": 0.10023207430328639,
+          "radius": 0.0012780649846870773,
+          "coverWidth": 439.88382787723094,
+          "titleScale": 0.9997359724482531,
+          "playScale": 0.9997359724482513,
+          "scale": 0.9997359724482522
+        },
+        {
+          "ms": 490.576,
+          "top": 0.04845075096402848,
+          "pageWidth": 439.9438440576196,
+          "revealWidth": 439.9438440576196,
+          "revealTop": 0.04845075096402848,
+          "radius": 0.0003199767485835281,
+          "coverWidth": 439.9438440576196,
+          "titleScale": 0.9998723728582263,
+          "playScale": 0.9998723728582267,
+          "scale": 0.9998723728582263
+        },
+        {
+          "ms": 506.925,
+          "top": 0.01978786502565656,
+          "pageWidth": 439.97706524282694,
+          "revealWidth": 439.97706524282694,
+          "revealTop": 0.01978786502565656,
+          "radius": 8.005234153229956e-05,
+          "coverWidth": 439.97706524282694,
+          "titleScale": 0.9999478755518804,
+          "playScale": 0.9999478755518802,
+          "scale": 0.9999478755518794
+        },
+        {
+          "ms": 523.797,
+          "top": 0.0054889491626194525,
+          "pageWidth": 439.9936381354928,
+          "revealWidth": 439.9936381354928,
+          "revealTop": 0.0054889491626194525,
+          "radius": 8.005533818411514e-05,
+          "coverWidth": 439.9936381354928,
+          "titleScale": 0.9999855412170281,
+          "playScale": 0.9999855412170291,
+          "scale": 0.9999855412170291
+        },
+        {
+          "ms": 540.576,
+          "top": 0.0006861186453274316,
+          "pageWidth": 439.9992047669366,
+          "revealWidth": 439.9992047669366,
+          "revealTop": 0.0006861186453274316,
+          "radius": 2.0020605426992327e-05,
+          "coverWidth": 439.9992047669366,
+          "titleScale": 0.9999981926521276,
+          "playScale": 0.9999981926521286,
+          "scale": 0.9999981926521286
+        },
+        {
+          "ms": 557.556,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 578.782,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 589.074,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 606.28,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 622.337,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 639.059,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 655.929,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 672.528,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 689.384,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 705.832,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 722.567,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 739.463,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 756.34,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 772.857,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 789.639,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 806.305,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 823.146,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 839.638,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 856.266,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 873.045,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 889.594,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        },
+        {
+          "ms": 906.258,
+          "top": 0.0,
+          "pageWidth": 440.0,
+          "revealWidth": 440.0,
+          "revealTop": 0.0,
+          "radius": 0.0,
+          "coverWidth": 440.0,
+          "titleScale": 1.0,
+          "playScale": 1.0,
+          "scale": 1.0
+        }
+      ],
+      "baseColor": 4280430131,
+      "tracks": 1
+    }
+  ],
+  "ios_scroll_measurements": [
+    {
+      "album": "echo",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "echo",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "echo",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "ocean",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "ocean",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "ocean",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    }
+  ],
+  "ios_collapsed_material": [
+    {
+      "album": "echo",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "beautiful",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    },
+    {
+      "album": "ocean",
+      "offset": 650.0,
+      "elevation": 0.0,
+      "materialType": "transparency"
+    }
+  ],
+  "ios_initial_geometry": [
+    {
+      "album": "echo",
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 638.0,
+      "titleTop": 458.0,
+      "playTop": 558.0
+    },
+    {
+      "album": "beautiful",
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 639.0,
+      "titleTop": 458.0,
+      "playTop": 559.0
+    },
+    {
+      "album": "ocean",
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 668.0,
+      "titleTop": 457.0,
+      "playTop": 588.0
+    }
+  ],
+  "reference_measurements": {
+    "fps": 60,
+    "imageSize": [
+      1320,
+      2868
+    ],
+    "pageColor": [
+      184,
+      223,
+      243
+    ],
+    "coarseBounds": [
+      {
+        "frame": 64,
+        "seconds": 1.066667,
+        "bounds": [
+          32,
+          680,
+          1024,
+          1772
+        ]
+      },
+      {
+        "frame": 65,
+        "seconds": 1.083333,
+        "bounds": [
+          24,
+          504,
+          1104,
+          2052
+        ]
+      },
+      {
+        "frame": 66,
+        "seconds": 1.1,
+        "bounds": [
+          16,
+          456,
+          1132,
+          2116
+        ]
+      },
+      {
+        "frame": 67,
+        "seconds": 1.116667,
+        "bounds": [
+          16,
+          368,
+          1168,
+          2232
+        ]
+      },
+      {
+        "frame": 68,
+        "seconds": 1.133333,
+        "bounds": [
+          16,
+          260,
+          1208,
+          2340
+        ]
+      },
+      {
+        "frame": 69,
+        "seconds": 1.15,
+        "bounds": [
+          8,
+          208,
+          1232,
+          2392
+        ]
+      },
+      {
+        "frame": 70,
+        "seconds": 1.166667,
+        "bounds": [
+          8,
+          200,
+          1248,
+          2400
+        ]
+      },
+      {
+        "frame": 71,
+        "seconds": 1.183333,
+        "bounds": [
+          8,
+          200,
+          1256,
+          2400
+        ]
+      },
+      {
+        "frame": 72,
+        "seconds": 1.2,
+        "bounds": [
+          8,
+          200,
+          1272,
+          2400
+        ]
+      },
+      {
+        "frame": 73,
+        "seconds": 1.216667,
+        "bounds": [
+          8,
+          200,
+          1280,
+          2400
+        ]
+      },
+      {
+        "frame": 74,
+        "seconds": 1.233333,
+        "bounds": [
+          8,
+          200,
+          1288,
+          2400
+        ]
+      },
+      {
+        "frame": 75,
+        "seconds": 1.25,
+        "bounds": [
+          8,
+          200,
+          1288,
+          2400
+        ]
+      },
+      {
+        "frame": 76,
+        "seconds": 1.266667,
+        "bounds": [
+          8,
+          200,
+          1296,
+          2400
+        ]
+      },
+      {
+        "frame": 77,
+        "seconds": 1.283333,
+        "bounds": [
+          8,
+          200,
+          1296,
+          2400
+        ]
+      },
+      {
+        "frame": 78,
+        "seconds": 1.3,
+        "bounds": [
+          8,
+          200,
+          1300,
+          2400
+        ]
+      },
+      {
+        "frame": 79,
+        "seconds": 1.316667,
+        "bounds": [
+          8,
+          200,
+          1304,
+          2400
+        ]
+      },
+      {
+        "frame": 80,
+        "seconds": 1.333333,
+        "bounds": [
+          8,
+          200,
+          1304,
+          2400
+        ]
+      },
+      {
+        "frame": 81,
+        "seconds": 1.35,
+        "bounds": [
+          8,
+          200,
+          1304,
+          2400
+        ]
+      },
+      {
+        "frame": 82,
+        "seconds": 1.366667,
+        "bounds": [
+          0,
+          200,
+          1312,
+          2400
+        ]
+      },
+      {
+        "frame": 83,
+        "seconds": 1.383333,
+        "bounds": [
+          0,
+          200,
+          1312,
+          2400
+        ]
+      },
+      {
+        "frame": 84,
+        "seconds": 1.4,
+        "bounds": [
+          0,
+          200,
+          1312,
+          2400
+        ]
+      },
+      {
+        "frame": 85,
+        "seconds": 1.416667,
+        "bounds": [
+          0,
+          200,
+          1312,
+          2400
+        ]
+      },
+      {
+        "frame": 86,
+        "seconds": 1.433333,
+        "bounds": [
+          0,
+          200,
+          1316,
+          2400
+        ]
+      },
+      {
+        "frame": 87,
+        "seconds": 1.45,
+        "bounds": [
+          0,
+          200,
+          1316,
+          2400
+        ]
+      },
+      {
+        "frame": 88,
+        "seconds": 1.466667,
+        "bounds": [
+          0,
+          200,
+          1316,
+          2400
+        ]
+      },
+      {
+        "frame": 89,
+        "seconds": 1.483333,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 90,
+        "seconds": 1.5,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 91,
+        "seconds": 1.516667,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 92,
+        "seconds": 1.533333,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 93,
+        "seconds": 1.55,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 94,
+        "seconds": 1.566667,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 95,
+        "seconds": 1.583333,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 96,
+        "seconds": 1.6,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 97,
+        "seconds": 1.616667,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 98,
+        "seconds": 1.633333,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      },
+      {
+        "frame": 99,
+        "seconds": 1.65,
+        "bounds": [
+          0,
+          200,
+          1320,
+          2400
+        ]
+      }
+    ],
+    "curveFit": {
+      "curve": [
+        0.16,
+        1,
+        0.3,
+        1
+      ],
+      "fittedStart": 0.983,
+      "fittedDuration": 0.545,
+      "normalizedWidthRMSE": 0.008683982965792801,
+      "chosenDuration": 0.55,
+      "sourceWidthEstimate": 496,
+      "method": "coarse uniform-color bounds; approximate due to rounded corners, opacity and compression"
+    }
+  },
+  "boundary_pixel_checks": {
+    "android": [
+      {
+        "album": "echo",
+        "boundary_pixel_row": 1098,
+        "mean_adjacent_row_rgb_deltas": [
+          0.0054869684499314125,
+          0.012002743484224965,
+          0.008573388203017833,
+          0.009602194787379973,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximum": 0.012002743484224965
+      },
+      {
+        "album": "beautiful",
+        "boundary_pixel_row": 1098,
+        "mean_adjacent_row_rgb_deltas": [
+          0.3333333333333333,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximum": 0.6666666666666666
+      },
+      {
+        "album": "ocean",
+        "boundary_pixel_row": 1177,
+        "mean_adjacent_row_rgb_deltas": [
+          0.03463648834019204,
+          0.08367626886145405,
+          0.032578875171467764,
+          0.11282578875171467,
+          0.0003429355281207133,
+          0.0006858710562414266,
+          0.0003429355281207133,
+          0.0006858710562414266,
+          0.0
+        ],
+        "maximum": 0.11282578875171467
+      }
+    ],
+    "ios": [
+      {
+        "album": "echo",
+        "boundary_pixel_row": 1434,
+        "mean_adjacent_row_rgb_deltas": [
+          1.9901795735129069,
+          1.9755892255892256,
+          1.9674523007856342,
+          1.9828843995510663,
+          1.9929854096520763,
+          1.9955106621773289,
+          1.9980359147025815,
+          1.995791245791246,
+          1.994388327721661
+        ],
+        "maximum": 1.9980359147025815
+      },
+      {
+        "album": "beautiful",
+        "boundary_pixel_row": 1437,
+        "mean_adjacent_row_rgb_deltas": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "maximum": 2.0
+      },
+      {
+        "album": "ocean",
+        "boundary_pixel_row": 1524,
+        "mean_adjacent_row_rgb_deltas": [
+          1.9952300785634118,
+          1.9966329966329965,
+          1.994949494949495,
+          1.9924242424242424,
+          1.994949494949495,
+          1.9977553310886644,
+          1.9966329966329965,
+          1.994388327721661,
+          1.9932659932659933
+        ],
+        "maximum": 1.9977553310886644
+      }
+    ],
+    "user_video": {
+      "frame_seconds": 3,
+      "boundary_pixel_row": 1610,
+      "mean_adjacent_row_rgb_delta": 77.77194787379973
+    }
+  }
+}

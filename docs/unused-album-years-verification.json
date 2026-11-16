@@ -1,0 +1,29 @@
+{
+  "version": "1.0.126+130",
+  "removed": [
+    "Library.ensureAlbumYears",
+    "its exclusive _readingYears and _readReleaseYears helpers"
+  ],
+  "year_tests_use": "ensureAlbumDetails",
+  "cupertino_icons_preserved": true,
+  "ui_sources_unchanged": true,
+  "audio_sources_unchanged": true,
+  "full_tests_passed": 205,
+  "year_tests_passed_after_dependency_restoration": 3,
+  "analyzer": "passed",
+  "android_release": {
+    "version": "1.0.126+130",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "292ede25cf292ba3f61d87e7c4c130c1caf39030186086a8d87bd43b23db260c",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "native_binary_comparison_note": "Compared with the retained 1.0.125 ARM64 APK; all native libraries except Flutter/app are identical",
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_device_listening_test": false
+}

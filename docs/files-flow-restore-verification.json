@@ -1,0 +1,66 @@
+{
+  "date": "2026-10-24",
+  "version": "1.0.146+150",
+  "applicationId": "dev.sonora.sonora",
+  "apkSha256": "b9b3d3e862eebcdeafb957efb971e4a4fcdaf97d8ab316efd2262f8ff8709b99",
+  "restored": [
+    "initial library and system file/tree picker",
+    "recursive document discovery",
+    "additive URI library registration and existing ID migration",
+    "read-only document FD open/close"
+  ],
+  "retained": [
+    "original Tag2Activity read/edit/save/cancel instructions",
+    "tag reader and URI/FD/temporary read transport",
+    "permissions and targetSdk",
+    "tag repair and post-editor metadata refresh",
+    "mpv/OpenSL ES and engine preparation",
+    "other UI and iOS source"
+  ],
+  "hostTests": 297,
+  "analyze": "No issues found",
+  "androidBuild": "ARM64 integrated release passed",
+  "nativeQa": {
+    "device": "read-only Simulator API37 ARM64 16KiB",
+    "freshLibraryBeforePicker": true,
+    "nativeDbNotInitializedAtStartupOrFolderImport": true,
+    "actualSystemTreePickerRecursiveFiles": 3,
+    "allRegisteredSourcesAreContentUris": true,
+    "actualSingleDocumentPickerDuplicateCount": 1,
+    "trackIdsPreservedAcrossReselection": true,
+    "songCountAfterReselection": 3,
+    "uriPersistsAfterProcessRestart": true,
+    "alacMediaSessionPlayingAfterRestart": true,
+    "audioCopyDirectoryEmpty": true,
+    "otherImportedOriginalBytesUnchanged": true,
+    "unindexedNomediaNativeEditorReadCancelSave": "passed",
+    "cancelWholeFileSha256Unchanged": true,
+    "savedAudioPcm": {
+      "before": {
+        "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391",
+        "bytes": 6144000
+      },
+      "after": {
+        "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391",
+        "bytes": 6144000
+      },
+      "unchanged": true
+    },
+    "actualNowPlayingEditorAndMetadataRefresh": "passed"
+  },
+  "originalClassComparison": {
+    "count": 598,
+    "instructionsUnchanged": true,
+    "audioNativeLibrariesUnchanged": true
+  },
+  "signature": "v2/v3 verified",
+  "alignment": "16KiB passed",
+  "limitations": [
+    "No physical phone, real SD/cloud provider or listening test in this run",
+    "iOS source preserved; not rebuilt",
+    "Native editor requires a resolvable writable local original; read support does not imply write support for every URI",
+    "Automatic scanner membership sync removed; reselect folders to add new songs"
+  ],
+  "sourceMigrationNote": "Explicitly selected matching legacy local paths retain track ID; unavailable path aliases do not block new URI import",
+  "editorCompatibility": "An unindexed explicitly selected file gets one private native editor DB row using retained reader metadata, then original d/q/r/n/u. No scanner snapshot feeds Sonora."
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-03",
+  "versionName": "1.0.160",
+  "versionCode": 161,
+  "nextPublicVersion": "1.0.161",
+  "nextBuildNumber": 162,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "1261dab28336133d50854a1c8c952081784b9e3643b2016407899129638690f2",
+  "apkSizeBytes": 30370557,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "flutterTestsPassed": 388,
+  "muteRelatedTestsPassed": 29,
+  "staticAnalysis": "No issues found",
+  "testSourcesMatchCompiledSources": true,
+  "signatureMatches159": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "volumePluginChannelsPresentInDex": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "settings": [
+    {
+      "title": "음소거 시 재생 제한",
+      "description": "오디오 음량이 0이면 재생을 멈춥니다.",
+      "defaultEnabled": false
+    },
+    {
+      "title": "음소거 해제 시 재개",
+      "defaultEnabled": true,
+      "requires": "음소거 시 재생 제한"
+    }
+  ],
+  "behavior": [
+    "Block play at system media volume zero; pause active playback at zero without clearing queue",
+    "Resume only a valid mute-caused pause when volume becomes positive and both options remain on",
+    "Manual pause/stop, disconnect, disposal, error or changed intent cancels pending automatic resume",
+    "Preserve cursor and both crossfade decks through mute/unmute"
+  ],
+  "productionFilesChanged": [
+    "android/app/src/main/kotlin/dev/sonora/sonora/SonoraActivity.kt",
+    "lib/services/app_settings.dart",
+    "lib/services/player.dart",
+    "lib/ui/audio_settings.dart",
+    "pubspec.yaml"
+  ],
+  "productionFilesAdded": [
+    "lib/services/media_volume.dart",
+    "android/app/src/main/kotlin/dev/sonora/sonora/MediaVolumePlugin.kt"
+  ],
+  "limitations": [
+    "No physical Android installation/listening/volume-button/Bluetooth route test",
+    "No release APK runtime smoke test; emulator kept stopped",
+    "iOS source project included; no distribution IPA; Android-specific volume settings not shown on iOS"
+  ],
+  "sourceFiles": {
+    "android/app/src/main/kotlin/dev/sonora/sonora/SonoraActivity.kt": "ac0709151caee3d2cbeeb67a06d1a9eb9146f85c299a13f244495ae765347fb4",
+    "lib/services/app_settings.dart": "c80065293515f3d68b9e83222e735f8307b0ca764dcebfc7bb90f9477ad5099f",
+    "lib/services/player.dart": "8ddfe6e9bc4b6513e4e74384be99fe33d81202306362188b89b7925a2bb15801",
+    "lib/ui/audio_settings.dart": "b8ac6fc254bff792b7d352d0080a2143615def768d02b32df921b83ac97748c8",
+    "pubspec.yaml": "0821a42d6daceadc3cbce7c2edc657aef04deaf755da7aa19e393299e37fedcc",
+    "lib/services/media_volume.dart": "7b667fa267f5ad5f2d1f07c522577fe8db540064366d996af90f0d1a44fa1ed3",
+    "android/app/src/main/kotlin/dev/sonora/sonora/MediaVolumePlugin.kt": "4a378fb936ed8745e93735e5a5fdf6e30cc56b1d2388b5fd5c20c6fa6b7380d7",
+    "test/muted_playback_test.dart": "a4f35d41036b531b61abe10096ce24279951b8a86d735770c7e38b9eb245122f",
+    "docs/muted-playback.md": "e6c27707fd41f8bbd5dd871fdbecc4cb75cbc7820592d90024b96fd408f4863e"
+  }
+}

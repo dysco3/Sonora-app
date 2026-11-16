@@ -1,0 +1,22 @@
+{
+  "beforeReadMs": [
+    101.728792,
+    58.936541,
+    52.81,
+    53.409083,
+    47.99375,
+    52.448375
+  ],
+  "afterReadMs": [
+    11.397709,
+    0.1105,
+    0.043292,
+    0.042708,
+    0.025625,
+    0.017667
+  ],
+  "documentBytes": 68943068,
+  "readsPreservedSource": true,
+  "uriWriteAndCacheInvalidation": true,
+  "readOnlySourcePreserved": true
+}

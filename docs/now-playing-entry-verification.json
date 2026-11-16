@@ -1,0 +1,2266 @@
+{
+  "environment": "iPhone 18 Pro Max iOS 27 Simulator, 440x956 logical size / 1320x2868 recording, Flutter debug integration test, three open/back cycles per build",
+  "limits": "Single before/after video inspection. Stopwatch/post-frame observer includes test gesture, query and JIT overhead; not FrameTiming, production FPS, device latency or an Android physical-device measurement. Entry duration also changes from 380 to 420ms.",
+  "summary": {
+    "before": [
+      {
+        "pass": 0,
+        "first_observed_ms": 168.987,
+        "first_observed_dy_logical_px": 435.77442993164055,
+        "first_observed_travel_fraction": 0.5442,
+        "active_frames": 9,
+        "max_observed_post_frame_gap_ms": 43.24800000000002,
+        "max_observed_step_logical_px": 331.50367797851555,
+        "missing_artwork_frames": 0
+      },
+      {
+        "pass": 1,
+        "first_observed_ms": 65.58,
+        "first_observed_dy_logical_px": 722.9088096618652,
+        "first_observed_travel_fraction": 0.2438,
+        "active_frames": 15,
+        "max_observed_post_frame_gap_ms": 63.85900000000001,
+        "max_observed_step_logical_px": 287.1343797302247,
+        "missing_artwork_frames": 0
+      },
+      {
+        "pass": 2,
+        "first_observed_ms": 48.234,
+        "first_observed_dy_logical_px": 836.1655518913269,
+        "first_observed_travel_fraction": 0.1253,
+        "active_frames": 21,
+        "max_observed_post_frame_gap_ms": 23.19199999999998,
+        "max_observed_step_logical_px": 219.59681293487552,
+        "missing_artwork_frames": 0
+      }
+    ],
+    "after": [
+      {
+        "pass": 0,
+        "first_observed_ms": 151.618,
+        "first_observed_dy_logical_px": 837.0442742156982,
+        "first_observed_travel_fraction": 0.1244,
+        "active_frames": 13,
+        "max_observed_post_frame_gap_ms": 44.178,
+        "max_observed_step_logical_px": 158.59978530481462,
+        "missing_artwork_frames": 0
+      },
+      {
+        "pass": 1,
+        "first_observed_ms": 49.976,
+        "first_observed_dy_logical_px": 935.5511078394949,
+        "first_observed_travel_fraction": 0.0214,
+        "active_frames": 23,
+        "max_observed_post_frame_gap_ms": 22.441000000000003,
+        "max_observed_step_logical_px": 103.89528617739677,
+        "missing_artwork_frames": 0
+      },
+      {
+        "pass": 2,
+        "first_observed_ms": 52.959,
+        "first_observed_dy_logical_px": 935.5511078394949,
+        "first_observed_travel_fraction": 0.0214,
+        "active_frames": 23,
+        "max_observed_post_frame_gap_ms": 23.081000000000003,
+        "max_observed_step_logical_px": 103.89528617739677,
+        "missing_artwork_frames": 0
+      }
+    ]
+  },
+  "post_frame_trace": {
+    "before": [
+      [
+        {
+          "ms": 168.987,
+          "dy": 435.77442993164055,
+          "progress": 0.21929736842105263,
+          "artwork": true
+        },
+        {
+          "ms": 212.235,
+          "dy": 104.270751953125,
+          "progress": 0.5263157894736842,
+          "artwork": true
+        },
+        {
+          "ms": 253.364,
+          "dy": 81.43422109276058,
+          "progress": 0.5701763157894737,
+          "artwork": true
+        },
+        {
+          "ms": 286.431,
+          "dy": 24.113582363128696,
+          "progress": 0.7441868421052632,
+          "artwork": true
+        },
+        {
+          "ms": 318.573,
+          "dy": 15.601975194513747,
+          "progress": 0.7894736842105263,
+          "artwork": true
+        },
+        {
+          "ms": 340.539,
+          "dy": 9.49723073001951,
+          "progress": 0.8333315789473684,
+          "artwork": true
+        },
+        {
+          "ms": 350.184,
+          "dy": 4.884846384525316,
+          "progress": 0.8771921052631578,
+          "artwork": true
+        },
+        {
+          "ms": 365.734,
+          "dy": 1.9603012556955388,
+          "progress": 0.9210526315789473,
+          "artwork": true
+        },
+        {
+          "ms": 382.66,
+          "dy": 0.3840419022366617,
+          "progress": 0.9649105263157894,
+          "artwork": true
+        },
+        {
+          "ms": 401.008,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 415.078,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 430.049,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 445.716,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 462.382,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 479.136,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 495.853,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 512.584,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 529.224,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 545.942,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 562.737,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 579.381,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 596.141,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 612.902,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 629.79,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 646.342,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 662.73,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 679.181,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 696.623,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 713.485,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 730.067,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 746.714,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 763.391,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 780.123,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 796.491,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 813.335,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 829.799,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 846.673,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 863.307,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 880.445,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 897.585,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 913.947,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 930.327,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 947.214,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 962.707,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 980.045,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 997.059,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1013.895,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1029.57,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1047.431,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1063.925,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1079.538,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1095.993,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1114.593,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1129.141,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1146.015,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1162.72,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        }
+      ],
+      [
+        {
+          "ms": 65.58,
+          "dy": 722.9088096618652,
+          "progress": 0.08772105263157895,
+          "artwork": true
+        },
+        {
+          "ms": 85.048,
+          "dy": 435.77442993164055,
+          "progress": 0.21930000000000002,
+          "artwork": true
+        },
+        {
+          "ms": 95.819,
+          "dy": 360.3032946777343,
+          "progress": 0.2631578947368421,
+          "artwork": true
+        },
+        {
+          "ms": 130.364,
+          "dy": 299.57091974258424,
+          "progress": 0.3070210526315789,
+          "artwork": true
+        },
+        {
+          "ms": 194.223,
+          "dy": 245.85312109261758,
+          "progress": 0.35087894736842107,
+          "artwork": true
+        },
+        {
+          "ms": 219.691,
+          "dy": 89.534936466217,
+          "progress": 0.552407894736842,
+          "artwork": true
+        },
+        {
+          "ms": 245.465,
+          "dy": 62.29938197225329,
+          "progress": 0.6140368421052632,
+          "artwork": true
+        },
+        {
+          "ms": 261.506,
+          "dy": 46.93261655855921,
+          "progress": 0.6578973684210525,
+          "artwork": true
+        },
+        {
+          "ms": 279.526,
+          "dy": 34.048766104467184,
+          "progress": 0.7017552631578947,
+          "artwork": true
+        },
+        {
+          "ms": 296.096,
+          "dy": 23.800793208144682,
+          "progress": 0.7456157894736841,
+          "artwork": true
+        },
+        {
+          "ms": 315.742,
+          "dy": 15.601975194513747,
+          "progress": 0.7894763157894737,
+          "artwork": true
+        },
+        {
+          "ms": 326.382,
+          "dy": 9.49723073001951,
+          "progress": 0.8333342105263157,
+          "artwork": true
+        },
+        {
+          "ms": 344.632,
+          "dy": 4.884846384525316,
+          "progress": 0.8771947368421052,
+          "artwork": true
+        },
+        {
+          "ms": 359.639,
+          "dy": 1.9603012556955388,
+          "progress": 0.9210526315789473,
+          "artwork": true
+        },
+        {
+          "ms": 375.478,
+          "dy": 0.3840419022366617,
+          "progress": 0.9649131578947369,
+          "artwork": true
+        },
+        {
+          "ms": 391.627,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 406.057,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 423.019,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 439.754,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 456.125,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 473.083,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 489.703,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 506.269,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 523.025,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 539.709,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 556.522,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 573.154,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 589.814,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 606.642,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 622.992,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 639.709,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 656.348,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 673.128,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 689.4,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 706.475,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 722.884,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 739.699,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 756.446,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 772.725,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 789.469,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 806.276,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 822.796,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 839.668,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 856.489,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 873.011,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 889.582,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 906.21,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 922.935,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 939.944,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 956.247,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 972.941,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 989.554,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1006.486,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1022.93,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1039.58,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1056.407,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1072.896,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1089.62,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1106.498,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        }
+      ],
+      [
+        {
+          "ms": 48.234,
+          "dy": 836.1655518913269,
+          "progress": 0.043860526315789475,
+          "artwork": true
+        },
+        {
+          "ms": 66.523,
+          "dy": 616.5687389564514,
+          "progress": 0.13157894736842105,
+          "artwork": true
+        },
+        {
+          "ms": 79.989,
+          "dy": 520.1356682923436,
+          "progress": 0.17543947368421053,
+          "artwork": true
+        },
+        {
+          "ms": 97.276,
+          "dy": 435.77442993164055,
+          "progress": 0.21930000000000002,
+          "artwork": true
+        },
+        {
+          "ms": 113.899,
+          "dy": 360.3032946777343,
+          "progress": 0.2631578947368421,
+          "artwork": true
+        },
+        {
+          "ms": 132.479,
+          "dy": 299.57091974258424,
+          "progress": 0.3070184210526316,
+          "artwork": true
+        },
+        {
+          "ms": 155.671,
+          "dy": 245.85312109261758,
+          "progress": 0.35087894736842107,
+          "artwork": true
+        },
+        {
+          "ms": 164.12,
+          "dy": 200.48225585937507,
+          "progress": 0.39473684210526316,
+          "artwork": true
+        },
+        {
+          "ms": 180.586,
+          "dy": 162.55062150746588,
+          "progress": 0.4385973684210526,
+          "artwork": true
+        },
+        {
+          "ms": 198.123,
+          "dy": 131.1830277442932,
+          "progress": 0.4824578947368421,
+          "artwork": true
+        },
+        {
+          "ms": 213.485,
+          "dy": 104.270751953125,
+          "progress": 0.5263157894736842,
+          "artwork": true
+        },
+        {
+          "ms": 230.148,
+          "dy": 81.43422109276058,
+          "progress": 0.5701763157894737,
+          "artwork": true
+        },
+        {
+          "ms": 246.836,
+          "dy": 62.29938197225329,
+          "progress": 0.6140368421052632,
+          "artwork": true
+        },
+        {
+          "ms": 263.53,
+          "dy": 46.93261655855921,
+          "progress": 0.6578947368421053,
+          "artwork": true
+        },
+        {
+          "ms": 279.07,
+          "dy": 34.048766104467184,
+          "progress": 0.7017552631578947,
+          "artwork": true
+        },
+        {
+          "ms": 294.937,
+          "dy": 23.800793208144682,
+          "progress": 0.7456157894736841,
+          "artwork": true
+        },
+        {
+          "ms": 311.681,
+          "dy": 15.601975194513747,
+          "progress": 0.7894736842105263,
+          "artwork": true
+        },
+        {
+          "ms": 327.927,
+          "dy": 9.49723073001951,
+          "progress": 0.8333342105263157,
+          "artwork": true
+        },
+        {
+          "ms": 344.389,
+          "dy": 4.884846384525316,
+          "progress": 0.8771947368421052,
+          "artwork": true
+        },
+        {
+          "ms": 360.583,
+          "dy": 1.9603012556955388,
+          "progress": 0.9210526315789473,
+          "artwork": true
+        },
+        {
+          "ms": 376.837,
+          "dy": 0.3840419022366617,
+          "progress": 0.9649131578947369,
+          "artwork": true
+        },
+        {
+          "ms": 393.598,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 408.951,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 425.614,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 442.399,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 458.9,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 475.718,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 492.379,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 509.098,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 525.844,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 542.572,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 559.192,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 575.945,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 592.589,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 609.368,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 626.085,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 642.933,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 659.866,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 676.496,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 693.862,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 709.835,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 726.501,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 743.082,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 761.537,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 776.664,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 795.089,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 809.377,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 825.771,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 842.235,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 858.809,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 875.383,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 892.138,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 908.865,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 925.568,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 942.214,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 958.765,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 975.518,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 992.451,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1009.106,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1025.855,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1042.147,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1058.823,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1075.837,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1092.171,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        }
+      ]
+    ],
+    "after": [
+      [
+        {
+          "ms": 151.618,
+          "dy": 837.0442742156982,
+          "progress": 0.29245714285714286,
+          "artwork": true
+        },
+        {
+          "ms": 172.271,
+          "dy": 700.5761551010609,
+          "progress": 0.3968261904761905,
+          "artwork": true
+        },
+        {
+          "ms": 193.931,
+          "dy": 618.8940275871754,
+          "progress": 0.43650714285714287,
+          "artwork": true
+        },
+        {
+          "ms": 214.254,
+          "dy": 522.075996016264,
+          "progress": 0.4761904761904762,
+          "artwork": true
+        },
+        {
+          "ms": 228.033,
+          "dy": 418.1807098388672,
+          "progress": 0.5158738095238096,
+          "artwork": true
+        },
+        {
+          "ms": 242.428,
+          "dy": 322.03724020957947,
+          "progress": 0.5555547619047619,
+          "artwork": true
+        },
+        {
+          "ms": 281.612,
+          "dy": 241.50571684837345,
+          "progress": 0.5952380952380952,
+          "artwork": true
+        },
+        {
+          "ms": 324.098,
+          "dy": 82.90593154355884,
+          "progress": 0.7265261904761905,
+          "artwork": true
+        },
+        {
+          "ms": 368.276,
+          "dy": 25.413710559457545,
+          "progress": 0.8333333333333333,
+          "artwork": true
+        },
+        {
+          "ms": 377.985,
+          "dy": 13.992298941593617,
+          "progress": 0.8730166666666668,
+          "artwork": true
+        },
+        {
+          "ms": 392.227,
+          "dy": 6.322580296546221,
+          "progress": 0.912697619047619,
+          "artwork": true
+        },
+        {
+          "ms": 407.045,
+          "dy": 1.7365655387937853,
+          "progress": 0.9523809523809524,
+          "artwork": true
+        },
+        {
+          "ms": 423.641,
+          "dy": 0.04168663620944546,
+          "progress": 0.9920642857142857,
+          "artwork": true
+        },
+        {
+          "ms": 441.338,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 455.694,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 472.576,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 489.125,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 505.97,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 522.676,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 539.559,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 556.216,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 572.957,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 589.838,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 606.349,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 623.903,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 639.737,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 656.464,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 673.446,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 690.2,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 706.809,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 723.419,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 739.97,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 758.674,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 773.028,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 789.368,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 806.252,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 822.965,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 839.569,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 856.344,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 873.022,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 890.045,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 906.733,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 923.876,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 940.208,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 956.532,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 973.158,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 989.769,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1006.265,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1023.48,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1040.159,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1056.736,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1073.109,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1089.737,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1106.76,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1123.431,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1140.928,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        }
+      ],
+      [
+        {
+          "ms": 49.976,
+          "dy": 935.5511078394949,
+          "progress": 0.11904761904761905,
+          "artwork": true
+        },
+        {
+          "ms": 72.417,
+          "dy": 922.4313238525391,
+          "progress": 0.1587309523809524,
+          "artwork": true
+        },
+        {
+          "ms": 89.831,
+          "dy": 903.9262037666142,
+          "progress": 0.1984119047619048,
+          "artwork": true
+        },
+        {
+          "ms": 106.399,
+          "dy": 880.5011598999798,
+          "progress": 0.2380952380952381,
+          "artwork": true
+        },
+        {
+          "ms": 122.416,
+          "dy": 849.9979885332286,
+          "progress": 0.27777857142857143,
+          "artwork": true
+        },
+        {
+          "ms": 138.877,
+          "dy": 811.4971576593816,
+          "progress": 0.31745952380952386,
+          "artwork": true
+        },
+        {
+          "ms": 157.187,
+          "dy": 762.0256014347077,
+          "progress": 0.35714285714285715,
+          "artwork": true
+        },
+        {
+          "ms": 173.601,
+          "dy": 700.5761551010609,
+          "progress": 0.3968261904761905,
+          "artwork": true
+        },
+        {
+          "ms": 190.226,
+          "dy": 618.8940275871754,
+          "progress": 0.43650714285714287,
+          "artwork": true
+        },
+        {
+          "ms": 210.351,
+          "dy": 522.075996016264,
+          "progress": 0.4761904761904762,
+          "artwork": true
+        },
+        {
+          "ms": 225.394,
+          "dy": 418.1807098388672,
+          "progress": 0.5158738095238096,
+          "artwork": true
+        },
+        {
+          "ms": 238.726,
+          "dy": 322.03724020957947,
+          "progress": 0.5555547619047619,
+          "artwork": true
+        },
+        {
+          "ms": 256.488,
+          "dy": 241.50571684837345,
+          "progress": 0.5952380952380952,
+          "artwork": true
+        },
+        {
+          "ms": 275.822,
+          "dy": 179.17622517421842,
+          "progress": 0.6349214285714285,
+          "artwork": true
+        },
+        {
+          "ms": 288.078,
+          "dy": 129.4391836757958,
+          "progress": 0.674602380952381,
+          "artwork": true
+        },
+        {
+          "ms": 304.829,
+          "dy": 91.19833111763,
+          "progress": 0.7142857142857143,
+          "artwork": true
+        },
+        {
+          "ms": 320.913,
+          "dy": 62.92953944802282,
+          "progress": 0.7539690476190476,
+          "artwork": true
+        },
+        {
+          "ms": 337.911,
+          "dy": 41.69339741349227,
+          "progress": 0.79365,
+          "artwork": true
+        },
+        {
+          "ms": 354.512,
+          "dy": 25.413710559457545,
+          "progress": 0.8333333333333333,
+          "artwork": true
+        },
+        {
+          "ms": 371.469,
+          "dy": 13.992298941593617,
+          "progress": 0.8730166666666668,
+          "artwork": true
+        },
+        {
+          "ms": 387.846,
+          "dy": 6.322580296546221,
+          "progress": 0.912697619047619,
+          "artwork": true
+        },
+        {
+          "ms": 403.153,
+          "dy": 1.7365655387937853,
+          "progress": 0.9523809523809524,
+          "artwork": true
+        },
+        {
+          "ms": 420.022,
+          "dy": 0.04168663620944546,
+          "progress": 0.9920642857142857,
+          "artwork": true
+        },
+        {
+          "ms": 436.922,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 452.506,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 469.287,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 485.869,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 502.647,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 519.159,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 536.391,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 552.649,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 569.258,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 585.934,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 602.592,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 619.288,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 635.917,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 652.622,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 669.314,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 686.076,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 702.868,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 719.45,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 736.23,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 753.092,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 769.704,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 786.527,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 803.314,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 819.914,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 836.882,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 853.578,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 870.434,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 886.933,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 903.662,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 920.532,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 937.127,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 954.006,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 970.248,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 988.423,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1004.601,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1021.777,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1037.125,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1053.214,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1069.699,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1086.343,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1103.073,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        }
+      ],
+      [
+        {
+          "ms": 52.959,
+          "dy": 935.5511078394949,
+          "progress": 0.11904761904761905,
+          "artwork": true
+        },
+        {
+          "ms": 76.04,
+          "dy": 922.4313238525391,
+          "progress": 0.15872857142857144,
+          "artwork": true
+        },
+        {
+          "ms": 93.193,
+          "dy": 903.9262037666142,
+          "progress": 0.1984119047619048,
+          "artwork": true
+        },
+        {
+          "ms": 109.546,
+          "dy": 880.5011598999798,
+          "progress": 0.2380952380952381,
+          "artwork": true
+        },
+        {
+          "ms": 126.701,
+          "dy": 849.9979885332286,
+          "progress": 0.2777761904761905,
+          "artwork": true
+        },
+        {
+          "ms": 143.926,
+          "dy": 811.4971576593816,
+          "progress": 0.31745952380952386,
+          "artwork": true
+        },
+        {
+          "ms": 159.646,
+          "dy": 762.0256014347077,
+          "progress": 0.35714285714285715,
+          "artwork": true
+        },
+        {
+          "ms": 176.35,
+          "dy": 700.5761551010609,
+          "progress": 0.3968261904761905,
+          "artwork": true
+        },
+        {
+          "ms": 193.235,
+          "dy": 618.8940275871754,
+          "progress": 0.43650714285714287,
+          "artwork": true
+        },
+        {
+          "ms": 211.367,
+          "dy": 522.075996016264,
+          "progress": 0.4761904761904762,
+          "artwork": true
+        },
+        {
+          "ms": 228.797,
+          "dy": 418.1807098388672,
+          "progress": 0.5158738095238096,
+          "artwork": true
+        },
+        {
+          "ms": 243.931,
+          "dy": 322.03724020957947,
+          "progress": 0.5555547619047619,
+          "artwork": true
+        },
+        {
+          "ms": 261.911,
+          "dy": 241.50571684837345,
+          "progress": 0.5952380952380952,
+          "artwork": true
+        },
+        {
+          "ms": 276.917,
+          "dy": 179.17622517421842,
+          "progress": 0.6349190476190477,
+          "artwork": true
+        },
+        {
+          "ms": 292.35,
+          "dy": 129.4391836757958,
+          "progress": 0.674602380952381,
+          "artwork": true
+        },
+        {
+          "ms": 308.489,
+          "dy": 91.19833111763,
+          "progress": 0.7142857142857143,
+          "artwork": true
+        },
+        {
+          "ms": 325.09,
+          "dy": 62.92953944802282,
+          "progress": 0.7539666666666667,
+          "artwork": true
+        },
+        {
+          "ms": 342.063,
+          "dy": 41.69339741349227,
+          "progress": 0.79365,
+          "artwork": true
+        },
+        {
+          "ms": 358.982,
+          "dy": 25.413710559457545,
+          "progress": 0.8333333333333333,
+          "artwork": true
+        },
+        {
+          "ms": 375.827,
+          "dy": 13.992298941593617,
+          "progress": 0.8730142857142857,
+          "artwork": true
+        },
+        {
+          "ms": 392.495,
+          "dy": 6.322580296546221,
+          "progress": 0.912697619047619,
+          "artwork": true
+        },
+        {
+          "ms": 408.155,
+          "dy": 1.7365655387937853,
+          "progress": 0.9523809523809524,
+          "artwork": true
+        },
+        {
+          "ms": 425.208,
+          "dy": 0.04168663620944546,
+          "progress": 0.9920619047619047,
+          "artwork": true
+        },
+        {
+          "ms": 441.929,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 457.459,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 473.979,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 490.684,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 507.601,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 524.179,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 541.289,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 558.669,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 574.422,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 591.037,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 608.208,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 624.562,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 641.216,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 657.979,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 674.728,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 690.792,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 707.472,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 724.14,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 740.768,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 758.027,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 774.708,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 791.396,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 808.256,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 824.6,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 841.061,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 857.725,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 875.141,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 891.412,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 908.114,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 924.739,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 941.372,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 957.93,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 974.555,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 991.555,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1008.334,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1024.269,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1040.697,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1057.576,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1074.044,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1090.864,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        },
+        {
+          "ms": 1107.748,
+          "dy": 0.0,
+          "progress": 1.0,
+          "artwork": true
+        }
+      ]
+    ]
+  }
+}

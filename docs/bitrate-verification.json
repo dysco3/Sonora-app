@@ -1,0 +1,133 @@
+[
+  {
+    "file": "tone.mp3",
+    "measured_bps": 63978,
+    "display": "64kbps",
+    "ffprobe_stream": {
+      "codec_name": "mp3",
+      "sample_rate": "44100",
+      "duration": "0.250000",
+      "bit_rate": "64000"
+    }
+  },
+  {
+    "file": "tone.ac3",
+    "measured_bps": 95952,
+    "display": "96kbps",
+    "ffprobe_stream": {
+      "codec_name": "ac3",
+      "sample_rate": "44100",
+      "duration": "0.278500",
+      "bit_rate": "96000"
+    }
+  },
+  {
+    "file": "tone.flac",
+    "measured_bps": 94624,
+    "display": "95kbps",
+    "ffprobe_stream": {
+      "codec_name": "flac",
+      "sample_rate": "44100",
+      "duration": "0.250000"
+    }
+  },
+  {
+    "file": "tone.aac",
+    "measured_bps": 75739,
+    "display": "76kbps",
+    "ffprobe_stream": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "duration": "0.278637",
+      "bit_rate": "75740"
+    }
+  },
+  {
+    "file": "tone.m4a",
+    "measured_bps": 74782,
+    "display": "75kbps",
+    "ffprobe_stream": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "duration": "0.250000",
+      "bit_rate": "74782"
+    }
+  },
+  {
+    "file": "tone.eac3",
+    "measured_bps": 95952,
+    "display": "96kbps",
+    "ffprobe_stream": {
+      "codec_name": "eac3",
+      "sample_rate": "44100",
+      "duration": "0.279811",
+      "bit_rate": "95550"
+    }
+  },
+  {
+    "file": "tone-alac-hires.m4a",
+    "measured_bps": 1049148,
+    "display": "1049kbps",
+    "ffprobe_stream": {
+      "codec_name": "alac",
+      "sample_rate": "96000",
+      "duration": "4.000000",
+      "bit_rate": "1049148"
+    }
+  },
+  {
+    "file": "tone-alac24-96k.m4a",
+    "measured_bps": 1832702,
+    "display": "1833kbps",
+    "ffprobe_stream": {
+      "codec_name": "alac",
+      "sample_rate": "96000",
+      "duration": "8.000000",
+      "bit_rate": "1832702"
+    }
+  },
+  {
+    "file": "tone-alac.m4a",
+    "measured_bps": 124773,
+    "display": "125kbps",
+    "ffprobe_stream": {
+      "codec_name": "alac",
+      "sample_rate": "44100",
+      "duration": "12.000000",
+      "bit_rate": "124773"
+    }
+  },
+  {
+    "file": "tone-alac16-96k.m4a",
+    "measured_bps": 297769,
+    "display": "298kbps",
+    "ffprobe_stream": {
+      "codec_name": "alac",
+      "sample_rate": "96000",
+      "duration": "8.000000",
+      "bit_rate": "297769"
+    }
+  },
+  {
+    "file": "01. 말해! 뭐해_.m4a",
+    "measured_bps": 1551722,
+    "display": "1552kbps",
+    "ffprobe_stream": {
+      "codec_name": "alac",
+      "sample_rate": "96000",
+      "duration": "216.555698",
+      "bit_rate": "1551722"
+    }
+  },
+  {
+    "file": "01. Beautiful.m4a",
+    "measured_bps": 2961243,
+    "display": "2961kbps",
+    "ffprobe_stream": {
+      "codec_name": "alac",
+      "sample_rate": "96000",
+      "duration": "228.216000",
+      "bit_rate": "2961243"
+    }
+  }
+]

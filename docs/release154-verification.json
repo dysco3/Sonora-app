@@ -1,0 +1,96 @@
+{
+  "versionName": "1.0.154",
+  "versionCode": 155,
+  "nextPublicVersion": "1.0.155",
+  "nextBuildNumber": 156,
+  "apkSha256": "9eec4b8f1d55ec0b539e223374d67f4676229e437965d3946d7da4cccf3a93dd",
+  "packageName": "dev.sonora.sonora",
+  "changes": [
+    "Show only seconds in the settings-list crossfade summary",
+    "Hide the manual-option subtitle while crossfade is disabled; retain its title",
+    "Crossfade repeat-one and repeat-all, preserving the selected repeat mode"
+  ],
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "flutterTestsPassed": 318,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "abi": "arm64-v8a",
+  "nativeAudioLibrariesUnchanged": true,
+  "nativeCrossfadeTests": {
+    "android": {
+      "platform": "android",
+      "seekCancelsSecondary": true,
+      "twoNativeDecodersAdvance": true,
+      "overlapGains": {
+        "out": 0.6235295980833543,
+        "in": 0.23839862457817235
+      },
+      "pauseStopsBothClocks": true,
+      "timing": {
+        "resumeCursorsMs": [
+          6410,
+          402
+        ],
+        "resumeProgress": 0.1796825,
+        "remainingFadeWallMs": 1350,
+        "endCursorsMs": [
+          18,
+          1900
+        ]
+      },
+      "completedAtNextTrackWithoutRestart": 1900,
+      "closeStopsAllDecoders": true,
+      "repeatOneCrossfadesTwiceAndKeepsMode": true,
+      "repeatAllWrapsLastToFirstAndKeepsMode": true
+    },
+    "ios": {
+      "platform": "ios",
+      "seekCancelsSecondary": true,
+      "twoNativeDecodersAdvance": true,
+      "overlapGains": {
+        "out": 0.6218711941252318,
+        "in": 0.2395984528781681
+      },
+      "pauseStopsBothClocks": true,
+      "timing": {
+        "resumeCursorsMs": [
+          6141,
+          295
+        ],
+        "resumeProgress": 0.180664,
+        "remainingFadeWallMs": 1594,
+        "endCursorsMs": [
+          7606,
+          1940
+        ]
+      },
+      "completedAtNextTrackWithoutRestart": 1940,
+      "closeStopsAllDecoders": true,
+      "repeatOneCrossfadesTwiceAndKeepsMode": true,
+      "repeatAllWrapsLastToFirstAndKeepsMode": true
+    }
+  },
+  "descriptionRemoved": true,
+  "summaryManualLabelRemoved": true,
+  "offStateSubtitleHidden": true,
+  "manualOptionTitleRetained": true,
+  "sourceFiles": {
+    "pubspec.yaml": "e1f0c2596ec810db91f7eb5846384b7e625e539a9c8dc46ea8d2fc21da67a4e0",
+    "lib/services/manual_crossfade.dart": "c3bddfa8cff83a3bdb1466b267f06c466aa93cecc9a0200f5627b8c7b872e4c8",
+    "lib/services/player.dart": "65a00c101e2bbfbd665787a5e50571920985beee285ee41ce34f833b00f00e1b",
+    "lib/services/app_settings.dart": "ac134faeaadaea636e3a8ee6685f972ccaee5f88aaf4e0e33aa6f8e3ab7773e4",
+    "lib/ui/app.dart": "2de7b2c0b64e14d0b0155c8b7e36d88805de811579ce72932c197e775fd936de",
+    "lib/ui/manual_crossfade_settings.dart": "de674028389bdb1de035383cfd6298825b344feb56aa1af279bb32caeca11ee2"
+  },
+  "limitations": [
+    "No physical-device listening test",
+    "Native crossfade verification used Android emulator and iOS simulator",
+    "No distribution IPA generated"
+  ]
+}

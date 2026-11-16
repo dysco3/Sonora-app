@@ -1,0 +1,242 @@
+{
+  "apkSha256": "08823c72cf98a191429d9b033618d860bb92d5b4a360d7b865b00f7f3d5faa4a",
+  "originalAppClassesAbsent": true,
+  "originalJaudiotaggerClassesAbsent": true,
+  "scannedDexClasses": 1663,
+  "allNativeAudioLibrariesUnchanged": true,
+  "abis": [
+    "arm64-v8a"
+  ],
+  "targetSdk": 36,
+  "minSdk": 24,
+  "compileSdk": 36,
+  "sdkChangedDuringThisTask": false,
+  "basis": "Integrated 147 behavior; 146 system folder/document picker",
+  "packageName": "dev.sonora.sonora",
+  "versionName": "1.0.146",
+  "versionCode": 150,
+  "sourceVerification": {
+    "engine147PreparationFunctionsUnchanged": [
+      "provideFlutterEngine",
+      "registerDeferredPlugins",
+      "awaitPlaybackBackend",
+      "failPlaybackBackend"
+    ],
+    "folder146FunctionsIdentical": [
+      "pickFolder",
+      "pickDocuments",
+      "persistDocumentPermission",
+      "describeDocument",
+      "enumerateAudioDocuments"
+    ],
+    "playerAndMainUiSourceUnchanged": true,
+    "dartFlutterDependencyVersionsUnchanged": true,
+    "removedOriginalApkBuildInput": true,
+    "removedOriginalNativeAdapters": true
+  },
+  "flutterTestsPassed": 294,
+  "staticAnalysis": "No issues found",
+  "signature": {
+    "v2": true,
+    "developmentKey": true
+  },
+  "zipAlignment16KiB": true,
+  "realFileTagComparison": [
+    {
+      "file": "01.m4a",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "trackNumber": true,
+        "trackTotal": true,
+        "discNumber": true,
+        "discTotal": true,
+        "copyright": true,
+        "artworkSha256": true,
+        "lyricsSha256": true
+      }
+    },
+    {
+      "file": "02.m4a",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "trackNumber": true,
+        "trackTotal": true,
+        "discNumber": true,
+        "discTotal": true,
+        "copyright": true,
+        "artworkSha256": true,
+        "lyricsSha256": true
+      }
+    },
+    {
+      "file": "03.m4a",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "trackNumber": true,
+        "trackTotal": true,
+        "discNumber": true,
+        "discTotal": true,
+        "copyright": true,
+        "artworkSha256": true,
+        "lyricsSha256": true
+      }
+    },
+    {
+      "file": "04.m4a",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "trackNumber": true,
+        "trackTotal": true,
+        "discNumber": true,
+        "discTotal": true,
+        "copyright": true,
+        "artworkSha256": true,
+        "lyricsSha256": true
+      }
+    },
+    {
+      "file": "05.m4a",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "trackNumber": true,
+        "trackTotal": true,
+        "discNumber": true,
+        "discTotal": true,
+        "copyright": true,
+        "artworkSha256": true,
+        "lyricsSha256": true
+      }
+    },
+    {
+      "file": "06.m4a",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "trackNumber": true,
+        "trackTotal": true,
+        "discNumber": true,
+        "discTotal": true,
+        "copyright": true,
+        "artworkSha256": true,
+        "lyricsSha256": true
+      }
+    }
+  ],
+  "userOriginalFiles": [
+    {
+      "file": "01.m4a",
+      "sha256": "cbc76b0509742275d7412cc7d0b4f675436292a0b1927ec7057939b50a8f2dc4",
+      "originalUnchanged": true
+    },
+    {
+      "file": "02.m4a",
+      "sha256": "481882541ee6c0da4ffb38e0d7b9d3317d19c295975b4623bf066b8eb305a3b3",
+      "originalUnchanged": true
+    },
+    {
+      "file": "03.m4a",
+      "sha256": "9968426cb91ff734a84ea5aa7aeba66440b6256cec806b172c9c2b8d6a3605f0",
+      "originalUnchanged": true
+    },
+    {
+      "file": "04.m4a",
+      "sha256": "b5e25b6977c2c6727497abe45e518a99cadbbf7ec7ee2ce728856350ef5ae5a2",
+      "originalUnchanged": true
+    },
+    {
+      "file": "05.m4a",
+      "sha256": "de3be7c5440f12fab7c9b522be9bd99fb9669980b750192c320877da8be1a00d",
+      "originalUnchanged": true
+    },
+    {
+      "file": "06.m4a",
+      "sha256": "cba3d93c47869fa7427bdf565c5344a5a63b96235e486946e0a84a93361f48c4",
+      "originalUnchanged": true
+    }
+  ],
+  "generatedFixtureSavedPcm": [
+    {
+      "fixture": "alac",
+      "beforeAfter": [
+        {
+          "file": "musicolet-alac16.m4a",
+          "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391",
+          "bytes": 6144000
+        },
+        {
+          "file": "final-saved-alac.m4a",
+          "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391",
+          "bytes": 6144000
+        }
+      ]
+    },
+    {
+      "fixture": "dolby",
+      "beforeAfter": [
+        {
+          "file": "long-dolby.m4a",
+          "sha256": "cc1ca8bc730a9c60f335151c9031ba164509150ce6ac3c9c61a98f77f6008c75",
+          "bytes": 1413120
+        },
+        {
+          "file": "final-saved-dolby.m4a",
+          "sha256": "cc1ca8bc730a9c60f335151c9031ba164509150ce6ac3c9c61a98f77f6008c75",
+          "bytes": 1413120
+        }
+      ]
+    }
+  ],
+  "emulatorChecks": {
+    "environment": "Read-only Google Simulator API 37 ARM64, no audio output",
+    "ownMusicPermissionDialog": true,
+    "systemFolderPickerAndSubfolderImport": true,
+    "libraryRetainedAcrossUpdate": true,
+    "ownTagEditorSaveAlacAndEac3M4a": true,
+    "unsavedChangesDiscardPreservesSource": "Flutter widget test",
+    "notification": {
+      "emulator": "Google API 37 ARM64 Simulator, no physical phone",
+      "finalApk": "08823c72cf98a191429d9b033618d860bb92d5b4a360d7b865b00f7f3d5faa4a",
+      "track": "generated ALAC, 60 seconds",
+      "notificationActions": "Previous, Pause/Play, Next, 종료",
+      "playingToPausedToPlaying": true,
+      "listeningTest": false
+    }
+  },
+  "limitations": [
+    "No physical Samsung or OEM Now Bar verification",
+    "No listening test; PCM and media session checks only",
+    "iOS project included but not rebuilt during this task",
+    "ALAC duration is now millisecond precision rather than prior integer seconds",
+    "Not all document providers or ID3 variants tested",
+    "User originals were read only; save tests used generated fixtures"
+  ]
+}

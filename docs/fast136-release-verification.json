@@ -1,0 +1,30 @@
+{
+  "version": "1.0.136+140",
+  "apk_sha256": "988452c766c66632707feace02692aa02b90f1636c1f604069e8ca95d9d1c497",
+  "arm64_only": true,
+  "signature_matches_135": true,
+  "native_audio_libraries_unchanged": true,
+  "135_to_136_update_install": true,
+  "release_cold_queue_restore": {
+    "trackIds": [
+      "qa0",
+      "qa1",
+      "qa2",
+      "qa3",
+      "qa4"
+    ],
+    "shuffleOrder": [
+      2,
+      0,
+      3,
+      1,
+      4
+    ],
+    "index": 3,
+    "positionMs": 3000
+  },
+  "release_media_session": "Lazy idle metadata with QA 3, no auto playback",
+  "existing_repeat_lyrics_sort_preserved": true,
+  "native_player_not_created_on_launch": true,
+  "physical_phone": false
+}

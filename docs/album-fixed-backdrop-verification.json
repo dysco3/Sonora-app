@@ -1,0 +1,83 @@
+{
+  "version": "1.0.104+108",
+  "static_analysis": "passed",
+  "targeted_album_tests": 27,
+  "previous_full_tests": {
+    "version": "1.0.100+104",
+    "passed": 166
+  },
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "android_release_install_and_cold_launch": "passed",
+  "single_quality_album": "passed",
+  "mixed_quality_album_labels": [
+    "Dolby Atmos",
+    "고해상도 무손실",
+    "무손실",
+    "AAC"
+  ],
+  "mixed_quality_labels_checked": "passed",
+  "dolby_first": "passed",
+  "dot_separators": "passed",
+  "codec_deduplication": "passed",
+  "atmos_not_inferred_from_eac3_or_multichannel": "passed",
+  "ios_album_cover_top": 0,
+  "ios_album_title_top": 458,
+  "existing_cover_and_title_position": "preserved",
+  "shared_background": "single_full_viewport_layer",
+  "only_album_details_expand": "passed",
+  "bottom_controls_fixed": "passed",
+  "background_fixed_full_viewport": "passed",
+  "background_opaque_before_details_expand": "passed",
+  "content_only_dim_removed": "passed",
+  "quality_name_spaces_restored": "passed",
+  "header_reference_gaps": [
+    0,
+    0,
+    16
+  ],
+  "separator_token": " · ",
+  "separator_style_matches_genre_year": "passed",
+  "separator_width_matches_genre_year": "passed",
+  "extra_artist_gaps_removed": true,
+  "header_height_compensation": 16,
+  "audio_engine_unchanged": true,
+  "physical_device_fps_or_listening_test": false,
+  "ios_reference_separator_width": 11.543750762939453,
+  "ios_frame_measurements": {
+    "beautiful": {
+      "opening_frames": 6,
+      "closing_frames": 22,
+      "total_frames": 181,
+      "mini_rect": [
+        14.0,
+        781.0,
+        412.0,
+        62.0
+      ],
+      "navigation_rect": [
+        0.0,
+        846.0,
+        440.0,
+        110.0
+      ]
+    },
+    "echo": {
+      "opening_frames": 17,
+      "closing_frames": 22,
+      "total_frames": 194,
+      "mini_rect": [
+        14.0,
+        781.0,
+        412.0,
+        62.0
+      ],
+      "navigation_rect": [
+        0.0,
+        846.0,
+        440.0,
+        110.0
+      ]
+    }
+  }
+}

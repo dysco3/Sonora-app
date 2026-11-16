@@ -1,0 +1,107 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "d0dbe38dc419e8e0de77b8aacfd217342864fc86e7288e96aae4eec3ec405d7a",
+  "versionName": "1.0.146",
+  "versionCode": 150,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "abis": [
+    "arm64-v8a"
+  ],
+  "flutterTestsPassed": 298,
+  "staticAnalysis": "No issues found",
+  "nativePathComparison": {
+    "results": [
+      {
+        "mode": "legacy146-uri",
+        "round": 1,
+        "count": 617,
+        "tapToPositionAdvanceMs": 4476.186,
+        "positionMs": 262,
+        "largestEventLoopGapMs": 3798.8,
+        "decoderSourceScheme": "content",
+        "libraryIdentityScheme": "content",
+        "errors": []
+      },
+      {
+        "mode": "integrated147-path",
+        "round": 1,
+        "count": 617,
+        "tapToPositionAdvanceMs": 427.048,
+        "positionMs": 259,
+        "largestEventLoopGapMs": 34.465,
+        "decoderSourceScheme": "file",
+        "libraryIdentityScheme": "",
+        "errors": []
+      },
+      {
+        "mode": "fixed-uri",
+        "round": 1,
+        "count": 617,
+        "tapToPositionAdvanceMs": 460.249,
+        "positionMs": 252,
+        "largestEventLoopGapMs": 26.908,
+        "decoderSourceScheme": "file",
+        "libraryIdentityScheme": "content",
+        "errors": []
+      },
+      {
+        "mode": "fixed-uri",
+        "round": 2,
+        "count": 617,
+        "tapToPositionAdvanceMs": 461.717,
+        "positionMs": 257,
+        "largestEventLoopGapMs": 29.25,
+        "decoderSourceScheme": "file",
+        "libraryIdentityScheme": "content",
+        "errors": []
+      },
+      {
+        "mode": "integrated147-path",
+        "round": 2,
+        "count": 617,
+        "tapToPositionAdvanceMs": 391.183,
+        "positionMs": 268,
+        "largestEventLoopGapMs": 23.736,
+        "decoderSourceScheme": "file",
+        "libraryIdentityScheme": "",
+        "errors": []
+      },
+      {
+        "mode": "legacy146-uri",
+        "round": 2,
+        "count": 617,
+        "tapToPositionAdvanceMs": 730.178,
+        "positionMs": 264,
+        "largestEventLoopGapMs": 254.116,
+        "decoderSourceScheme": "content",
+        "libraryIdentityScheme": "content",
+        "errors": []
+      }
+    ],
+    "environment": "Google API 37 ARM64 emulator; synthetic audio; no listening test"
+  },
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "originalAppClassesAbsent": true,
+  "scannedDexClasses": 1665,
+  "scope": {
+    "libraryUriIdentityPreserved": true,
+    "folder146PickerUnchanged": true,
+    "tagReadWriteUnchanged": true,
+    "mainUiUnchanged": true,
+    "audioBufferPcmAndModePoliciesUnchanged": true
+  },
+  "limitations": [
+    "Same-engine source-path comparison, not a full original 147 APK cold-start benchmark",
+    "Google API 37 ARM64 emulator, synthetic ALAC only for native timing",
+    "No physical-device listening test or iOS rebuild",
+    "Provider-only documents retain URI fallback; their latency may remain"
+  ],
+  "releaseInstalledAndLibraryVisible": true
+}

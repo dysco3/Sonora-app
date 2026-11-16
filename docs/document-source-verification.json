@@ -1,0 +1,50 @@
+{
+  "version": "1.0.132+136",
+  "platform_scope": "Android only; iOS imports still copy to app storage",
+  "source_registration": "Persistent read-only SAF document URI, no audio copy",
+  "selection": "ACTION_OPEN_DOCUMENT (multiple files) and ACTION_OPEN_DOCUMENT_TREE (recursive)",
+  "deduplication": "Provider authority + document ID; individual/tree selection deduplicated",
+  "metadata": "Native granted descriptor duplicated for synchronous pread; no reopening provider path, no temporary audio file",
+  "artwork": "Embedded cover only is cached, audio unchanged",
+  "lyrics": "Original document read with existing timestamp/plain lyric parser",
+  "compatibility": "Existing copied audio and playlists preserved; no automatic conversion/deletion",
+  "limits": [
+    "Original moves/deletion/revoked grants require selection again",
+    "No automatic folder watching",
+    "Different documents with identical bytes are distinct",
+    "Nonseekable provider streams rejected; no hidden fallback copy"
+  ],
+  "tests_passed": 225,
+  "new_regression_tests": 7,
+  "analyzer": "passed",
+  "android_system_picker_and_native_audio": {
+    "file_selection": "passed",
+    "folder_selection": "passed",
+    "single_tree_deduplication": "passed",
+    "private_audio_copy_count": 0,
+    "ALAC_bits": [
+      16,
+      24
+    ],
+    "sampleRate": 96000,
+    "metadata_and_lyrics": "passed",
+    "seek_pause_queue": "passed",
+    "new_process_without_reselecting": "passed"
+  },
+  "android_release": {
+    "version": "1.0.132+136",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "2611fad78c35f440f85b740692217d3c439792c3790a61da923507f8960d8e54",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "native_binary_comparison_note": "Compared with the retained 1.0.131 ARM64 APK; all native libraries except Flutter/app are identical",
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_device_or_speaker_listening": false,
+  "audio_backend_and_native_libraries": "unchanged from 131; mpv/OpenSL ES and existing PCM normalization retained"
+}

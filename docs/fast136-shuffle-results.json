@@ -1,0 +1,603 @@
+{
+  "shuffleLatency": [
+    {
+      "phase": "cold-shuffle",
+      "loadedCount": 617,
+      "selectedCount": 617,
+      "shuffle": true,
+      "moves": 0,
+      "moveTotalMs": 0.0,
+      "events": [
+        {
+          "event": "tap",
+          "ms": 0.0
+        },
+        {
+          "event": "app.loadTracks.begin",
+          "ms": 0.041
+        },
+        {
+          "event": "bridge.repeat.begin",
+          "ms": 75.854
+        },
+        {
+          "event": "bridge.repeat.end",
+          "ms": 85.403,
+          "durationMs": 9.55,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleMode.all.begin",
+          "ms": 85.41
+        },
+        {
+          "event": "bridge.shuffleMode.all.end",
+          "ms": 108.794,
+          "durationMs": 23.384,
+          "moves": 0
+        },
+        {
+          "event": "bridge.load.begin",
+          "ms": 111.026
+        },
+        {
+          "event": "bridge.load.end",
+          "ms": 312.047,
+          "durationMs": 201.023,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleOrder.begin",
+          "ms": 312.584
+        },
+        {
+          "event": "mpv.play.begin",
+          "ms": 368.727
+        },
+        {
+          "event": "bridge.shuffleOrder.end",
+          "ms": 542.008,
+          "durationMs": 229.425,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 542.111
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 542.567
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 606.652,
+          "durationMs": 64.543,
+          "moves": 0
+        },
+        {
+          "event": "app.loadTracks.end",
+          "ms": 606.659,
+          "durationMs": 606.619,
+          "moves": 0
+        },
+        {
+          "event": "startTracksReturned",
+          "ms": 606.662
+        },
+        {
+          "event": "nativeAudioPtsObserved",
+          "ms": 650.074
+        }
+      ]
+    },
+    {
+      "phase": "play-all-after-shuffle",
+      "loadedCount": 617,
+      "selectedCount": 617,
+      "shuffle": false,
+      "moves": 0,
+      "moveTotalMs": 0.0,
+      "events": [
+        {
+          "event": "tap",
+          "ms": 0.0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 0.334
+        },
+        {
+          "event": "bridge.shuffleMode.none.begin",
+          "ms": 2.77
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 11.379,
+          "durationMs": 11.051,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleMode.none.end",
+          "ms": 16.608,
+          "durationMs": 13.84,
+          "moves": 0
+        },
+        {
+          "event": "app.loadTracks.begin",
+          "ms": 16.699
+        },
+        {
+          "event": "bridge.seek.begin",
+          "ms": 18.02
+        },
+        {
+          "event": "bridge.seek.end",
+          "ms": 38.961,
+          "durationMs": 20.941,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 39.074
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 39.813
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 40.192
+        },
+        {
+          "event": "mpv.play.begin",
+          "ms": 50.332
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 69.446
+        },
+        {
+          "event": "mpv.play.end",
+          "ms": 81.027,
+          "durationMs": 30.699,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 84.075
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 84.526,
+          "durationMs": 0.452,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 84.714
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 85.232,
+          "durationMs": 0.52,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 166.019
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 201.419,
+          "durationMs": 162.345,
+          "moves": 0
+        },
+        {
+          "event": "app.loadTracks.end",
+          "ms": 201.424,
+          "durationMs": 184.726,
+          "moves": 0
+        },
+        {
+          "event": "startTracksReturned",
+          "ms": 201.426
+        },
+        {
+          "event": "nativeAudioPtsObserved",
+          "ms": 201.47
+        }
+      ]
+    },
+    {
+      "phase": "warm-shuffle",
+      "loadedCount": 617,
+      "selectedCount": 617,
+      "shuffle": true,
+      "moves": 0,
+      "moveTotalMs": 0.0,
+      "events": [
+        {
+          "event": "tap",
+          "ms": 0.0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 0.22
+        },
+        {
+          "event": "bridge.shuffleMode.all.begin",
+          "ms": 2.931
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 5.235,
+          "durationMs": 5.019,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleMode.all.end",
+          "ms": 11.753,
+          "durationMs": 8.824,
+          "moves": 0
+        },
+        {
+          "event": "app.loadTracks.begin",
+          "ms": 19.23
+        },
+        {
+          "event": "bridge.seek.begin",
+          "ms": 25.401
+        },
+        {
+          "event": "bridge.seek.end",
+          "ms": 50.227,
+          "durationMs": 24.828,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleOrder.begin",
+          "ms": 50.585
+        },
+        {
+          "event": "bridge.shuffleOrder.end",
+          "ms": 63.01,
+          "durationMs": 12.425,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 63.067
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 63.484
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 63.654,
+          "durationMs": 0.171,
+          "moves": 0
+        },
+        {
+          "event": "mpv.play.begin",
+          "ms": 64.455
+        },
+        {
+          "event": "mpv.play.end",
+          "ms": 90.248,
+          "durationMs": 25.794,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 90.476
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 90.675,
+          "durationMs": 0.2,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 91.188
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 91.96,
+          "durationMs": 0.774,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 95.881,
+          "durationMs": 55.689,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 122.878,
+          "durationMs": 53.433,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 131.759
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 133.842,
+          "durationMs": -32.175,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 179.609,
+          "durationMs": 116.543,
+          "moves": 0
+        },
+        {
+          "event": "app.loadTracks.end",
+          "ms": 179.618,
+          "durationMs": 160.393,
+          "moves": 0
+        },
+        {
+          "event": "startTracksReturned",
+          "ms": 179.62
+        },
+        {
+          "event": "nativeAudioPtsObserved",
+          "ms": 179.671
+        }
+      ]
+    },
+    {
+      "phase": "repeat-shuffle",
+      "loadedCount": 617,
+      "selectedCount": 617,
+      "shuffle": true,
+      "moves": 0,
+      "moveTotalMs": 0.0,
+      "events": [
+        {
+          "event": "tap",
+          "ms": 0.0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 0.22
+        },
+        {
+          "event": "bridge.shuffleMode.all.begin",
+          "ms": 0.776
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 2.797,
+          "durationMs": 2.581,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleMode.all.end",
+          "ms": 2.889,
+          "durationMs": 2.114,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 3.041
+        },
+        {
+          "event": "app.loadTracks.begin",
+          "ms": 3.541
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 4.978,
+          "durationMs": 1.938,
+          "moves": 0
+        },
+        {
+          "event": "bridge.seek.begin",
+          "ms": 4.983
+        },
+        {
+          "event": "bridge.seek.end",
+          "ms": 34.936,
+          "durationMs": 29.954,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleOrder.begin",
+          "ms": 35.636
+        },
+        {
+          "event": "bridge.shuffleOrder.end",
+          "ms": 48.694,
+          "durationMs": 13.059,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 48.763
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 51.292
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 51.474,
+          "durationMs": 0.183,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 51.592
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 51.771,
+          "durationMs": 0.18,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 51.835
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 53.006,
+          "durationMs": 1.171,
+          "moves": 0
+        },
+        {
+          "event": "mpv.play.begin",
+          "ms": 54.398
+        },
+        {
+          "event": "mpv.play.end",
+          "ms": 74.443,
+          "durationMs": 20.046,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 109.456
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 123.324,
+          "durationMs": 74.563,
+          "moves": 0
+        },
+        {
+          "event": "app.loadTracks.end",
+          "ms": 123.33,
+          "durationMs": 119.789,
+          "moves": 0
+        },
+        {
+          "event": "startTracksReturned",
+          "ms": 123.331
+        },
+        {
+          "event": "nativeAudioPtsObserved",
+          "ms": 123.389
+        }
+      ]
+    },
+    {
+      "phase": "replace-617-with-5-shuffle",
+      "loadedCount": 617,
+      "selectedCount": 5,
+      "shuffle": true,
+      "moves": 0,
+      "moveTotalMs": 0.0,
+      "events": [
+        {
+          "event": "tap",
+          "ms": 0.0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 0.095
+        },
+        {
+          "event": "bridge.shuffleMode.all.begin",
+          "ms": 0.275
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 1.248,
+          "durationMs": 1.153,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleMode.all.end",
+          "ms": 1.332,
+          "durationMs": 1.058,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 1.464
+        },
+        {
+          "event": "app.loadTracks.begin",
+          "ms": 1.887
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 1.901,
+          "durationMs": 0.437,
+          "moves": 0
+        },
+        {
+          "event": "bridge.load.begin",
+          "ms": 1.984
+        },
+        {
+          "event": "bridge.load.end",
+          "ms": 169.636,
+          "durationMs": 167.653,
+          "moves": 0
+        },
+        {
+          "event": "bridge.shuffleOrder.begin",
+          "ms": 169.971
+        },
+        {
+          "event": "mpv.play.begin",
+          "ms": 170.585
+        },
+        {
+          "event": "bridge.shuffleOrder.end",
+          "ms": 207.534,
+          "durationMs": 37.564,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 207.564
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 209.679
+        },
+        {
+          "event": "mpv.play.end",
+          "ms": 229.789,
+          "durationMs": 59.205,
+          "moves": 0
+        },
+        {
+          "event": "settings.queueSnapshot.begin",
+          "ms": 231.209
+        },
+        {
+          "event": "settings.queueSnapshot.end",
+          "ms": 233.073,
+          "durationMs": 25.51,
+          "moves": 0
+        },
+        {
+          "event": "app.loadTracks.end",
+          "ms": 233.076,
+          "durationMs": 231.19,
+          "moves": 0
+        },
+        {
+          "event": "startTracksReturned",
+          "ms": 233.077
+        },
+        {
+          "event": "nativeAudioPtsObserved",
+          "ms": 233.153
+        }
+      ]
+    }
+  ],
+  "skipOldOrder": false
+}

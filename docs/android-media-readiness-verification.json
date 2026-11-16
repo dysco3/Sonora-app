@@ -1,0 +1,119 @@
+{
+  "status": "built, verified and packaged",
+  "same_phone_cause_confirmed": false,
+  "reproduced_in_app_code": [
+    "buffering=false arriving before open completion leaves load pending",
+    "missed buffering-end callback leaves state buffering despite native ready snapshot"
+  ],
+  "before_fix": {
+    "tests": 6,
+    "failed": 3
+  },
+  "after_fix": {
+    "bridge_regression_tests": 9,
+    "playback_update_tests": 6,
+    "all_passed": true,
+    "static_analysis": "passed"
+  },
+  "native_android": {
+    "platform": "Android emulator",
+    "same_phone_reproduction": false,
+    "phases": [
+      {
+        "phase": "initial24",
+        "ack": "test harness acknowledgement",
+        "expectedNativeState": 3,
+        "engineProcessing": "ready",
+        "serviceProcessing": "ready",
+        "positionMs": 246,
+        "track": "ALAC 24",
+        "nativeState": 3
+      },
+      {
+        "phase": "paused24",
+        "ack": "test harness acknowledgement",
+        "expectedNativeState": 2,
+        "engineProcessing": "ready",
+        "serviceProcessing": "ready",
+        "positionMs": 226,
+        "track": "ALAC 24",
+        "nativeState": 2
+      },
+      {
+        "phase": "resumed24",
+        "ack": "test harness acknowledgement",
+        "expectedNativeState": 3,
+        "engineProcessing": "ready",
+        "serviceProcessing": "ready",
+        "positionMs": 238,
+        "track": "ALAC 24",
+        "nativeState": 3
+      },
+      {
+        "phase": "next16",
+        "ack": "test harness acknowledgement",
+        "expectedNativeState": 3,
+        "engineProcessing": "ready",
+        "serviceProcessing": "ready",
+        "positionMs": 1,
+        "track": "ALAC 24",
+        "nativeState": 3
+      },
+      {
+        "phase": "previous24",
+        "ack": "test harness acknowledgement",
+        "expectedNativeState": 3,
+        "engineProcessing": "ready",
+        "serviceProcessing": "ready",
+        "positionMs": 0,
+        "track": "ALAC 16",
+        "nativeState": 3
+      },
+      {
+        "phase": "reordered24",
+        "ack": "test harness acknowledgement",
+        "expectedNativeState": 3,
+        "engineProcessing": "ready",
+        "serviceProcessing": "ready",
+        "positionMs": 460,
+        "track": "ALAC 16",
+        "nativeState": 3
+      },
+      {
+        "phase": "background24",
+        "ack": "test harness acknowledgement",
+        "expectedNativeState": 3,
+        "engineProcessing": "ready",
+        "serviceProcessing": "ready",
+        "positionMs": 721,
+        "track": "ALAC 24",
+        "nativeState": 3
+      }
+    ],
+    "background_verification": {
+      "native_session_snapshot": "before Home",
+      "after_Home": "engine and app state checked ready/playing after 800ms; no post-Home native snapshot"
+    }
+  },
+  "audio_processing_changed": false,
+  "source_sha256": {
+    "vendor/just_audio_media_kit/lib/mediakit_player.dart": "35239fb717ed19c3d3c82e36f8e1fd10be642c5e22410435936e1e929f74cb7b",
+    "test/media_kit_readiness_test.dart": "7ccbe38a6d9a6c304bb7a74d2f88a393be140bb100e8e5a0b4be88d3f6c4658b",
+    "integration_test/android_media_state_test.dart": "83f7128895ca9fcd354db8a6d0b171ab3ba76051eec40e8faf9087f483c1169e"
+  },
+  "version": "1.0.114+118",
+  "release": {
+    "version": "1.0.114+118",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "2d06414c66440c4c5b092184c6746d3f1f131bcd893b2fbea93895aba4db4bdd",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "ui_change": "removed additional Now Playing album-color overlay; album detail preserved; discarded tab-bar blur excluded"
+}

@@ -1,0 +1,429 @@
+{
+  "version": "1.0.138+142",
+  "startup": {
+    "firstFrameMs": 39.479,
+    "initializeMs": 1033.359,
+    "libraryVisibleMs": 1173.043,
+    "savedQueueRestoredMs": 1174.466,
+    "sourcePreparedBeforeInteractiveLibrary": true,
+    "firstTapToPlayingMs": 4.842999999999847,
+    "firstTapTo250msPositionAdvanceMs": 629.2649999999999,
+    "savedCount": 617,
+    "resumeIndex": 308,
+    "resumePositionMs": 3584
+  },
+  "android_modes": {
+    "modeTransitions": [
+      {
+        "phase": "shuffle-with-repeat-all",
+        "index": 2,
+        "order": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "next-matches-shuffled-queue",
+        "index": 1,
+        "order": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "tap-matches-shuffled-queue",
+        "index": 4,
+        "order": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "unshuffle",
+        "index": 4,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "reorder-while-shuffled",
+        "index": 4,
+        "order": [
+          4,
+          0,
+          3,
+          1,
+          2
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "repeat-one-with-shuffle",
+        "index": 4,
+        "order": [
+          4,
+          0,
+          3,
+          1,
+          2
+        ],
+        "repeat": "one",
+        "shuffle": true
+      },
+      {
+        "phase": "play-all-disables-repeat",
+        "index": 0,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "off",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-one",
+        "index": 1,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "header-shuffle-disables-repeat",
+        "index": 3,
+        "order": [
+          1,
+          4,
+          0,
+          3,
+          2
+        ],
+        "repeat": "off",
+        "shuffle": true
+      },
+      {
+        "phase": "song-disables-shuffle-restores-repeat",
+        "index": 2,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-all",
+        "index": 4,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "paused-restart",
+        "index": 4,
+        "order": [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        "positionMs": 3000,
+        "repeat": "all",
+        "shuffle": true,
+        "playing": false
+      },
+      {
+        "phase": "prepared-resume",
+        "index": 4,
+        "positionMs": 3310,
+        "order": [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        "playing": true,
+        "samePreparedNativePlayer": true,
+        "nativeAudioPtsBefore": 3.092277,
+        "nativeAudioPtsAfter": 3.204246,
+        "resumeProcessingStates": [
+          "ready"
+        ]
+      }
+    ]
+  },
+  "ios_modes": {
+    "modeTransitions": [
+      {
+        "phase": "shuffle-with-repeat-all",
+        "index": 2,
+        "order": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "next-matches-shuffled-queue",
+        "index": 4,
+        "order": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "tap-matches-shuffled-queue",
+        "index": 1,
+        "order": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "unshuffle",
+        "index": 1,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "reorder-while-shuffled",
+        "index": 1,
+        "order": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "repeat-one-with-shuffle",
+        "index": 1,
+        "order": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "repeat": "one",
+        "shuffle": true
+      },
+      {
+        "phase": "play-all-disables-repeat",
+        "index": 0,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "off",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-one",
+        "index": 1,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "header-shuffle-disables-repeat",
+        "index": 3,
+        "order": [
+          3,
+          0,
+          2,
+          1,
+          4
+        ],
+        "repeat": "off",
+        "shuffle": true
+      },
+      {
+        "phase": "song-disables-shuffle-restores-repeat",
+        "index": 2,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-all",
+        "index": 4,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "paused-restart",
+        "index": 4,
+        "order": [
+          4,
+          2,
+          0,
+          3,
+          1
+        ],
+        "positionMs": 3000,
+        "repeat": "all",
+        "shuffle": true,
+        "playing": false
+      },
+      {
+        "phase": "prepared-resume",
+        "index": 4,
+        "positionMs": 3001,
+        "order": [
+          4,
+          2,
+          0,
+          3,
+          1
+        ],
+        "playing": true,
+        "samePreparedNativePlayer": null,
+        "nativeAudioPtsBefore": null,
+        "nativeAudioPtsAfter": null,
+        "resumeProcessingStates": [
+          "ready"
+        ]
+      }
+    ]
+  },
+  "release": {
+    "version": "1.0.138+142",
+    "apk_sha256": "02bbd10c58eeb93da4b14d96ab58e28e58acee7675e27d520919d0062c4c26fa",
+    "arm64_only": true,
+    "signature_matches_137": true,
+    "native_audio_libraries_unchanged": true,
+    "137_to_138_update_install": true,
+    "release_cold_queue_restore": {
+      "trackIds": [
+        "qa0",
+        "qa1",
+        "qa2",
+        "qa3",
+        "qa4"
+      ],
+      "shuffleOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "index": 3,
+      "positionMs": 3000
+    },
+    "release_media_session": "Prepared paused QA 3; first mini-player tap starts playing",
+    "release_first_tap_observed_playing_ms": 67.14304100023583,
+    "existing_repeat_lyrics_sort_preserved": true,
+    "saved_source_prepared_on_launch": true,
+    "physical_phone": false
+  },
+  "tests": 254,
+  "analyze": "passed",
+  "source_preparation": "eager selected-source preload before interactive library; no auto play",
+  "unchanged": "UI layout, native audio output configuration, packet recovery",
+  "physical_phone_or_listening_measurement": false,
+  "ios_startup": {
+    "firstFrameMs": 225.263,
+    "initializeMs": 1103.359,
+    "libraryVisibleMs": 1638.574,
+    "savedQueueRestoredMs": 1644.371,
+    "sourcePreparedBeforeInteractiveLibrary": true,
+    "firstTapToPlayingMs": 54.15599999999995,
+    "firstTapTo250msPositionAdvanceMs": 966.8419999999999,
+    "savedCount": 617,
+    "resumeIndex": 308,
+    "resumePositionMs": 3174
+  },
+  "builds": {
+    "android_arm64_release": "passed",
+    "ios_simulator_debug_main": "passed"
+  }
+}

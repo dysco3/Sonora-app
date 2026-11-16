@@ -1,0 +1,53 @@
+{
+  "before": {
+    "beautiful": {
+      "cover": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "heading": 458.0,
+      "play": 544.0,
+      "dpr": 3.0
+    },
+    "echo": {
+      "cover": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "heading": 458.0,
+      "play": 543.0,
+      "dpr": 3.0
+    }
+  },
+  "after": {
+    "beautiful": {
+      "cover": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "heading": 458.0,
+      "play": 544.0,
+      "dpr": 3.0
+    },
+    "echo": {
+      "cover": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "heading": 458.0,
+      "play": 543.0,
+      "dpr": 3.0
+    }
+  },
+  "geometry_unchanged": true,
+  "native_ios_scroll_test": "passed",
+  "capture_waits_for_screenshot_ack": true
+}

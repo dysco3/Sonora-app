@@ -1,0 +1,30 @@
+{
+  "sourceFile": "Apple Music_7.0.0-beta_apks.apk",
+  "apkSha256": "79b92787ac3ea98e846dc5d2c0a7e3911ec9fe8f4a7af7c5f92784104331ed8e",
+  "icons": [
+    {
+      "kind": "dolby_atmos",
+      "resource": "res/drawable/ic_nowplaying_dolby_atmos.xml",
+      "viewport": [
+        83.0,
+        15.0
+      ],
+      "commands": 173,
+      "binarySha256": "606aa8c5805ed876defca5fd60f1454b8c419d13e74bfead672ec41936d81c22",
+      "pathDataSha256": "073ff19147ac922ddc999956202885a12a6d040cf36ed103298c629b423dceb7"
+    },
+    {
+      "kind": "lossless",
+      "resource": "res/drawable/ic_nowplaying_lossless.xml",
+      "viewport": [
+        14.0,
+        9.0
+      ],
+      "commands": 107,
+      "binarySha256": "f2d22b2b514959e69bad6e119ea64eb1d2c6a6671f10628e9f4084647f503dc2",
+      "pathDataSha256": "9b021fff4157e7b7f1984c75cb9315ad5bb9175be6c1647f098074dfb5e45c94"
+    }
+  ],
+  "rendering": "Exact pathData, evenOdd fill and viewport; white foreground tint; no background",
+  "localizedRendering": "Dolby Atmos: full original 83x15 drawable with English wordmark (v21 appearance). Lossless/Hi-Res Lossless: original wave with Korean text. Other quality labels remain Korean."
+}

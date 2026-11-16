@@ -1,0 +1,43 @@
+{
+  "version": "1.0.121+125",
+  "sort_button_location": "same row as play all and shuffle, right aligned",
+  "tested_phone_widths": [
+    390,
+    320
+  ],
+  "sort_and_shuffle_vertical_centers_match": true,
+  "regression_tests_passed": 18,
+  "song_sort_persists_across_restart": true,
+  "repeat_and_lyrics_preferences_preserved": true,
+  "playlist_order_preserved": true,
+  "playlist_add_from_library_preserved": true,
+  "now_playing_code_matches_113": true,
+  "album_detail_code_matches_113": true,
+  "readiness_fix_preserved": true,
+  "static_analysis": "passed",
+  "android_release": {
+    "version": "1.0.121+125",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "009e5e0d03dccbc756135481650f059e15223018e4bd5703f9567960b394dc50",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_device_verification": false,
+  "select_all_and_deselect_all": true,
+  "search_selection_scope": "visible eligible songs",
+  "hidden_selection_preserved": true,
+  "existing_tracks_excluded": true,
+  "unavailable_selection_disabled": true,
+  "actual_save_and_reload_verified": true,
+  "playlist_overview_play_controls_hidden": true,
+  "playlist_detail_controls_preserved": true,
+  "playlist_play_all_uses_saved_order": true,
+  "return_to_overview_hides_controls": true,
+  "return_to_library_restores_controls": true
+}

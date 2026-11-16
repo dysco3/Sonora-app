@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-23",
+  "version": "1.0.146+150",
+  "apkSha256": "a5d510b2b10828559297ff27cc03236e0d0f0c4471e6f85d0c853c3cb221b7df",
+  "arm64ReleaseBuild": true,
+  "targetedImportTests": 15,
+  "dartAnalyze": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KB": true,
+  "playbackAndNativeTagEngineSemanticsUnchanged": true,
+  "engineDexBinaryIdentical": false,
+  "engineDexDifference": "Reassembled after cache cleanup; all 595 classes instructions, annotations, fields, parameters, exceptions and debug items compare identical. Serialization ordering differs.",
+  "permissionsFileSelectionAndUiLayoutUnchanged": true,
+  "progressExample": "가져오는 중 · 1 / 100곡",
+  "countsSupportedSongsOnly": true,
+  "duplicatesAndReadFailuresAdvanceCurrentNumber": true,
+  "physicalDevicePickerTestedThisTurn": false
+}

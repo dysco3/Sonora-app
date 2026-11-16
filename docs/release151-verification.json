@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "71982f6665d92b24fe05858b90f409e9f167da79ae7ccb91cf8baee5ca5366cd",
+  "versionName": "1.0.151",
+  "versionCode": 152,
+  "nextPublicVersion": "1.0.152",
+  "nextBuildNumber": 153,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "changes": [
+    "Set mobile card-to-navigation gap to -2 logical pixels",
+    "Map dismissal fade directly to drag and settling progress; remove early saturation at 30 percent movement",
+    "Keep current close threshold, card geometry, bottom navigation and playback behavior"
+  ],
+  "flutterTestsPassed": 301,
+  "focusedTestsPassed": 7,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "tagAndPlaybackCodeUnchanged": true,
+  "limitations": [
+    "Android ARM64 release build and Flutter widget tests; no physical-device validation",
+    "iOS not rebuilt for this release"
+  ]
+}

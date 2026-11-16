@@ -1,0 +1,33 @@
+{
+  "formats": {
+    "tone.m4a": {
+      "readWrite": true,
+      "noOpPreservesBytes": true
+    },
+    "tone-alac16-96k.m4a": {
+      "readWrite": true,
+      "noOpPreservesBytes": true
+    },
+    "tone-alac24-96k.m4a": {
+      "readWrite": true,
+      "noOpPreservesBytes": true
+    },
+    "tone.mp3": {
+      "readWrite": true,
+      "noOpPreservesBytes": true
+    },
+    "tone.flac": {
+      "readWrite": true,
+      "noOpPreservesBytes": true
+    },
+    "sonora-tone.wav": {
+      "readWrite": true,
+      "noOpPreservesBytes": true
+    }
+  },
+  "webpAndAllMp4Fields": true,
+  "deleteArtworkAndField": true,
+  "missingSourceErrors": true,
+  "rawStreamTagUnsupported": true,
+  "temporaryCacheEmpty": true
+}

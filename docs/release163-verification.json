@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-05",
+  "versionName": "1.0.163",
+  "versionCode": 164,
+  "nextPublicVersion": "1.0.164",
+  "nextBuildNumber": 165,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "97ca9398f7ac4a58752749f8c1d9a3ccd34410e78dcb65c21e52cc6713f9b30c",
+  "apkSizeBytes": 30436241,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "flutterTestsPassed": 4,
+  "previousFullSuiteTestsPassed": 406,
+  "fullSuiteRerun": false,
+  "staticAnalysis": "No issues found",
+  "changedSourcesMatch4PassedBackupUiTests": true,
+  "onlyVersionMetadataAndDocsChangedAfterTests": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches162": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "backupEncryptionAndCompatibilityUnchanged": true,
+  "backupUiMentionsEncryption": false,
+  "androidSaveDialogTitleNotUsedByPlugin": true,
+  "androidFilePickerConnectionChanged": false,
+  "productionFilesChanged": [
+    "lib/services/backup_files.dart",
+    "lib/ui/backup_settings.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical Android installation or listening test",
+    "No release APK runtime smoke test; no emulator started",
+    "iOS source included, no IPA built; sound check remains Android only"
+  ],
+  "sourceFiles": {
+    "lib/services/backup_files.dart": "3f29ef1b5babdd3c2a5f4c62ba377ec37ff32333b6454f4c4e04fabcf228a4e1",
+    "lib/ui/backup_settings.dart": "eae9cb874bccb2bb91c6dd762ed53bdf14694d931b1431e757a29dcdd4fcc7c1",
+    "pubspec.yaml": "1789bb3077395381674c8b5532c69cc0caf3ab961a0f24a5d01e216153944930"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "formats": [
+    "AAC/M4A",
+    "ALAC16/96k",
+    "ALAC24/96k",
+    "MP3",
+    "FLAC",
+    "WAV"
+  ],
+  "transports": [
+    "direct",
+    "file URI",
+    "document local path",
+    "reopenable document FD",
+    "non-seekable/private-provider temporary fallback"
+  ],
+  "transportLogCounts": {
+    "local": 6,
+    "descriptor": 6,
+    "temporary": 25
+  },
+  "sourceFilesUnchanged": true,
+  "temporaryFilesRemovedOnSuccessAndFailure": true,
+  "revokedGrantPropagates": true,
+  "tagResultCacheNotReintroduced": true,
+  "physicalPhoneTested": false,
+  "testHarnessRepair": "Added test anonymous ContextWrapper class to test-only DEX; app code unchanged"
+}

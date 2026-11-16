@@ -1,0 +1,11 @@
+# Sonora Android output configuration (1.0.57)
+
+The existing `configurePlaybackCache` hook runs from `_configure()` before `ready()` completes and the first source opens. Android retains v56 disk-cache-off, `audio-buffer=1.0` seconds and `opensles-buffer-size-in-ms=500`. V57 adds `prefetch-playlist=yes` (open the next entry after the current file has been read) and `audio-format=float` (request a common decoded PCM output format for 16/24-bit files).
+
+For indexed seeks to an unclipped entry at position zero, the bridge uses `jump` alone instead of immediately sending a redundant `seek 0` before the new file is loaded. Pending old seeks are cleared on indexed jumps. Clipped/nonzero seeks retain their existing behavior. The original-file test previously exposed native seek-command errors during rapid transitions.
+
+No fixed sample rate, channel count, volume, pitch, file rewrite or iOS backend change is requested. `gapless-audio` remains the native `weak` default; forcing `yes` could retain the first file's rate for later files. Float PCM can represent normalized 16/24-bit integer samples, but native conversion, mixer, volume and physical output remain distinct from source quality labels and are not a bit-perfect guarantee. Prefetch can consume additional memory/read activity and cannot predict backward skips or playlist edits; native QA includes manual jumps and queue reorder.
+
+`integration_test/android_track_transition_test.dart` reads native options, verifies 16/24-bit 96kHz float output and subsequent 44.1kHz output, then exercises real SonoraPlayer automatic/manual 24-to-16-bit transitions, repeat, pause/resume and queue reorder. Local original-file testing substitutes two private QA assets removed before release packaging. The permanent assets are synthetic tones. The earlier output-buffer integration test still covers ALAC foreground/background playback and controls. Neither test is a physical phone sound measurement or proof of the user's dropout cause.
+
+References: https://mpv.io/manual/stable/#options-prefetch-playlist , https://mpv.io/manual/stable/#options-audio-format , https://mpv.io/manual/stable/#options-gapless-audio , https://mpv.io/manual/stable/#options-audio-buffer . Preserve upstream licensing and other bridge behavior.

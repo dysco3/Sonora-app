@@ -1,0 +1,126 @@
+{
+  "versionName": "1.0.156",
+  "versionCode": 157,
+  "nextPublicVersion": "1.0.157",
+  "nextBuildNumber": 158,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "5676462e36a16081ba56baf4aa45fd967b34040fe00fa49f8bf531f7592ccbb2",
+  "abi": "arm64-v8a",
+  "flutterTestsPassed": 342,
+  "staticAnalysis": "No issues found",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "signatureMatches155": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "uiSettingsPermissionsPlaybackEngineAndCrossfadeUnchanged": true,
+  "folderNativeTest": {
+    "originalReferences": true,
+    "audioCopies": 0,
+    "observerAddsUpdatesDeletes": true,
+    "idAndPlaylistPreserved": true,
+    "restartPersistsSyncState": true,
+    "unchangedFilesNotReparsed": true,
+    "settingsAdded": false,
+    "externalFixtureUnchangedBySync": true
+  },
+  "soundCheckNativeRecords": [
+    {
+      "index": 0,
+      "volume": 85.769592,
+      "linearGain": 0.6309573917285234,
+      "expectedLinearPercent": 63.095734,
+      "codec": "aac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    },
+    {
+      "index": 2,
+      "volume": 85.769592,
+      "linearGain": 0.6309573917285234,
+      "expectedLinearPercent": 63.095734,
+      "codec": "aac"
+    },
+    {
+      "index": 2,
+      "volume": 100.0,
+      "linearGain": 1.0,
+      "expectedLinearPercent": 100.0,
+      "codec": "aac"
+    },
+    {
+      "index": 2,
+      "volume": 85.769592,
+      "linearGain": 0.6309573917285234,
+      "expectedLinearPercent": 63.095734,
+      "codec": "aac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    },
+    {
+      "index": 1,
+      "volume": 100.0,
+      "linearGain": 1.0,
+      "expectedLinearPercent": 100.0,
+      "codec": "alac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    }
+  ],
+  "changes": [
+    "Automatic sync of granted Android folders without extra settings",
+    "Coalesced changes and resume/start refresh; preserve ID/added/playlist",
+    "Lossless whole-track loudness adjustment and quiet-track boost",
+    "Read track ReplayGain in supported ALAC/FLAC/WAVE/MP3 metadata, cap by peak when available"
+  ],
+  "limitations": [
+    "No physical-phone listening test; Android emulator used with no-audio",
+    "Missing loudness metadata retains unity; no full-track loudness scan added",
+    "No new iOS sound check implementation; no distribution IPA generated"
+  ],
+  "sourceFiles": {
+    "pubspec.yaml": "0bec79bb137f64871e97908cad9d7c07a8156edfd7c8f323e5389cd613eeea1a",
+    "lib/main.dart": "fe7dfdc6b2a040d2846b2b143348c816a51b3843a22119e8e3a18306dba52854",
+    "lib/services/library.dart": "624dec9fbc6bec9b846ce3f6ef1ea93e3259079e8a6afed3756fc1a07fce1c8c",
+    "lib/services/library_folder_sync.dart": "4530ef9aaa501aed15e643c1714ea3baa213ef09eac392f1fc8f66b1b014a372",
+    "lib/services/folder_sync.dart": "cd4396bfc72f2089b932512e5929d234dbcbf0f5d2424db84d44491db144d132",
+    "lib/services/sound_check.dart": "984ba19dda0da1d171b205f0a0d07a2579eb0771e7a2a0f0e22dc111857832d4",
+    "lib/services/sound_check_tags.dart": "3544378dedac617747aa87b36b6e8a879877d3250bd5bb3e5b64025aa1759321",
+    "android/app/src/main/kotlin/dev/sonora/sonora/FolderLibrarySync.kt": "f3303f9400a462ca2a6ef9e8d31f8b93b18a58b57f0bf93060eefde493b664bf",
+    "android/app/src/main/kotlin/dev/sonora/sonora/SonoraActivity.kt": "6d418175acb3f3a40a8c288a53bb17279001e3530dfd9bd7b3841f5bd065d529"
+  },
+  "releaseSmokeTest": {
+    "installedReleaseVersion": "1.0.156",
+    "build": 157,
+    "libraryVisible": true,
+    "fatalException": false,
+    "missingPluginException": false,
+    "nativeDecoderLoaded": true
+  }
+}

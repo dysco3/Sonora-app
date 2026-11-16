@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-02",
+  "versionName": "1.0.159",
+  "versionCode": 160,
+  "nextPublicVersion": "1.0.160",
+  "nextBuildNumber": 161,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "2fe0743490a9c4ae2e73a9d78de0dc433c0f9d6c48b536c1e76f70a3cee5310c",
+  "apkSizeBytes": 30370561,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "flutterTestsPassed": 359,
+  "staticAnalysis": "No issues found",
+  "signatureMatches158": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "changes": {
+    "changed": [
+      "integration_test/manual_crossfade_test.dart",
+      "lib/services/app_settings.dart",
+      "lib/services/player.dart",
+      "lib/ui/app.dart",
+      "pubspec.lock",
+      "pubspec.yaml",
+      "test/manual_crossfade_test.dart"
+    ],
+    "added": [
+      "lib/ui/audio_settings.dart",
+      "lib/ui/manual_crossfade_controls.dart",
+      "test/pause_on_disconnect_test.dart",
+      "vendor/just_audio/CHANGELOG.md",
+      "vendor/just_audio/LICENSE",
+      "vendor/just_audio/README.md",
+      "vendor/just_audio/SONORA_PATCH.md",
+      "vendor/just_audio/analysis_options.yaml",
+      "vendor/just_audio/android/build.gradle.kts",
+      "vendor/just_audio/android/gradle.properties",
+      "vendor/just_audio/android/settings.gradle.kts",
+      "vendor/just_audio/android/src/main/AndroidManifest.xml",
+      "vendor/just_audio/android/src/main/java/com/ryanheise/just_audio/AudioPlayer.java",
+      "vendor/just_audio/android/src/main/java/com/ryanheise/just_audio/BetterEventChannel.java",
+      "vendor/just_audio/android/src/main/java/com/ryanheise/just_audio/JustAudioPlugin.java",
+      "vendor/just_audio/android/src/main/java/com/ryanheise/just_audio/MainMethodCallHandler.java",
+      "vendor/just_audio/darwin/just_audio.podspec",
+      "vendor/just_audio/darwin/just_audio/Package.swift",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/AudioPlayer.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/AudioSource.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/BetterEventChannel.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/ClippingAudioSource.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/ConcatenatingAudioSource.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/IndexedAudioSource.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/IndexedPlayerItem.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/JustAudioPlugin.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/LoadControl.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/LoopingAudioSource.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/UriAudioSource.m",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/AudioPlayer.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/AudioSource.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/BetterEventChannel.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/ClippingAudioSource.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/ConcatenatingAudioSource.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/IndexedAudioSource.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/IndexedPlayerItem.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/JustAudioPlugin.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/LoadControl.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/LoopingAudioSource.h",
+      "vendor/just_audio/darwin/just_audio/Sources/just_audio/include/just_audio/UriAudioSource.h",
+      "vendor/just_audio/lib/just_audio.dart",
+      "vendor/just_audio/pubspec.yaml"
+    ],
+    "removed": [
+      "lib/ui/manual_crossfade_settings.dart"
+    ]
+  },
+  "ui": {
+    "mainTextMoveRight": 35,
+    "mainTextLeft": 59,
+    "timeControlsSideInsets": 24,
+    "radioPosition": "restored default",
+    "lastSecondsAlignmentReverted": true
+  },
+  "behavior": [
+    "Separate Audio settings screen",
+    "Pause-on-disconnect above inline crossfade options",
+    "Default-on configurable immediate pause on becoming-noisy, including both crossfade decks"
+  ],
+  "validation": [
+    "359 Flutter tests passed",
+    "Flutter static analysis clean",
+    "Actual iOS settings preview previously captured with unchanged UI source",
+    "APK ARM64, version, signature, and 16KiB alignment verified"
+  ],
+  "limitations": [
+    "No physical Android phone installation/listening or headset/Bluetooth disconnect test",
+    "No release APK runtime smoke test; Android emulator kept stopped",
+    "iOS source project included; no distribution IPA"
+  ],
+  "sourceFiles": {
+    "pubspec.yaml": "b5ea1e2984b871fd43f8bba0c5215eef596c8e39a04288d2cbc702310a965b3a",
+    "pubspec.lock": "051aad07963334febaa3ea50de21c2365ab58329f7a3656481623f8a26f61278",
+    "lib/services/player.dart": "94c224d449eeac321253f3ced2d5dad93bb3944dfba02f4e9ad5396d546c554f",
+    "lib/services/app_settings.dart": "9dc00507110f0e44264fb95444eeacde9c32e130701823d276fea674b777575a",
+    "lib/ui/app.dart": "010fd5206dc5242325ef6c044c3fc3d96e4bff55fdffe3918f82e5e3b5c59b6b",
+    "lib/ui/audio_settings.dart": "55a0e6a936700d0331298320494c8fb40a52c1a50ea563e5b86e8d48121ebc6b",
+    "lib/ui/manual_crossfade_controls.dart": "b0b7b4dbe1f4d101a74221a14ab802117cd60e10c72f0d39a36817fae2e0a8b2",
+    "test/pause_on_disconnect_test.dart": "0b8d0e4bc13309d35cd9a9097b87c206b2d3cb567c9f1b1685a4e450e58ea562",
+    "vendor/just_audio/lib/just_audio.dart": "a6be98f41faaf39e837e8e45951bb86ba76a0983e2e12f6b6ad860b5f4243803",
+    "android/app/build.gradle.kts": "c0e96b291f24cb1dd5f96931890cbb547523877f8a58d4c7bdefaca5048aaa35",
+    "android/app/src/main/AndroidManifest.xml": "a20cd6cbe028c0cc68a2c096ee65ffc214a6482eb5590003e6b5f056ba4d82b2"
+  }
+}

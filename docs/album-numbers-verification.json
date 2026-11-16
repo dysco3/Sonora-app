@@ -1,0 +1,146 @@
+{
+  "version": "1.0.93+97",
+  "cause": "fixed 16dp leading width wraps two or more digits",
+  "menu_icon": "more_horiz",
+  "number_column": "longest album number measured with actual number style and system text scale",
+  "album_top_divider_removed": true,
+  "quality_line_height": 1.25,
+  "quality_line_gap_dp": 2,
+  "full_tests": 151,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "minimum_single_line_row_height_dp": 50,
+  "metadata_font_size": 13,
+  "metadata_line_height": 1.25,
+  "metadata_gap_dp": 2,
+  "list_footer_gap_dp": 20,
+  "audio_engine_unchanged": true,
+  "physical_device_test": false,
+  "ios_measurements": [
+    {
+      "album": "echo",
+      "rowHeight": 50.0,
+      "separatorCount": 3,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    },
+    {
+      "album": "beautiful",
+      "rowHeight": 50.0,
+      "separatorCount": 1,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    }
+  ],
+  "ios_quality_gaps": {
+    "detailToBitrate": 2.0,
+    "bitrateToEvidence": 2.0,
+    "lineHeight": 1.25,
+    "bitrateFontSize": 13.0
+  },
+  "ios_number_labels": {
+    "labels": [
+      {
+        "number": 10,
+        "fontSize": 16.0,
+        "fontWeight": 400,
+        "decoration": "TextDecoration.none",
+        "lineCount": 1,
+        "columnWidth": 43.0,
+        "textWidth": 20.15625,
+        "titleLeft": 75.0
+      },
+      {
+        "number": 100,
+        "fontSize": 16.0,
+        "fontWeight": 400,
+        "decoration": "TextDecoration.none",
+        "lineCount": 1,
+        "columnWidth": 43.0,
+        "textWidth": 30.234375,
+        "titleLeft": 75.0
+      },
+      {
+        "number": 1000,
+        "fontSize": 16.0,
+        "fontWeight": 400,
+        "decoration": "TextDecoration.none",
+        "lineCount": 1,
+        "columnWidth": 43.0,
+        "textWidth": 40.3125,
+        "titleLeft": 75.0
+      }
+    ],
+    "menuIcon": "more_horiz"
+  },
+  "android_measurements": [
+    {
+      "album": "echo",
+      "rowHeight": 50.0,
+      "separatorCount": 3,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    },
+    {
+      "album": "beautiful",
+      "rowHeight": 50.0,
+      "separatorCount": 1,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    }
+  ],
+  "android_quality_gaps": {
+    "detailToBitrate": 2.0,
+    "bitrateToEvidence": 2.0,
+    "lineHeight": 1.25,
+    "bitrateFontSize": 13.0
+  },
+  "android_number_labels": {
+    "labels": [
+      {
+        "number": 10,
+        "fontSize": 16.0,
+        "fontWeight": 400,
+        "decoration": "TextDecoration.none",
+        "lineCount": 1,
+        "columnWidth": 38.0,
+        "textWidth": 17.984375,
+        "titleLeft": 70.0
+      },
+      {
+        "number": 100,
+        "fontSize": 16.0,
+        "fontWeight": 400,
+        "decoration": "TextDecoration.none",
+        "lineCount": 1,
+        "columnWidth": 38.0,
+        "textWidth": 26.9765625,
+        "titleLeft": 70.0
+      },
+      {
+        "number": 1000,
+        "fontSize": 16.0,
+        "fontWeight": 400,
+        "decoration": "TextDecoration.none",
+        "lineCount": 1,
+        "columnWidth": 38.0,
+        "textWidth": 35.96875,
+        "titleLeft": 70.0
+      }
+    ],
+    "menuIcon": "more_horiz"
+  }
+}

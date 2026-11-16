@@ -1,0 +1,49 @@
+{
+  "version": "1.0.113+117",
+  "existing_now_playing_upper_artwork_code_unchanged": true,
+  "existing_upper_blur_masks_and_shading_preserved": true,
+  "new_color_overlay_start": "cover top + 62% of cover height",
+  "new_color_overlay_end": "original cover bottom; solid same album-detail tone thereafter",
+  "static_analysis": "passed",
+  "preview_regression_tests": 37,
+  "release_source_matches_verified_preview": true,
+  "ios_native_preview": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "apk_signature": "passed",
+  "android_update_install_and_cold_launch": "passed",
+  "native_libraries_except_flutter_app_unchanged": true,
+  "physical_device_listening_test": false,
+  "visual": {
+    "beautiful": {
+      "existing_upper_artwork_code_unchanged": true,
+      "upper_max_rgb_difference_out_of_255": 2,
+      "upper_crop_end_px": 1045,
+      "mean_rgb_difference": [
+        0.5002958579881657,
+        0.5002958579881657,
+        0.5002958579881657
+      ],
+      "lower_background_matches_album112_rgb": [
+        92,
+        92,
+        91
+      ]
+    },
+    "echo": {
+      "existing_upper_artwork_code_unchanged": true,
+      "upper_max_rgb_difference_out_of_255": 2,
+      "upper_crop_end_px": 1045,
+      "mean_rgb_difference": [
+        0.5002958579881657,
+        0.5002958579881657,
+        0.5002958579881657
+      ],
+      "lower_background_matches_album112_rgb": [
+        37,
+        48,
+        54
+      ]
+    }
+  }
+}

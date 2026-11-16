@@ -1,0 +1,76 @@
+{
+  "android": {
+    "platform": "android",
+    "seekCancelsSecondary": true,
+    "twoNativeDecodersAdvance": true,
+    "overlapGains": {
+      "out": 0.5925280312022401,
+      "in": 0.2611185577635645
+    },
+    "pauseStopsBothClocks": true,
+    "timing": {
+      "resumeCursorsMs": [
+        6412,
+        500
+      ],
+      "resumeProgress": 0.1984075,
+      "remainingFadeWallMs": 822,
+      "endCursorsMs": [
+        0,
+        1885
+      ]
+    },
+    "completedAtNextTrackWithoutRestart": 1886,
+    "closeStopsAllDecoders": true,
+    "repeatOneExcluded": true
+  },
+  "ios": {
+    "platform": "ios",
+    "seekCancelsSecondary": true,
+    "twoNativeDecodersAdvance": true,
+    "overlapGains": {
+      "out": 0.609826180323163,
+      "in": 0.2483648115530901
+    },
+    "pauseStopsBothClocks": true,
+    "timing": {
+      "resumeCursorsMs": [
+        6139,
+        300
+      ],
+      "resumeProgress": 0.18786,
+      "remainingFadeWallMs": 1579,
+      "endCursorsMs": [
+        7598,
+        1936
+      ]
+    },
+    "completedAtNextTrackWithoutRestart": 1936,
+    "closeStopsAllDecoders": true,
+    "repeatOneExcluded": true
+  },
+  "unitTestCount": 315,
+  "crossfadeTestCount": 14,
+  "analyze": "No issues found",
+  "releaseVersionUnchanged": "1.0.152+153",
+  "releaseApkRebuilt": false,
+  "physicalSpeakerListeningTest": false,
+  "actualIOSSettingsScreenshot": "Sonora-iOS-manual-crossfade.png",
+  "files": {
+    "lib/services/manual_crossfade.dart": "35d8d5dda788293385fc7ebcd3d4cc01e77043bf88792f9752f4d74d51a9223e",
+    "lib/services/player.dart": "65a00c101e2bbfbd665787a5e50571920985beee285ee41ce34f833b00f00e1b",
+    "lib/services/app_settings.dart": "ac134faeaadaea636e3a8ee6685f972ccaee5f88aaf4e0e33aa6f8e3ab7773e4",
+    "lib/ui/app.dart": "3d7d426de3f2256674dd2f99f97dc47ad43f2da7b1f82cceca7c8d5a4f5c4a7d",
+    "lib/ui/manual_crossfade_settings.dart": "691f406097c36a630d32318111bc5d04ccbe797c8b5d7b3d1766f52232beb741",
+    "test/manual_crossfade_test.dart": "3e9c95c517819b21aa67d46a7172ed4330ed44e7ae8fcf44a7307aaf52ca8cb3",
+    "integration_test/manual_crossfade_test.dart": "f13ac9aadac65e3e72a0a2d348f74fd5af3456db5a3817773cbf674bb2d5439f"
+  },
+  "changedExistingPackagedFiles": [
+    "README.md",
+    "lib/services/app_settings.dart",
+    "lib/services/player.dart",
+    "lib/ui/app.dart"
+  ],
+  "removedExistingPackagedFiles": [],
+  "releaseApkSha256": "2e93db9ab623e0a4d50129e9668f3d84eeba63a3bed601a13b8a9c9065d3d48a"
+}

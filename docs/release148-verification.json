@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "35fcc344c020ae8911a8578d5b14d60ab0f94fd47f87dcca94aeedbd1b464454",
+  "versionName": "1.0.148",
+  "versionCode": 149,
+  "nextPublicVersion": "1.0.149",
+  "nextBuildNumber": 150,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "changes": [
+    "Remove circular active backgrounds and touch ripple from Now Playing bottom lyrics/queue/repeat actions",
+    "Keep active state visible through icon color; retain hit targets and callbacks"
+  ],
+  "flutterTestsPassed": 301,
+  "focusedUiTestsPassed": 14,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "tagAndPlaybackCodeUnchanged": true,
+  "normalUpdateFrom150Or151BlockedByAndroid": true,
+  "limitations": [
+    "UI widget tests and Android ARM64 release build; no physical-device screen check",
+    "iOS not rebuilt"
+  ]
+}

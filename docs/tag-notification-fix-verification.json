@@ -1,0 +1,182 @@
+{
+  "date": "2026-10-24",
+  "version": "1.0.146+150",
+  "applicationId": "dev.sonora.sonora",
+  "apkSha256": "e0091bd57463290077ffb2846ae78b6b0e5b45ed7091dcd23d6b2c94b23c9c2b",
+  "tagRootCause": "E-AC-3 in M4A: Mp4InfoReader left channels null; GenericAudioHeader.getChannelNumber threw before tag parsing",
+  "tagFix": "Only Mp4FileReader.getEncodingInfo catches null Dolby header; Android extractor supplies verified real AC-3/E-AC-3 header, original tag parser/editor/writer preserved",
+  "realFiles": [
+    {
+      "file": "01.m4a",
+      "title": "Beautiful",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "copyright": true,
+        "lyrics": true,
+        "artwork": true
+      }
+    },
+    {
+      "file": "02.m4a",
+      "title": "말해! 뭐해?",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "copyright": true,
+        "lyrics": true,
+        "artwork": true
+      }
+    },
+    {
+      "file": "03.m4a",
+      "title": "What Makes You Beautiful",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "copyright": true,
+        "lyrics": true,
+        "artwork": true
+      }
+    },
+    {
+      "file": "04.m4a",
+      "title": "夕星-ゆうづつ-",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "copyright": true,
+        "lyrics": true,
+        "artwork": true
+      }
+    },
+    {
+      "file": "05.m4a",
+      "title": "봄여름가을겨울",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "copyright": true,
+        "lyrics": true,
+        "artwork": true
+      }
+    },
+    {
+      "file": "06.m4a",
+      "title": "구름과 떠나는 여행",
+      "checks": {
+        "title": true,
+        "album": true,
+        "artist": true,
+        "albumArtist": true,
+        "genre": true,
+        "year": true,
+        "copyright": true,
+        "lyrics": true,
+        "artwork": true
+      }
+    }
+  ],
+  "sixProvidedReadOnlyCopiesUnchanged": [
+    {
+      "file": "01.m4a",
+      "sourceAndReadOnlyCopySha256": "cbc76b0509742275d7412cc7d0b4f675436292a0b1927ec7057939b50a8f2dc4"
+    },
+    {
+      "file": "02.m4a",
+      "sourceAndReadOnlyCopySha256": "481882541ee6c0da4ffb38e0d7b9d3317d19c295975b4623bf066b8eb305a3b3"
+    },
+    {
+      "file": "03.m4a",
+      "sourceAndReadOnlyCopySha256": "9968426cb91ff734a84ea5aa7aeba66440b6256cec806b172c9c2b8d6a3605f0"
+    },
+    {
+      "file": "04.m4a",
+      "sourceAndReadOnlyCopySha256": "b5e25b6977c2c6727497abe45e518a99cadbbf7ec7ee2ce728856350ef5ae5a2"
+    },
+    {
+      "file": "05.m4a",
+      "sourceAndReadOnlyCopySha256": "de3be7c5440f12fab7c9b522be9bd99fb9669980b750192c320877da8be1a00d"
+    },
+    {
+      "file": "06.m4a",
+      "sourceAndReadOnlyCopySha256": "cba3d93c47869fa7427bdf565c5344a5a63b96235e486946e0a84a93361f48c4"
+    }
+  ],
+  "oldFailedLibraryRecoveredWithoutReimport": true,
+  "existingTrackIdsAndUrisPreserved": true,
+  "nativeEditorGeneratedAlacAndDolbyReadCancelSavePassed": true,
+  "nativeSavedPcmComparison": [
+    {
+      "fixture": "musicolet-alac16.m4a",
+      "before": {
+        "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391",
+        "bytes": 6144000
+      },
+      "after": {
+        "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391",
+        "bytes": 6144000
+      }
+    },
+    {
+      "fixture": "dolby-tags.m4a",
+      "before": {
+        "sha256": "1db3060d6a5578cea158a4b23cf101fc03cf38d5f5513903ca0d75ef3f63f3f0",
+        "bytes": 49152
+      },
+      "after": {
+        "sha256": "1db3060d6a5578cea158a4b23cf101fc03cf38d5f5513903ca0d75ef3f63f3f0",
+        "bytes": 49152
+      }
+    }
+  ],
+  "notifications": {
+    "selectedMetadataBeforePlaying": true,
+    "textPublishedBeforeArtworkIo": true,
+    "latestArtworkRequestOnly": true,
+    "reusedSerialMetadataAndQueueExecutor": true,
+    "standardExplicitPlayPauseKeys": true,
+    "headsetTogglePreserved": true,
+    "actualAndroidMediaCardTitleArtistCoverObserved": true,
+    "actualPausePlayResumePassed": true,
+    "pausedNextChangedTitleAndArtist": true,
+    "notificationPermission": "original declarations preserved; Android legacy compatibility adds runtime notification permission and may prompt on foreground return",
+    "notificationOpenValidation": "Observed system permission prompt, then fresh UI hierarchy confirmed Now Playing with artwork/title/info/playback controls",
+    "actualNotificationClickOpenedNowPlaying": true
+  },
+  "testsPassed": 298,
+  "analyze": "No issues found",
+  "androidIntegratedReleaseBuild": "passed",
+  "apkSignature": "v2/v3 verified",
+  "alignment": "16KiB verified",
+  "unmodifiedOriginalClasses": 597,
+  "modifiedOriginalClass": "Mp4FileReader.getEncodingInfo only",
+  "originalTagEditorAndTagWriterUnmodified": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "permissionDeclarationsUnchanged": true,
+  "notVerified": [
+    "physical phone/OEM notification layout",
+    "listening",
+    "iOS rebuild"
+  ]
+}

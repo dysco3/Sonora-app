@@ -1,0 +1,10 @@
+{
+  "firstFrameMs": 14.008,
+  "initializeMs": 213.803,
+  "libraryVisibleMs": 581.487,
+  "savedQueueRestoredMs": 714.989,
+  "nativeLibraryDeferred": true,
+  "savedCount": 617,
+  "resumeIndex": 308,
+  "resumePositionMs": 3000
+}

@@ -1,0 +1,34 @@
+{
+  "restored": "v77 album UI",
+  "cover": "full header, BoxFit.cover, Alignment.topCenter",
+  "metadata": "album/year/count",
+  "added_v78_to_v80_ambient_removed": true,
+  "files": {
+    "lib/ui/album_detail.dart": "c1f1a26671a8420b44b1112f9e9a682896e5c74b9a82a6e735df569344ee3986",
+    "lib/ui/app.dart": "7bda523847b9e0078b7a54e02662b6e6805bca50eb3e82844dee15e0671803be"
+  },
+  "ios_original_v77_comparison": {
+    "echo": {
+      "mean_abs_channel_difference": [
+        0.018415460407647907,
+        0.016678503787878787,
+        0.01595362103174603
+      ],
+      "size": [
+        1320,
+        2868
+      ]
+    },
+    "beautiful": {
+      "mean_abs_channel_difference": [
+        0.01354955808080808,
+        0.013850277326839827,
+        0.014004159902597402
+      ],
+      "size": [
+        1320,
+        2868
+      ]
+    }
+  }
+}

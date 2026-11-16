@@ -1,0 +1,66 @@
+{
+  "version": "1.0.86+90",
+  "cause": "quarter-speed parallax and stationary artwork behind a transparent header",
+  "before": {
+    "scroll": 160,
+    "cover_delta": 40
+  },
+  "after": "cover/title/controls and background follow the same scroll offset",
+  "full_tests": 148,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "ios_ui_scroll_test": "passed",
+  "layout_background_style_duration_audio_unchanged_from_85": true,
+  "physical_audio_or_fps_test": false,
+  "ios_scroll_measurements": [
+    {
+      "album": "echo",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "echo",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "echo",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 160.0,
+      "coverDelta": 160.0,
+      "titleDelta": 160.0,
+      "playDelta": 160.0,
+      "backgroundOffset": 160.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 320.0,
+      "coverDelta": 320.0,
+      "titleDelta": 320.0,
+      "playDelta": 320.0,
+      "backgroundOffset": 320.0
+    },
+    {
+      "album": "beautiful",
+      "offset": 80.0,
+      "coverDelta": 80.0,
+      "titleDelta": 80.0,
+      "playDelta": 80.0,
+      "backgroundOffset": 80.0
+    }
+  ]
+}

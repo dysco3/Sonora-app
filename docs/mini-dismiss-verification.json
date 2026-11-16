@@ -1,0 +1,20 @@
+{
+  "version": "1.0.107+111",
+  "static_analysis": "passed",
+  "focused_tests": 16,
+  "album_and_now_playing_regression_tests": 29,
+  "android_native_playback_swipe_stop_and_restart": "passed",
+  "ios_native_playback_swipe_stop_and_restart": "passed",
+  "short_upward_and_sideways_swipes_preserve_playback": "passed",
+  "library_playlist_album_swipe_dismiss": "passed",
+  "pending_start_is_canceled_on_close": "passed",
+  "library_files_and_repeat_settings_preserved": "passed",
+  "android_arm64_release": "passed",
+  "android_install_and_cold_launch": "passed",
+  "ios_simulator_build": "passed",
+  "native_decoders_and_pcm_processing_changed": false,
+  "progress_horizontal_padding_logical_pixels": 10,
+  "physical_device_listening_test_performed": false,
+  "android_active_notification_while_playing": 1,
+  "android_active_notification_after_swipe": 0
+}

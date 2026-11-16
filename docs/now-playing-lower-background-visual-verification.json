@@ -1,0 +1,32 @@
+{
+  "beautiful": {
+    "existing_upper_artwork_code_unchanged": true,
+    "upper_max_rgb_difference_out_of_255": 2,
+    "upper_crop_end_px": 1045,
+    "mean_rgb_difference": [
+      0.5002958579881657,
+      0.5002958579881657,
+      0.5002958579881657
+    ],
+    "lower_background_matches_album112_rgb": [
+      92,
+      92,
+      91
+    ]
+  },
+  "echo": {
+    "existing_upper_artwork_code_unchanged": true,
+    "upper_max_rgb_difference_out_of_255": 2,
+    "upper_crop_end_px": 1045,
+    "mean_rgb_difference": [
+      0.5002958579881657,
+      0.5002958579881657,
+      0.5002958579881657
+    ],
+    "lower_background_matches_album112_rgb": [
+      37,
+      48,
+      54
+    ]
+  }
+}

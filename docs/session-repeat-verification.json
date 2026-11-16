@@ -1,0 +1,364 @@
+{
+  "version": "1.0.135+139",
+  "tests_passed": 242,
+  "analyzer": "passed",
+  "native_android_and_ios": {
+    "android": [
+      {
+        "phase": "shuffle-with-repeat-all",
+        "index": 2,
+        "order": [
+          2,
+          3,
+          0,
+          4,
+          1
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "next-matches-shuffled-queue",
+        "index": 3,
+        "order": [
+          2,
+          3,
+          0,
+          4,
+          1
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "tap-matches-shuffled-queue",
+        "index": 4,
+        "order": [
+          2,
+          3,
+          0,
+          4,
+          1
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "unshuffle",
+        "index": 4,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "reorder-while-shuffled",
+        "index": 4,
+        "order": [
+          4,
+          2,
+          3,
+          1,
+          0
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "repeat-one-with-shuffle",
+        "index": 4,
+        "order": [
+          4,
+          2,
+          3,
+          1,
+          0
+        ],
+        "repeat": "one",
+        "shuffle": true
+      },
+      {
+        "phase": "play-all-disables-repeat",
+        "index": 0,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "off",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-one",
+        "index": 1,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "header-shuffle-disables-repeat",
+        "index": 3,
+        "order": [
+          1,
+          2,
+          4,
+          0,
+          3
+        ],
+        "repeat": "off",
+        "shuffle": true
+      },
+      {
+        "phase": "song-disables-shuffle-restores-repeat",
+        "index": 2,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-all",
+        "index": 4,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "paused-restart",
+        "index": 4,
+        "order": [
+          4,
+          1,
+          0,
+          2,
+          3
+        ],
+        "positionMs": 3000,
+        "repeat": "all",
+        "shuffle": true,
+        "playing": false
+      }
+    ],
+    "ios": [
+      {
+        "phase": "shuffle-with-repeat-all",
+        "index": 2,
+        "order": [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "next-matches-shuffled-queue",
+        "index": 1,
+        "order": [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "tap-matches-shuffled-queue",
+        "index": 0,
+        "order": [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "unshuffle",
+        "index": 0,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "reorder-while-shuffled",
+        "index": 0,
+        "order": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        "repeat": "all",
+        "shuffle": true
+      },
+      {
+        "phase": "repeat-one-with-shuffle",
+        "index": 0,
+        "order": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        "repeat": "one",
+        "shuffle": true
+      },
+      {
+        "phase": "play-all-disables-repeat",
+        "index": 0,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "off",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-one",
+        "index": 1,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "header-shuffle-disables-repeat",
+        "index": 3,
+        "order": [
+          3,
+          1,
+          4,
+          2,
+          0
+        ],
+        "repeat": "off",
+        "shuffle": true
+      },
+      {
+        "phase": "song-disables-shuffle-restores-repeat",
+        "index": 2,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "one",
+        "shuffle": false
+      },
+      {
+        "phase": "song-restores-repeat-all",
+        "index": 4,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": "all",
+        "shuffle": false
+      },
+      {
+        "phase": "paused-restart",
+        "index": 4,
+        "order": [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        "positionMs": 3000,
+        "repeat": "all",
+        "shuffle": true,
+        "playing": false
+      }
+    ]
+  },
+  "android_release": {
+    "version": "1.0.135+139",
+    "apk_sha256": "7ac185bbaa168f5a7de0f67ce2e77cc7c798118372d61df3435fe45be1812b41",
+    "arm64_only": true,
+    "signature_matches_134": true,
+    "native_audio_libraries_unchanged": true,
+    "134_to_135_update_install": true,
+    "release_cold_queue_restore": {
+      "trackIds": [
+        "qa0",
+        "qa1",
+        "qa2",
+        "qa3",
+        "qa4"
+      ],
+      "shuffleOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "index": 3,
+      "positionMs": 3000
+    },
+    "release_media_session": "PAUSED with QA 3, no auto playback",
+    "existing_repeat_lyrics_sort_preserved": true,
+    "physical_phone": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_phone_testing": false,
+  "temporary_mode_restore_uses_memory": true,
+  "temporary_mode_preferences_are_not_saved": true,
+  "explicit_repeat_preference_persistence_unchanged": true,
+  "settings_file_removed_restore_test": "passed",
+  "stopped_queue_callbacks_cannot_overwrite_snapshot": true,
+  "ui_and_native_audio_output_unchanged": true
+}

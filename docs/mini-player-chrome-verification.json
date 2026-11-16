@@ -1,0 +1,21 @@
+{
+  "version": "1.0.98+102",
+  "static_analysis": "passed",
+  "full_tests": 164,
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "android_release_install_and_cold_launch": "passed",
+  "ios_native_position_seek_seconds": [
+    82,
+    20,
+    82
+  ],
+  "ios_native_seek_test": "passed",
+  "ios_test_audio": "silent PCM WAV fixture; paused seek, no speaker listening",
+  "progress_at_card_bottom": "passed",
+  "progress_and_selected_tab_color": "#FF375F",
+  "progress_source": "AudioPlayer.positionStream",
+  "fixed_mini_player_during_album_expansion": "passed",
+  "existing_now_playing_entry_and_dismissal_tests": "passed",
+  "physical_device_fps_or_listening_test": false
+}

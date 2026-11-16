@@ -1,0 +1,38 @@
+{
+  "tone.m4a": {
+    "pcmIdentical": true,
+    "sha256": "895d226ec6f5bc3232ae5e325f04debec23fd4c9bc7e3a08f3e0d404da43991e",
+    "bytes": 90112,
+    "stagedOriginalUnchanged": true
+  },
+  "tone-alac16-96k.m4a": {
+    "pcmIdentical": true,
+    "sha256": "eced93ec03c31783a919526e62d567eecb93d04f5eeda9b1ca21704978bcf85b",
+    "bytes": 12288000,
+    "stagedOriginalUnchanged": true
+  },
+  "tone-alac24-96k.m4a": {
+    "pcmIdentical": true,
+    "sha256": "5c98fb83a6607859a7a7572600f14681d032c4cb5ae8afe7fe96f4b5100faa60",
+    "bytes": 12288000,
+    "stagedOriginalUnchanged": true
+  },
+  "tone.mp3": {
+    "pcmIdentical": true,
+    "sha256": "40ce056a24fc09e5e028b5794bf6b25ea08b1305eefd3b7cd129045ff471bd2d",
+    "bytes": 88200,
+    "stagedOriginalUnchanged": true
+  },
+  "tone.flac": {
+    "pcmIdentical": true,
+    "sha256": "df4134e9be06652b1634ecc5d7aab7bcc86a57e2cd7abef8debc27a59841da63",
+    "bytes": 88200,
+    "stagedOriginalUnchanged": true
+  },
+  "sonora-tone.wav": {
+    "pcmIdentical": true,
+    "sha256": "319a45e99dc6e0d1e4b64c2e82e55524fdc656ca2309ae9bb9aced795a0bf97f",
+    "bytes": 4233600,
+    "stagedOriginalUnchanged": true
+  }
+}

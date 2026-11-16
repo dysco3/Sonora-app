@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-05",
+  "versionName": "1.0.164",
+  "versionCode": 165,
+  "nextPublicVersion": "1.0.165",
+  "nextBuildNumber": 166,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "90e02c7eaf83e6f9d47200be96891e1962f9b20cafce8e6fcbb529b2e71ab9c4",
+  "apkSizeBytes": 30436241,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "flutterTestsPassed": 8,
+  "previousFullSuiteTestsPassed": 406,
+  "fullSuiteRerun": false,
+  "staticAnalysis": "No issues found",
+  "editorSourcesMatch8PassedTests": true,
+  "onlyVersionMetadataAndDocsChangedAfterTests": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches163": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "dragProxyScopedToPlaylistList": true,
+  "fixedEditorControlsAboveProxy": true,
+  "dragAppearanceAndAnimationsUnchanged": true,
+  "rowLayoutAndReorderCallbacksUnchanged": true,
+  "productionFilesChanged": [
+    "lib/ui/playlist_editor.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical Android installation or listening test",
+    "No release APK runtime smoke test; no emulator started",
+    "iOS source included; no IPA or iOS simulator preview built"
+  ],
+  "sourceFiles": {
+    "lib/ui/playlist_editor.dart": "3f923ce2ccf0721c7558af4640a63bde8e77a22519ae982e8585cad74d1b346f",
+    "pubspec.yaml": "7c725516f93f741af9420777fdec21c8da9d016d954970d5dad8855eebe332ef"
+  }
+}

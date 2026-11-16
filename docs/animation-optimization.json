@@ -1,0 +1,305 @@
+{
+  "environment": "Android API 37.2 ARM64 16KiB emulator, 1080x2400, DPR 2.625, gfxstream / Apple M2 host GPU; Flutter profile mode",
+  "scope": "One before/after run, four cycles, 300 paused queue entries, generated 2048x2048 PNG. Includes transition and up to 1s idle frame reports. Not physical-device playback or a stable FPS benchmark.",
+  "before": {
+    "source_cover_size": 2048,
+    "queue_length": 300,
+    "open_0": {
+      "frames": 59,
+      "build_p50_ms": 0.243,
+      "build_p95_ms": 2.546,
+      "build_max_ms": 20.351,
+      "raster_p95_ms": 18.704,
+      "build_over_16_67_ms": 1,
+      "raster_over_16_67_ms": 19
+    },
+    "queue_0": {
+      "frames": 54,
+      "build_p50_ms": 0.357,
+      "build_p95_ms": 1.075,
+      "build_max_ms": 4.891,
+      "raster_p95_ms": 17.893,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 18
+    },
+    "cover_0": {
+      "frames": 61,
+      "build_p50_ms": 0.074,
+      "build_p95_ms": 0.777,
+      "build_max_ms": 1.046,
+      "raster_p95_ms": 17.704,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 22
+    },
+    "dismiss_0": {
+      "frames": 63,
+      "build_p50_ms": 0.129,
+      "build_p95_ms": 0.504,
+      "build_max_ms": 1.127,
+      "raster_p95_ms": 17.871,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 20
+    },
+    "open_1": {
+      "frames": 62,
+      "build_p50_ms": 0.263,
+      "build_p95_ms": 0.695,
+      "build_max_ms": 1.692,
+      "raster_p95_ms": 17.951,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 22
+    },
+    "queue_1": {
+      "frames": 55,
+      "build_p50_ms": 0.334,
+      "build_p95_ms": 0.796,
+      "build_max_ms": 4.536,
+      "raster_p95_ms": 17.223,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 14
+    },
+    "cover_1": {
+      "frames": 62,
+      "build_p50_ms": 0.094,
+      "build_p95_ms": 0.656,
+      "build_max_ms": 1.062,
+      "raster_p95_ms": 17.056,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 18
+    },
+    "dismiss_1": {
+      "frames": 63,
+      "build_p50_ms": 0.126,
+      "build_p95_ms": 0.738,
+      "build_max_ms": 1.037,
+      "raster_p95_ms": 17.6,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 21
+    },
+    "open_2": {
+      "frames": 54,
+      "build_p50_ms": 0.339,
+      "build_p95_ms": 1.144,
+      "build_max_ms": 1.809,
+      "raster_p95_ms": 17.06,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 17
+    },
+    "queue_2": {
+      "frames": 61,
+      "build_p50_ms": 0.322,
+      "build_p95_ms": 0.937,
+      "build_max_ms": 2.988,
+      "raster_p95_ms": 17.788,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 19
+    },
+    "cover_2": {
+      "frames": 63,
+      "build_p50_ms": 0.043,
+      "build_p95_ms": 0.571,
+      "build_max_ms": 0.808,
+      "raster_p95_ms": 17.326,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 17
+    },
+    "dismiss_2": {
+      "frames": 64,
+      "build_p50_ms": 0.101,
+      "build_p95_ms": 0.273,
+      "build_max_ms": 0.637,
+      "raster_p95_ms": 17.532,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 20
+    },
+    "open_3": {
+      "frames": 56,
+      "build_p50_ms": 0.246,
+      "build_p95_ms": 0.988,
+      "build_max_ms": 1.875,
+      "raster_p95_ms": 17.31,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 11
+    },
+    "queue_3": {
+      "frames": 61,
+      "build_p50_ms": 0.347,
+      "build_p95_ms": 0.994,
+      "build_max_ms": 2.874,
+      "raster_p95_ms": 17.376,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 13
+    },
+    "cover_3": {
+      "frames": 60,
+      "build_p50_ms": 0.062,
+      "build_p95_ms": 0.79,
+      "build_max_ms": 0.931,
+      "raster_p95_ms": 17.222,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 15
+    },
+    "dismiss_3": {
+      "frames": 56,
+      "build_p50_ms": 0.149,
+      "build_p95_ms": 0.335,
+      "build_max_ms": 1.063,
+      "raster_p95_ms": 16.99,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 10
+    },
+    "image_cache_bytes": 17322296,
+    "selection_preserved": true
+  },
+  "after": {
+    "source_cover_size": 2048,
+    "queue_length": 300,
+    "open_0": {
+      "frames": 53,
+      "build_p50_ms": 0.221,
+      "build_p95_ms": 1.223,
+      "build_max_ms": 4.373,
+      "raster_p95_ms": 19.906,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 17
+    },
+    "queue_0": {
+      "frames": 62,
+      "build_p50_ms": 0.204,
+      "build_p95_ms": 1.131,
+      "build_max_ms": 5.941,
+      "raster_p95_ms": 17.34,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 13
+    },
+    "cover_0": {
+      "frames": 64,
+      "build_p50_ms": 0.057,
+      "build_p95_ms": 0.641,
+      "build_max_ms": 1.453,
+      "raster_p95_ms": 17.012,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 11
+    },
+    "dismiss_0": {
+      "frames": 49,
+      "build_p50_ms": 0.164,
+      "build_p95_ms": 1.13,
+      "build_max_ms": 31.084,
+      "raster_p95_ms": 18.246,
+      "build_over_16_67_ms": 1,
+      "raster_over_16_67_ms": 7
+    },
+    "open_1": {
+      "frames": 61,
+      "build_p50_ms": 0.24,
+      "build_p95_ms": 1.751,
+      "build_max_ms": 2.755,
+      "raster_p95_ms": 17.466,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 14
+    },
+    "queue_1": {
+      "frames": 63,
+      "build_p50_ms": 0.201,
+      "build_p95_ms": 1.132,
+      "build_max_ms": 2.945,
+      "raster_p95_ms": 17.331,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 15
+    },
+    "cover_1": {
+      "frames": 55,
+      "build_p50_ms": 0.209,
+      "build_p95_ms": 0.5,
+      "build_max_ms": 0.832,
+      "raster_p95_ms": 17.504,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 17
+    },
+    "dismiss_1": {
+      "frames": 61,
+      "build_p50_ms": 0.131,
+      "build_p95_ms": 0.563,
+      "build_max_ms": 1.533,
+      "raster_p95_ms": 17.688,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 23
+    },
+    "open_2": {
+      "frames": 61,
+      "build_p50_ms": 0.278,
+      "build_p95_ms": 1.034,
+      "build_max_ms": 2.708,
+      "raster_p95_ms": 18.16,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 15
+    },
+    "queue_2": {
+      "frames": 62,
+      "build_p50_ms": 0.211,
+      "build_p95_ms": 1.272,
+      "build_max_ms": 3.128,
+      "raster_p95_ms": 17.925,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 21
+    },
+    "cover_2": {
+      "frames": 55,
+      "build_p50_ms": 0.237,
+      "build_p95_ms": 1.038,
+      "build_max_ms": 1.707,
+      "raster_p95_ms": 17.666,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 21
+    },
+    "dismiss_2": {
+      "frames": 63,
+      "build_p50_ms": 0.119,
+      "build_p95_ms": 0.304,
+      "build_max_ms": 0.769,
+      "raster_p95_ms": 17.113,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 20
+    },
+    "open_3": {
+      "frames": 62,
+      "build_p50_ms": 0.272,
+      "build_p95_ms": 0.707,
+      "build_max_ms": 1.839,
+      "raster_p95_ms": 17.7,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 22
+    },
+    "queue_3": {
+      "frames": 63,
+      "build_p50_ms": 0.227,
+      "build_p95_ms": 0.865,
+      "build_max_ms": 4.138,
+      "raster_p95_ms": 18.153,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 24
+    },
+    "cover_3": {
+      "frames": 55,
+      "build_p50_ms": 0.088,
+      "build_p95_ms": 0.622,
+      "build_max_ms": 1.42,
+      "raster_p95_ms": 17.525,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 18
+    },
+    "dismiss_3": {
+      "frames": 62,
+      "build_p50_ms": 0.112,
+      "build_p95_ms": 0.409,
+      "build_max_ms": 0.782,
+      "raster_p95_ms": 17.804,
+      "build_over_16_67_ms": 0,
+      "raster_over_16_67_ms": 22
+    },
+    "image_cache_bytes": 5210680,
+    "selection_preserved": true
+  },
+  "image_cache_reduction_percent": 69.92
+}

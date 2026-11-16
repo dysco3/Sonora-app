@@ -1,0 +1,12 @@
+{
+  "version": "1.0.114+118",
+  "android_arm64_release": "passed",
+  "signature_matches_previous": true,
+  "update_install": "passed",
+  "cold_launch": "passed",
+  "process_survived_seconds": 10,
+  "installed_apk_sha256_matches_built": true,
+  "apk_sha256": "2d06414c66440c4c5b092184c6746d3f1f131bcd893b2fbea93895aba4db4bdd",
+  "native_libraries_except_flutter_app_unchanged": true,
+  "physical_device_verification": false
+}

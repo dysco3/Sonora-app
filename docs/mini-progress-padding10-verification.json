@@ -1,0 +1,32 @@
+{
+  "version": "1.0.106+110",
+  "static_analysis": "passed",
+  "existing_album_tests": 27,
+  "android_arm64_release": "passed",
+  "android_install_and_cold_launch": "passed",
+  "apk_signature": "passed",
+  "ios_simulator_build": "passed",
+  "same_ui_code_ios_native_preview_test": "passed",
+  "horizontal_padding_logical_pixels": 10,
+  "bottom_padding_logical_pixels": 0,
+  "progress_height_logical_pixels": 2,
+  "original_card_clip_preserved": true,
+  "card_height_unchanged": 62,
+  "progress_color": "#ff375f",
+  "engine_position_samples": [
+    0.07641666666666666,
+    0.16166666666666665,
+    0.24566666666666667,
+    0.3283333333333333,
+    0.4136666666666667,
+    0.49633333333333335,
+    0.5816666666666667,
+    0.6643333333333333,
+    0.7483333333333333,
+    0.8309166666666666,
+    0.9163333333333333,
+    0.999
+  ],
+  "audio_engine_changed": false,
+  "physical_device_listening_test_performed": false
+}

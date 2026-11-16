@@ -1,0 +1,16 @@
+{
+  "version": "1.0.85+89",
+  "duration_format": "track count · round(sum of track milliseconds / 60000) minutes",
+  "example": "3:47.837 → 4분",
+  "boundary_cases": [
+    "3:29.999 → 3분",
+    "3:30.000 → 4분"
+  ],
+  "album_sum_case": "two 1:29.999 tracks → 3분 (round after summing)",
+  "targeted_tests": 18,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "ui_layout_background_audio_sources_unchanged_from_84": true,
+  "physical_audio_or_fps_test": false
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-23",
+  "version": "1.0.146+150",
+  "apkSha256": "02f1b15562df06c950ab15d60bd9e2173d888cf9d7f823351cc0a49b8db2ab73",
+  "enginePreparation": "integrated Musicolet 147 build148",
+  "scope": {
+    "enginePreparationFunctionsIdenticalToIntegrated147": [
+      "provideFlutterEngine",
+      "registerDeferredPlugins",
+      "awaitPlaybackBackend",
+      "failPlaybackBackend"
+    ],
+    "dartRuntimeFlowUnchanged": true,
+    "playerTagEngineCacheImportCountPermissionsUiVersionUnchanged": true
+  },
+  "hostStartupTests": 3,
+  "dartAnalyze": "No issues found",
+  "native617TrackQueueAndSingleEarlyTap": {
+    "firstFrameMs": 282.618,
+    "initializeMs": 282.611,
+    "screenVisibleMs": 433.979,
+    "libraryReadyMs": 588.714,
+    "miniPlayerReadyMs": 956.214,
+    "savedQueueRestoredMs": 1480.534,
+    "screenVisibleBeforeLibraryReady": true,
+    "sourcePreparedBeforeInteractiveLibrary": false,
+    "singleTapDuringRestore": true,
+    "firstTapToPlayingMs": 524.2880000000001,
+    "firstTapTo250msPositionAdvanceMs": 1039.48,
+    "savedCount": 617,
+    "resumeIndex": 308,
+    "resumePositionMs": 3686
+  },
+  "arm64ReleaseBuild": true,
+  "apkSignatureMatchesPrevious": true,
+  "zipAlignment16KB": true,
+  "nativePlaybackLibrariesTagDexFontsUnchanged": true,
+  "releaseInstallAndStart": "passed",
+  "physicalDeviceListeningTested": false,
+  "iosRebuilt": false
+}

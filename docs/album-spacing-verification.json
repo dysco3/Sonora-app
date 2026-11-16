@@ -1,0 +1,59 @@
+{
+  "version": "1.0.91+95",
+  "source_reference": "IMG_4576.jpg",
+  "full_tests": 149,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "minimum_single_line_row_height_dp": 50,
+  "metadata_font_size": 13,
+  "metadata_line_height": 1.25,
+  "metadata_gap_dp": 2,
+  "list_footer_gap_dp": 20,
+  "audio_engine_unchanged": true,
+  "physical_device_test": false,
+  "ios_measurements": [
+    {
+      "album": "echo",
+      "rowHeight": 50.0,
+      "separatorDistance": 52.0,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    },
+    {
+      "album": "beautiful",
+      "rowHeight": 50.0,
+      "separatorDistance": 52.0,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    }
+  ],
+  "android_measurements": [
+    {
+      "album": "echo",
+      "rowHeight": 50.0,
+      "separatorDistance": 52.0,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    },
+    {
+      "album": "beautiful",
+      "rowHeight": 50.0,
+      "separatorDistance": 52.0,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    }
+  ]
+}

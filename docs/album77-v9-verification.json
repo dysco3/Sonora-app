@@ -1,0 +1,64 @@
+{
+  "version": "1.0.83+87",
+  "layout": "v77 header/title/controls/list/transition geometry with current album metadata",
+  "background": "v9 full-width whole source and bottom-edge color extension, smoothed to avoid stretched pixel stripes",
+  "geometry": {
+    "echo": {
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 638.0,
+      "titleTop": 458.0,
+      "playTop": 558.0
+    },
+    "beautiful": {
+      "imageRegion": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "paintedSource": [
+        0.0,
+        0.0,
+        440.0,
+        440.0
+      ],
+      "sourceSize": [
+        1.0,
+        1.0
+      ],
+      "header": 639.0,
+      "titleTop": 458.0,
+      "playTop": 559.0
+    }
+  },
+  "reference_sources": [
+    "historical v9 source excerpt",
+    "v9 iOS capture",
+    "restored v77 source/layout capture"
+  ],
+  "unit_tests": 148,
+  "ios_ui_test": "passed",
+  "now_playing_library_lyrics_audio_navigation_mini_player_sources_unchanged": true,
+  "baseline_files_changed": [
+    "sonora/README.md",
+    "sonora/lib/ui/album_detail.dart",
+    "sonora/pubspec.yaml",
+    "sonora/test/album_detail_test.dart"
+  ],
+  "physical_audio_or_fps_test": false
+}

@@ -1,0 +1,33 @@
+{
+  "versionName": "1.0.142",
+  "versionCode": 146,
+  "androidReleaseColdStarts": {
+    "launchShellMs": [765, 693, 729, 572, 684],
+    "launchShellMedianMs": 693,
+    "libraryScreenMs": [770, 703, 740, 577, 692],
+    "libraryScreenMedianMs": 703,
+    "activityDisplayedMs": [1001, 1217, 1283, 913, 1025]
+  },
+  "androidProfile617Tracks": {
+    "firstFrameMs": 125.544,
+    "initializeMs": 125.525,
+    "screenVisibleMs": 633.274,
+    "libraryReadyMs": 633.568,
+    "miniPlayerReadyMs": 995.068,
+    "savedQueueRestoredMs": 1270.199,
+    "screenVisibleBeforeLibraryReady": true,
+    "sourcePreparedBeforeInteractiveLibrary": false,
+    "singleTapDuringRestore": true,
+    "firstTapToPlayingMs": 275.103,
+    "firstTapTo250msPositionAdvanceMs": 617.139,
+    "savedCount": 617,
+    "resumeIndex": 308,
+    "resumePositionMs": 3333
+  },
+  "validation": {
+    "flutterAnalyze": "passed",
+    "flutterTests": "256 passed",
+    "androidNativeIntegration": "passed",
+    "iosSimulatorDebugBuild": "passed"
+  }
+}

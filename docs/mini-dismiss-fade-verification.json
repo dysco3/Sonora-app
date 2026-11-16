@@ -1,0 +1,57 @@
+{
+  "pending_android_apk_build": false,
+  "change": "Downward-moving mini player fades into the real background at its stationary lower viewport edge.",
+  "normal_card_appearance_unchanged": true,
+  "fixed_lower_fade_height_logical_px": 40,
+  "gesture_fade_activation": "clamp(dismiss progress / 0.3, 0, 1)",
+  "dismiss_direction": "down",
+  "dismiss_threshold": 0.6,
+  "cancel_restores_card": true,
+  "tabs_unaffected": true,
+  "fixed_viewport_clip": true,
+  "close_action_unchanged": "SonoraPlayer.closePlayback clears media/queue and stops audio",
+  "tests_passed": 16,
+  "pixel_test": "Moved card fades while tab pixels remain identical; cancellation exactly restores the original frame.",
+  "analyzer": "passed",
+  "video": {
+    "actual_ios_ui_video": true,
+    "sequence": [
+      "short downward pull",
+      "cancel and restore",
+      "downward dismissal"
+    ],
+    "library_retained": true,
+    "queue_and_media_cleared": true,
+    "navigation_rect_unchanged": true,
+    "sample_metadata_no_audio": true,
+    "video": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 660,
+          "height": 1434
+        }
+      ],
+      "format": {
+        "duration": "6.666667"
+      }
+    }
+  },
+  "android_build_for_this_change": true,
+  "version": "1.0.130+134",
+  "android_release": {
+    "version": "1.0.130+134",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "87ab80fdff701c4b865f2d49319c23511baaa9a1b0d5a1c56694d4f2f466ae37",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "native_binary_comparison_note": "Compared with the retained 1.0.129 ARM64 APK; all native libraries except Flutter/app are identical",
+    "physical_device_verification": false
+  },
+  "ios_preview_note": "Actual iOS UI video passed for this change before the version-only bump; no additional iOS signing build performed."
+}

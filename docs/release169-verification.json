@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-12",
+  "versionName": "1.0.169",
+  "versionCode": 170,
+  "nextPublicVersion": "1.0.170",
+  "nextBuildNumber": 171,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "50263f5fb4c0c2ab0fa0a26bea19edd65c6b546c71191c0cc057d2e99fc242f2",
+  "apkSizeBytes": 30436241,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "originalDependencyCacheChecksumsVerified": true,
+  "flutterTestsPassed": 35,
+  "fullSuiteRerun": false,
+  "staticAnalysis": "No issues found",
+  "testedSourcesMatchRelease": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches168": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "muteToast": "현재 음소거 중입니다",
+  "muteToastVerifiedInApkDex": true,
+  "muteToastBridgeVerifiedInApkAot": true,
+  "productionFilesChanged": [
+    "lib/ui/album_artwork_background.dart",
+    "lib/ui/app.dart",
+    "lib/ui/now_playing_layout.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical Android installation or listening test",
+    "No release APK runtime smoke test; no emulator started",
+    "iOS-style widget previews are not simulator captures",
+    "iOS source included; no IPA or iOS simulator built"
+  ],
+  "newProductionFiles": [],
+  "nowPlayingArtwork": {
+    "topFraction": 0,
+    "fit": "contain",
+    "upperAmbientBlurRemoved": true,
+    "upperFadeRemoved": true,
+    "lowerColorFromArtworkBottomFraction": 0.2,
+    "blendStartFraction": 0.76,
+    "blendEndFraction": 1.0,
+    "titleSeekAndControlsPositionsUnchanged": true,
+    "albumDetailBackgroundUnchanged": true,
+    "iOSStyleWidgetPreviewVerified": true
+  },
+  "pausedArtworkBarsLoweringPreserved": true,
+  "sourceFiles": {
+    "lib/ui/album_artwork_background.dart": "2e5323a8dedca485ce51d704e227d53144626d14431aaf14c87405e309d62fde",
+    "lib/ui/app.dart": "fcb0aa1f535b798e69e70017f9a5c0a9179646e656051e43c2b85d6e62da3eab",
+    "lib/ui/now_playing_layout.dart": "09c9ed2863753f85d69c55e497b5dde9373dc774db936fe94d4783ec12e43153",
+    "pubspec.yaml": "a77b9987be05e03e0f9728aab2fa7459c1148778e57840cb0d93d2a6515b9d12",
+    "lib/ui/song_playing_artwork.dart": "076316b4cf0450a5163c7cd319b3dce92cdc0c7a09d073598d1fab9687b89019"
+  }
+}

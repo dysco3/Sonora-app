@@ -1,0 +1,13 @@
+{
+  "mpv_source_commit": "140ec21c89d671d392877a7f3b91d67e7d7b9239",
+  "mpv_source_tag": "v0.35.1",
+  "diagnostic_libmpv_unstripped_sha256": "b3216ba0a717f26a68c5a2e54ea9d3b1afb852bad1ba4fe9551bb32e9a25554f",
+  "production_original_libmpv_sha256": "328ca0ed37335f10bc85d7e2530c2478b81cb1cbca177511e00c2713c593b9ee",
+  "backend": "OpenSL ES (v58)",
+  "diagnostic_scope": "Single-player read-only instrumentation. Audio-only build compatibility stubs; not the shipping native binary. Both before/after runs use identical diagnostic libmpv after Gradle strips symbols. Driver delay is mpv estimate, not HAL buffer query. No physical phone or speaker recording.",
+  "baseline_apk_libmpv_sha256": "e2391b48d0a44b399d2ed308c5b603cd329edddf4fb80c307c9282dd85b27ee0",
+  "normalized_apk_libmpv_sha256": "e2391b48d0a44b399d2ed308c5b603cd329edddf4fb80c307c9282dd85b27ee0",
+  "release_apk_version": "1.0.64+67",
+  "release_apk_sha256": "29d2d3792be8e8f6b29ed1ae6768a572afb9e37643cbc4964573aa9bb00548b4",
+  "shipping_libmpv_matches_original_package": true
+}

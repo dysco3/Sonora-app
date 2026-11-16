@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-05",
+  "versionName": "1.0.162",
+  "versionCode": 163,
+  "nextPublicVersion": "1.0.163",
+  "nextBuildNumber": 164,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "7cf92c38789f10ff3140dd2efb8dd11f0d3c61462f610c5f3930ad8128051ab6",
+  "apkSizeBytes": 30436241,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "flutterTestsPassed": 406,
+  "staticAnalysis": "No issues found",
+  "runtimeSourcesMatch406PassedTests": true,
+  "onlyVersionMetadataAndDocsChangedAfterTests": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches161": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "soundCheckTargetLufs": -10,
+  "previousSoundCheckTargetLufs": -14,
+  "maximumLinearGain": 4,
+  "peakHeadroomPreserved": true,
+  "attenuateLoudTracks": false,
+  "missingMetadataGain": 1,
+  "actualReferenceLosslessMeasured": false,
+  "productionFilesChanged": [
+    "lib/services/sound_check.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical Android installation or listening test",
+    "No release APK runtime smoke test; no emulator started",
+    "Quiet tracks may remain below target when peak/cap limited",
+    "Missing/invalid loudness metadata leaves gain at unity",
+    "iOS source included, no IPA built; sound check remains Android only"
+  ],
+  "sourceFiles": {
+    "lib/services/sound_check.dart": "75d487bd829ed20402329a1be8ebaaf8624f61f48952db3c5bf577071db3c262",
+    "pubspec.yaml": "4791625de7f3b93e9548d62303f8dcabd87e4eed3fdfaab59cf7e1c3fc0dc0ed"
+  }
+}

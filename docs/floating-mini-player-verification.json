@@ -1,0 +1,57 @@
+{
+  "pending_android_apk_build": false,
+  "change": "Mini player floats over body content; the former dedicated rectangular row is removed in library, playlists, settings and album detail.",
+  "rounded_card_style_unchanged": true,
+  "card_color": "Opaque equivalent of the prior translucent surface over the original screen base; blocks underlying list text without adding an outer rectangle",
+  "card_and_navigation_positions_unchanged": true,
+  "dismiss_fade_unchanged": true,
+  "body_extends_behind_mini": true,
+  "final_items_accessible": "Scroll trailing inset uses the measured card height, including changed text sizing; empty player reserves no space.",
+  "new_helper": "FloatingMiniPlayer",
+  "tests_passed": 218,
+  "new_regression_tests": 2,
+  "targeted_tests_passed": 27,
+  "analyzer": "passed",
+  "ios_preview": "Library and album detail screenshots; real UI cancellation/close video",
+  "video": {
+    "actual_ios_ui_video": true,
+    "sequence": [
+      "short downward pull",
+      "cancel and restore",
+      "downward dismissal"
+    ],
+    "library_retained": true,
+    "queue_and_media_cleared": true,
+    "navigation_rect_unchanged": true,
+    "sample_metadata_no_audio": true,
+    "video": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 660,
+          "height": 1434
+        }
+      ],
+      "format": {
+        "duration": "6.933333"
+      }
+    }
+  },
+  "android_build_for_this_change": true,
+  "version": "1.0.131+135",
+  "android_release": {
+    "version": "1.0.131+135",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "a1fe510945f1cc8c9e2fa3d3982525d1448172c0ca9d390df9af6bd26bf75b03",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "native_binary_comparison_note": "Compared with the retained 1.0.130 ARM64 APK; all native libraries except Flutter/app are identical",
+    "physical_device_verification": false
+  },
+  "ios_preview_note": "Actual iOS UI screenshots and video passed for this change before the version-only bump; no additional iOS signing build performed."
+}

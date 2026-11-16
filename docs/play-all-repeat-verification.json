@@ -1,0 +1,25 @@
+{
+  "version": "1.0.110+114",
+  "static_analysis": "passed",
+  "repeat_settings_and_album_regression_tests": 36,
+  "play_all_repeat_mode": "none",
+  "play_all_scopes": [
+    "library",
+    "artist",
+    "genre",
+    "playlist",
+    "album"
+  ],
+  "saved_repeat_preference_and_settings_file_preserved": true,
+  "direct_song_selection_restores_saved_repeat": true,
+  "existing_shuffle_behavior_preserved": true,
+  "native_android_repeat_integration": "passed on emulator",
+  "native_ios_repeat_integration": "passed on simulator",
+  "android_arm64_release": "passed",
+  "apk_signature": "passed",
+  "android_install_and_cold_launch": "passed",
+  "ios_simulator_build": "passed",
+  "ui_layout_changed": false,
+  "native_playback_engine_changed": false,
+  "physical_device_listening_test": "not performed"
+}

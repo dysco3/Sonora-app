@@ -1,0 +1,31 @@
+{
+  "version": "1.0.138+142",
+  "apk_sha256": "02bbd10c58eeb93da4b14d96ab58e28e58acee7675e27d520919d0062c4c26fa",
+  "arm64_only": true,
+  "signature_matches_137": true,
+  "native_audio_libraries_unchanged": true,
+  "137_to_138_update_install": true,
+  "release_cold_queue_restore": {
+    "trackIds": [
+      "qa0",
+      "qa1",
+      "qa2",
+      "qa3",
+      "qa4"
+    ],
+    "shuffleOrder": [
+      2,
+      0,
+      3,
+      1,
+      4
+    ],
+    "index": 3,
+    "positionMs": 3000
+  },
+  "release_media_session": "Prepared paused QA 3; first mini-player tap starts playing",
+  "release_first_tap_observed_playing_ms": 67.14304100023583,
+  "existing_repeat_lyrics_sort_preserved": true,
+  "saved_source_prepared_on_launch": true,
+  "physical_phone": false
+}

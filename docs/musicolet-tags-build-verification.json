@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-23",
+  "version": "1.0.146+150",
+  "package": "dev.sonora.sonora",
+  "releaseApkBuilt": true,
+  "arm64Only": true,
+  "zipAlignment16KB": "passed",
+  "signatureMatchesPreviousApk": true,
+  "apkSha256": "12626b3cb8dc332f02f0d999980666b066324a2f6cff8650536489a017ea1fd7",
+  "engineDexBytes": 947652,
+  "engineDexSha256": "7e3a06b874426c297023f0c4ebcafa872aaf5b30445b2a635f853d05823bac8e",
+  "engineClasses": 595,
+  "releaseInstalledAndStarted": "passed",
+  "emulator": "Android 17 arm64 / 16KB pages",
+  "nativeIntegrationMode": "profile, same Kotlin bridge and bundled engine DEX",
+  "nativeTagReadWriteFormats": [
+    "AAC/M4A",
+    "ALAC16/96kHz",
+    "ALAC24/96kHz",
+    "MP3",
+    "FLAC",
+    "WAV"
+  ],
+  "decodedPcmIdenticalBeforeAfter": true,
+  "syntheticFixturesOnly": true,
+  "dartAnalyze": "No issues found",
+  "hostTests": 285,
+  "permissionsUnchanged": true,
+  "playbackLibrariesUnchanged": [
+    "lib/arm64-v8a/libdartjni.so",
+    "lib/arm64-v8a/libflutter.so",
+    "lib/arm64-v8a/libmediakitandroidhelper.so",
+    "lib/arm64-v8a/libmpv.so"
+  ],
+  "editorUiUnchanged": true,
+  "filePickerUnchanged": true,
+  "physicalDeviceTested": false,
+  "actualSafProviderWriteTested": false,
+  "androidApi24DexPathTested": false,
+  "iosRebuiltThisTurn": false,
+  "buildFix": "AGP9 SourceSet Provider rejected; resolved generated assets path with explicit preBuild dependency"
+}

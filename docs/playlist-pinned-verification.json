@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "4556ed5a8e9cf8556a8e31ab2dbcd0984fae6a2a66230893addb0dbd972557a8",
+  "versionName": "1.0.147",
+  "versionCode": 148,
+  "nextPublicVersion": "1.0.148",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "changes": [
+    "Playlist overview plus directly opens the new playlist dialog",
+    "Separate new playlist button removed",
+    "Only play all, shuffle and existing edit menu row stays pinned while title and song rows scroll"
+  ],
+  "flutterTestsPassed": 301,
+  "focusedTestsPassed": 17,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "tagAndPlaybackSourceCodeUnchanged": true,
+  "limitations": [
+    "Flutter widget geometry and interaction tests; no physical-device screen check",
+    "Android ARM64 release built; iOS not rebuilt"
+  ],
+  "nextBuildNumber": 149,
+  "buildNumberCorrection": {
+    "from": 151,
+    "to": 148,
+    "sourceLogicUnchanged": true,
+    "normalUpdateFrom150Or151BlockedByAndroid": true,
+    "deviceAppsUninstalledOrDataCleared": false
+  }
+}

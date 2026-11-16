@@ -1,0 +1,35 @@
+{
+  "version": "1.0.116+120",
+  "categories": [
+    "노래",
+    "앨범",
+    "아티스트",
+    "장르"
+  ],
+  "song_sort_options": [
+    "제목순",
+    "최근 추가순"
+  ],
+  "default_sort": "최근 추가순",
+  "sort_applies_to_search_and_queue": true,
+  "playlist_order_preserved": true,
+  "now_playing_code_matches_113": true,
+  "album_detail_code_matches_113": true,
+  "readiness_fix_preserved": true,
+  "regression_tests_passed": 34,
+  "static_analysis": "passed",
+  "android_release": {
+    "version": "1.0.116+120",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "16909586c31d1e35773e95685f5fc354dbda5926633a6abef8314333079c99e8",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_device_verification": false
+}

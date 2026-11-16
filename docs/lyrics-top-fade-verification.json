@@ -1,0 +1,43 @@
+{
+  "pending_android_apk_build": false,
+  "change": "Moving lyrics fade to transparent at the top of the viewport, revealing the unchanged album background.",
+  "top_fade_height_logical_px": 72,
+  "scroll_activation": "clamp(scroll offset / 24, 0, 1)",
+  "mask_alpha_at_full_activation": [
+    0,
+    0.25,
+    1
+  ],
+  "mask_positions": [
+    0,
+    0.45,
+    1
+  ],
+  "plain_and_timed_lyrics": true,
+  "automatic_synced_scroll": true,
+  "reset_on_top": true,
+  "touch_passthrough": true,
+  "backdrop_blur_or_fixed_tint": false,
+  "scroll_performance": "Only the mask observes the scroll activation; the text subtree is reused. Updates stop after full activation.",
+  "tests_passed": 36,
+  "new_regression_tests": 5,
+  "pixel_tests": "Two background colors; top text pixels fade, lower pixels remain identical.",
+  "analyzer": "passed",
+  "ios_native_preview": "passed, two album backgrounds before/after scrolling",
+  "android_build_for_this_change": true,
+  "version": "1.0.129+133",
+  "android_release": {
+    "version": "1.0.129+133",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "5b5c93456c15262ca8516c9d9c684580d53865182cc865607c2fd4031ffd6e57",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "native_binary_comparison_note": "Compared with the retained 1.0.128 ARM64 APK; all native libraries except Flutter/app are identical",
+    "physical_device_verification": false
+  },
+  "ios_preview_note": "Native iOS preview passed for this UI code before the version-only bump; no additional iOS release/signing build performed."
+}

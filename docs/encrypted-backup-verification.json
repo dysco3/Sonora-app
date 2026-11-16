@@ -1,0 +1,36 @@
+{
+  "feature": "application-managed encrypted playlist/settings backup",
+  "scope": [
+    "playlist IDs/names/ordered song IDs",
+    "app settings"
+  ],
+  "excluded": [
+    "library songs/metadata",
+    "music files",
+    "artwork caches",
+    "folder permissions/sync state",
+    "playback queue"
+  ],
+  "userPasswordRequired": false,
+  "passwordUiPresent": false,
+  "screenDescriptionsPresent": false,
+  "settingsLabel": "백업/복원",
+  "items": [
+    "백업 만들기",
+    "복원"
+  ],
+  "format": ".sonorabackup v2",
+  "encryption": "AES-256-GCM, 38-byte authenticated header",
+  "keyManagement": "stable built-in application key ID 1 with HKDF-HMAC-SHA256 per-file derivation",
+  "keySecurityScope": "Application-managed key; not a user-held confidentiality secret",
+  "saltBytes": 16,
+  "nonceBytes": 12,
+  "authenticationTagBytes": 16,
+  "compatibilityFixtureSha256": "1034a68a246f0725456c6045918d94001b76ae9dca3a1682e4195c8701cfc698",
+  "testsPassed": 404,
+  "staticAnalysisClean": true,
+  "apkBuilt": true,
+  "physicalAndroidOrIosFilesTested": false,
+  "shippedVersionName": "1.0.161",
+  "shippedVersionCode": 162
+}

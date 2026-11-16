@@ -1,0 +1,18 @@
+{
+  "version": "1.0.108+112",
+  "static_analysis": "passed",
+  "date_sorting_and_library_regression_tests": 21,
+  "artist_album_sort": "release date descending",
+  "fallback": "valid year",
+  "unknown_dates": "last",
+  "equal_dates": "album title ascending",
+  "precise_date_over_year_prefix": "passed",
+  "artist_filter_album_detail_and_back": "passed",
+  "general_album_tab_original_sort_preserved": "passed",
+  "grouped_library_lazy_tile_creation_5000_tracks": "passed",
+  "android_arm64_release": "passed",
+  "apk_signature": "passed",
+  "android_install_and_cold_launch": "passed",
+  "ios_simulator_build": "passed",
+  "playback_engine_changed": false
+}

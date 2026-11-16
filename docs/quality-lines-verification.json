@@ -1,0 +1,74 @@
+{
+  "version": "1.0.92+96",
+  "source_reference": "Screenshot_20261009_003845.png",
+  "album_top_divider_removed": true,
+  "quality_line_height": 1.25,
+  "quality_line_gap_dp": 2,
+  "full_tests": 149,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "minimum_single_line_row_height_dp": 50,
+  "metadata_font_size": 13,
+  "metadata_line_height": 1.25,
+  "metadata_gap_dp": 2,
+  "list_footer_gap_dp": 20,
+  "audio_engine_unchanged": true,
+  "physical_device_test": false,
+  "ios_measurements": [
+    {
+      "album": "echo",
+      "rowHeight": 50.0,
+      "separatorCount": 1,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    },
+    {
+      "album": "beautiful",
+      "rowHeight": 50.0,
+      "separatorCount": 1,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    }
+  ],
+  "ios_quality_gaps": {
+    "detailToBitrate": 2.0,
+    "bitrateToEvidence": 2.0,
+    "lineHeight": 1.25,
+    "bitrateFontSize": 13.0
+  },
+  "android_measurements": [
+    {
+      "album": "echo",
+      "rowHeight": 50.0,
+      "separatorCount": 1,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    },
+    {
+      "album": "beautiful",
+      "rowHeight": 50.0,
+      "separatorCount": 1,
+      "footerTopGap": 20.0,
+      "metadataPitch": 19.0,
+      "metadataFont": 13.0,
+      "metadataLineHeight": 1.25,
+      "horizontalInset": 20.0
+    }
+  ],
+  "android_quality_gaps": {
+    "detailToBitrate": 2.0,
+    "bitrateToEvidence": 2.0,
+    "lineHeight": 1.25,
+    "bitrateFontSize": 13.0
+  }
+}

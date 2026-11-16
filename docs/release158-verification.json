@@ -1,0 +1,54 @@
+{
+  "versionName": "1.0.158",
+  "versionCode": 159,
+  "nextPublicVersion": "1.0.159",
+  "nextBuildNumber": 160,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "ab4d0574d4e92f5770f983ed9f72c5cba311bbd571001d8b4d35db45691005cf",
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "flutterTestsPassed": 352,
+  "newShutdownTests": 8,
+  "staticAnalysis": "No issues found",
+  "testSourcesMatchCompiledSources": true,
+  "signatureMatches157": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "emulatorStartedForRelease": false,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "productionFilesChanged": [
+    "lib/services/player.dart",
+    "pubspec.yaml",
+    "vendor/audio_service/android/src/main/java/com/ryanheise/audioservice/AudioServicePlugin.java"
+  ],
+  "behavior": [
+    "Save queue order/index/cursor before releasing paused playback on activity detach/task removal",
+    "Keep playback when playing or only Home/app-switching",
+    "Restore saved queue paused; preserve mini-player queue-clearing dismiss"
+  ],
+  "nativeQa": {
+    "homePaused": "passed",
+    "backCloseServiceRemoved": "passed",
+    "backReopenPausedCursor": "passed",
+    "recentTaskRemoval": "incomplete; task removal not independently confirmed"
+  },
+  "limitations": [
+    "No new release APK runtime smoke test; emulator remains stopped following Mac thermal issue",
+    "Earlier native QA used debug APK with final Java idle guard compiled separately",
+    "No physical-phone listening test; no iOS distribution IPA"
+  ],
+  "sourceFiles": {
+    "pubspec.yaml": "7b5f0a0a4c51ef060e738d3aa88517cfa1b2685c3c209a2d696f8f30f5122f20",
+    "lib/services/player.dart": "c87ba14f9fe85fc8d977459fe39ac0e106250f14b584eadc9dafd6fbae6f16c8",
+    "vendor/audio_service/android/src/main/java/com/ryanheise/audioservice/AudioServicePlugin.java": "920f82a94b40ac8e48b0f5233c7cab69c045ab115c4dbb2ac79a0769bc01487d",
+    "test/paused_close_test.dart": "df741ed78ab9576b2da7fd4331f3a9983f8eca8604b4877236d1c89042ded285"
+  }
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "phase": "library-repeat-all",
+    "repeat": "all",
+    "shuffle": false,
+    "saved": "all",
+    "processing": "ready"
+  },
+  {
+    "phase": "queue-shuffle",
+    "repeat": "none",
+    "shuffle": true,
+    "saved": "all",
+    "processing": "ready"
+  },
+  {
+    "phase": "queue-next",
+    "repeat": "none",
+    "shuffle": true,
+    "saved": "all",
+    "processing": "ready"
+  },
+  {
+    "phase": "library-restore-all",
+    "repeat": "all",
+    "shuffle": false,
+    "saved": "all",
+    "processing": "ready"
+  },
+  {
+    "phase": "library-play-all",
+    "repeat": "none",
+    "shuffle": false,
+    "saved": "all",
+    "processing": "ready"
+  },
+  {
+    "phase": "library-row-restore-all",
+    "repeat": "all",
+    "shuffle": false,
+    "saved": "all",
+    "processing": "ready"
+  },
+  {
+    "phase": "playlist-shuffle",
+    "repeat": "none",
+    "shuffle": true,
+    "saved": "one",
+    "processing": "ready"
+  },
+  {
+    "phase": "playlist-restore-one",
+    "repeat": "one",
+    "shuffle": false,
+    "saved": "one",
+    "processing": "ready"
+  },
+  {
+    "phase": "playlist-play-all",
+    "repeat": "none",
+    "shuffle": false,
+    "saved": "one",
+    "processing": "ready"
+  },
+  {
+    "phase": "playlist-row-restore-one",
+    "repeat": "one",
+    "shuffle": false,
+    "saved": "one",
+    "processing": "ready"
+  },
+  {
+    "phase": "album-play-all",
+    "repeat": "none",
+    "shuffle": false,
+    "saved": "one",
+    "processing": "ready"
+  },
+  {
+    "phase": "album-row-restore-one",
+    "repeat": "one",
+    "shuffle": false,
+    "saved": "one",
+    "processing": "ready"
+  },
+  {
+    "phase": "explicit-repeat-off",
+    "repeat": "none",
+    "shuffle": false,
+    "saved": "none",
+    "processing": "ready"
+  },
+  {
+    "phase": "restart-restore-all",
+    "repeat": "all",
+    "shuffle": false,
+    "saved": "all",
+    "processing": "ready"
+  }
+]

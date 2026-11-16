@@ -1,0 +1,16 @@
+{
+  "firstFrameMs": 170.527,
+  "initializeMs": 170.517,
+  "screenVisibleMs": 353.424,
+  "libraryReadyMs": 354.117,
+  "miniPlayerReadyMs": 903.723,
+  "savedQueueRestoredMs": 1191.056,
+  "screenVisibleBeforeLibraryReady": true,
+  "sourcePreparedBeforeInteractiveLibrary": false,
+  "singleTapDuringRestore": true,
+  "firstTapToPlayingMs": 287.307,
+  "firstTapTo250msPositionAdvanceMs": 684.182,
+  "savedCount": 617,
+  "resumeIndex": 308,
+  "resumePositionMs": 3513
+}

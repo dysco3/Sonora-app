@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-07",
+  "versionName": "1.0.165",
+  "versionCode": 166,
+  "nextPublicVersion": "1.0.166",
+  "nextBuildNumber": 167,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "ed234360c526f754f679c37c6a7b8b5aa4326e3ada92e776041e2341bec66dee",
+  "apkSizeBytes": 30436241,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "flutterTestsPassed": 31,
+  "fullSuiteRerun": false,
+  "staticAnalysis": "No issues found",
+  "nativeVolumePluginCompile": "passed",
+  "testedSourcesMatchRelease": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches164": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "muteToast": "현재 음소거 중입니다",
+  "muteToastVerifiedInApkDex": true,
+  "muteToastBridgeVerifiedInApkAot": true,
+  "idleMuteChecksNotify": false,
+  "toastFailureIsPlaybackError": false,
+  "productionFilesChanged": [
+    "android/app/src/main/kotlin/dev/sonora/sonora/MediaVolumePlugin.kt",
+    "lib/services/media_volume.dart",
+    "lib/services/player.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical Android installation, toast visual check or listening test",
+    "No release APK runtime smoke test; no emulator started",
+    "iOS source included; no IPA or iOS simulator built"
+  ],
+  "sourceFiles": {
+    "android/app/src/main/kotlin/dev/sonora/sonora/MediaVolumePlugin.kt": "4f66bbd776e42b54308cd86443ff271de226ce69f7b92e532372ea97982605f4",
+    "lib/services/media_volume.dart": "ebcb944d9a1320ac651401358d857f4eaf3f36537d394565c4c8cda4ad7fc338",
+    "lib/services/player.dart": "71feb3308548c543602fbab80d7ad89052d382d81b1a5830d67967e57570e44a",
+    "pubspec.yaml": "5ec5296c0364e3afb18afdcf66006870e0805cd36fe06ae9e75b924f6dee734e"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "id": "echo",
+      "disc": 1,
+      "number": 1,
+      "titleLeft": 52.0,
+      "dividerLeft": 52.0,
+      "dividerRight": 420.0,
+      "rowHeight": 62.0,
+      "lastInAlbum": false
+    },
+    {
+      "id": "echo-d1-2",
+      "disc": 1,
+      "number": 2,
+      "titleLeft": 52.0,
+      "dividerLeft": 52.0,
+      "dividerRight": 420.0,
+      "rowHeight": 62.0,
+      "lastInAlbum": false
+    },
+    {
+      "id": "echo-d2-1",
+      "disc": 2,
+      "number": 1,
+      "titleLeft": 52.0,
+      "dividerLeft": 52.0,
+      "dividerRight": 420.0,
+      "rowHeight": 62.0,
+      "lastInAlbum": false
+    },
+    {
+      "id": "echo-d2-2",
+      "disc": 2,
+      "number": 2,
+      "titleLeft": 52.0,
+      "dividerLeft": 20.0,
+      "dividerRight": 420.0,
+      "rowHeight": 62.0,
+      "lastInAlbum": true
+    }
+  ],
+  "sectionGap": 20.0,
+  "footerGap": 20.0,
+  "discHeaders": [
+    1,
+    2
+  ]
+}

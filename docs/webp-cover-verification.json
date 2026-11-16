@@ -1,0 +1,43 @@
+{
+  "version": "1.0.133+137",
+  "cause": "App allowed JPEG/PNG MIME only; the provided M4A covr is marked JPEG (13) but its actual payload is WebP. Reader correctly returns image/webp, which app discarded.",
+  "user_file": "01. What Makes You Beautiful.m4a",
+  "cover": {
+    "mime": "image/webp",
+    "dimensions": [
+      600,
+      600
+    ],
+    "bytes": 44992,
+    "mp4_covr_data_type": 13,
+    "sha256": "c13945413160463e9fd21b6d240a86143cf60c4fbb0197596e0d09f9695058d9"
+  },
+  "fix": "Cache actual JPEG/PNG/WebP payloads; original audio/image are never re-encoded or modified.",
+  "existing_library": "Missing covers repaired after UI appears; persisted artworkReadVersion avoids rereading files with no art. Lost permissions retry without deleting records. Missing image cache is restored.",
+  "tests_passed": 230,
+  "new_regression_tests": 5,
+  "analyzer": "passed",
+  "actual_user_file_host_import_and_decode": "passed",
+  "android_native_original_uri_import_and_render": "passed; RawImage displayed, 600x600, no audio copy, old-entry repair",
+  "android_release": {
+    "version": "1.0.133+137",
+    "android_arm64_release": "passed",
+    "signature_matches_132": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "apk_sha256": "d286807042b020ab3ad9a670175b5f62fa5f82c5a4890510e9fca679337fac2e",
+    "installed_hash_matches": true,
+    "seeded_132_library_with_missing_art": true,
+    "automatic_repair_after_upgrade": true,
+    "original_cover_bytes_equal": true,
+    "original_uri_and_track_id_preserved": true,
+    "playlist_preserved": true,
+    "private_audio_copies": 0,
+    "native_audio_libraries_unchanged": true,
+    "physical_device": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_phone_testing": false,
+  "commercial_audio_or_art_in_project_or_apk": false,
+  "ui_layout_and_playback_code_unchanged_from_132": true
+}

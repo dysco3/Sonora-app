@@ -1,0 +1,44 @@
+{
+  "restoredVersion": "1.0.146",
+  "restoredBuildNumber": 150,
+  "basis": "Own task history: original 146 packaging at 2026-10-20T09:45:19Z and inverse of subsequent 147 name-order patch; pre-147 files checked against preserved snapshot",
+  "historicalOriginal146ApkAvailable": false,
+  "sourceBackup": "before-rollback-source.zip",
+  "changes": [
+    "lib/model/playlist_sort.dart",
+    "lib/model/album_groups.dart",
+    "lib/ui/playlist_song_picker.dart",
+    "lib/ui/app.dart",
+    "lib/model/music_name_order.dart (removed)",
+    "test/music_name_order_test.dart (removed)",
+    "pubspec.yaml",
+    "README.md"
+  ],
+  "userMusicModified": false,
+  "newMusicoletPortSelected": false,
+  "sourceChecksPassed": true,
+  "sourceSha256": {
+    "pubspec.yaml": "31e3e668e9baee3983a34b9a0c902436fa61d2d9a1c8678ccb1a07c049220a42",
+    "lib/ui/app.dart": "a6bc1eb68484dc426a49706ffb7a9e54058358bf7c2fcaa64558226ad5e43cfa",
+    "lib/model/playlist_sort.dart": "481ba7e070d84b07f8fee0ab44bcd267ba1e76cec73e9449734dd3a8cddec396",
+    "lib/model/album_groups.dart": "281f1b7b881ac93d6211c5b86b2911ab97518c60de218a578afd313f22ea6f51",
+    "lib/ui/playlist_song_picker.dart": "c15b6764ab65a6ef234bf0baeb8c867a01393b546ab1e6eeb2221b5da6b85478",
+    "lib/ui/track_tag_editor.dart": "5a10d962d81076f0670fe9c0730c082c4641340ce138f7a7ae928f97b2ff7054",
+    "lib/services/library.dart": "cf9f7d44fe10561c382af084ea8a5acbbcb2ebaa45032912b1be317c43b584c9",
+    "android/app/src/main/AndroidManifest.xml": "b2bbb7e4ebc36dca21dfdeef677cded1b805476d8e0598a7f444be688c798ed7"
+  },
+  "apkSha256": "eb84c8ef464a85b47dfb1b1233ce2a19c6ec9e787760746aaad5421916712fff",
+  "apkVersionAndBuildVerified": true,
+  "abis": [
+    "arm64-v8a"
+  ],
+  "signatureVerified": true,
+  "nativeLibrariesUnchangedFromStandaloneSonora": [
+    "lib/arm64-v8a/libdartjni.so",
+    "lib/arm64-v8a/libflutter.so",
+    "lib/arm64-v8a/libmediakitandroidhelper.so",
+    "lib/arm64-v8a/libmpv.so"
+  ],
+  "testsPassed": 273,
+  "analyze": "No issues found"
+}

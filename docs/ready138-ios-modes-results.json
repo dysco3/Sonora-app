@@ -1,0 +1,181 @@
+{
+  "modeTransitions": [
+    {
+      "phase": "shuffle-with-repeat-all",
+      "index": 2,
+      "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+      ],
+      "repeat": "all",
+      "shuffle": true
+    },
+    {
+      "phase": "next-matches-shuffled-queue",
+      "index": 4,
+      "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+      ],
+      "repeat": "all",
+      "shuffle": true
+    },
+    {
+      "phase": "tap-matches-shuffled-queue",
+      "index": 1,
+      "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+      ],
+      "repeat": "all",
+      "shuffle": true
+    },
+    {
+      "phase": "unshuffle",
+      "index": 1,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeat": "all",
+      "shuffle": false
+    },
+    {
+      "phase": "reorder-while-shuffled",
+      "index": 1,
+      "order": [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      "repeat": "all",
+      "shuffle": true
+    },
+    {
+      "phase": "repeat-one-with-shuffle",
+      "index": 1,
+      "order": [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      "repeat": "one",
+      "shuffle": true
+    },
+    {
+      "phase": "play-all-disables-repeat",
+      "index": 0,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeat": "off",
+      "shuffle": false
+    },
+    {
+      "phase": "song-restores-repeat-one",
+      "index": 1,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeat": "one",
+      "shuffle": false
+    },
+    {
+      "phase": "header-shuffle-disables-repeat",
+      "index": 3,
+      "order": [
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      "repeat": "off",
+      "shuffle": true
+    },
+    {
+      "phase": "song-disables-shuffle-restores-repeat",
+      "index": 2,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeat": "one",
+      "shuffle": false
+    },
+    {
+      "phase": "song-restores-repeat-all",
+      "index": 4,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeat": "all",
+      "shuffle": false
+    },
+    {
+      "phase": "paused-restart",
+      "index": 4,
+      "order": [
+        4,
+        2,
+        0,
+        3,
+        1
+      ],
+      "positionMs": 3000,
+      "repeat": "all",
+      "shuffle": true,
+      "playing": false
+    },
+    {
+      "phase": "prepared-resume",
+      "index": 4,
+      "positionMs": 3001,
+      "order": [
+        4,
+        2,
+        0,
+        3,
+        1
+      ],
+      "playing": true,
+      "samePreparedNativePlayer": null,
+      "nativeAudioPtsBefore": null,
+      "nativeAudioPtsAfter": null,
+      "resumeProcessingStates": [
+        "ready"
+      ]
+    }
+  ]
+}

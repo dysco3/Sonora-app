@@ -1,0 +1,133 @@
+{
+  "versionName": "1.0.157",
+  "versionCode": 158,
+  "nextPublicVersion": "1.0.158",
+  "nextBuildNumber": 159,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "663fb54797fcba1301e6a9b0edf3d4d00e2965917e0b841b87aa8a30798720a0",
+  "abi": "arm64-v8a",
+  "flutterTestsPassed": 344,
+  "staticAnalysis": "No issues found",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "signatureMatches156": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseSmokeTest": {
+    "installedReleaseVersion": "1.0.157",
+    "build": 158,
+    "libraryVisible": true,
+    "fatalException": false,
+    "missingPluginException": false,
+    "nativeDecoderLoaded": true,
+    "appProcessId": "21058"
+  },
+  "soundCheckNativeRecords": [
+    {
+      "index": 0,
+      "volume": 100.0,
+      "linearGain": 1.0,
+      "expectedLinearPercent": 100.0,
+      "codec": "aac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    },
+    {
+      "index": 2,
+      "volume": 100.0,
+      "linearGain": 1.0,
+      "expectedLinearPercent": 100.0,
+      "codec": "aac"
+    },
+    {
+      "index": 2,
+      "volume": 100.0,
+      "linearGain": 1.0,
+      "expectedLinearPercent": 100.0,
+      "codec": "aac"
+    },
+    {
+      "index": 2,
+      "volume": 100.0,
+      "linearGain": 1.0,
+      "expectedLinearPercent": 100.0,
+      "codec": "aac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    },
+    {
+      "index": 1,
+      "volume": 100.0,
+      "linearGain": 1.0,
+      "expectedLinearPercent": 100.0,
+      "codec": "alac"
+    },
+    {
+      "index": 1,
+      "volume": 107.977516,
+      "linearGain": 1.258925403652436,
+      "expectedLinearPercent": 125.892541,
+      "codec": "alac"
+    }
+  ],
+  "miniPlayerGapLogicalPixels": -2.5,
+  "miniPlayerGapTestedIn": [
+    "library",
+    "playlists",
+    "album"
+  ],
+  "automaticGainRange": [
+    1,
+    4
+  ],
+  "loudTracksAttenuated": false,
+  "metadataRequired": true,
+  "peakLimitPreserved": true,
+  "changes": [
+    "Mini-player bottom gap -2.5 logical pixels",
+    "Boost quiet whole tracks only; no attenuation of loud tracks"
+  ],
+  "productionFilesChanged": [
+    "lib/services/sound_check.dart",
+    "lib/ui/app.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical-phone listening test; Android emulator used with no-audio",
+    "No full-track loudness scan; missing metadata keeps unity",
+    "No new iOS Sound Check implementation; no distribution IPA generated",
+    "Folder native integration was verified in release156 and not repeated; folder code unchanged"
+  ],
+  "sourceFiles": {
+    "pubspec.yaml": "3b420be96440b1dedbc63109dc25564493ec609cce226304524b867a16ed68da",
+    "lib/ui/app.dart": "57bbe4bc51d5f148e995b139f59abc5fbcca49878398ac9ca4a88e287b2a7c50",
+    "lib/services/sound_check.dart": "5fc4d2b35232598afd2d8ac0cbb38621259661b57b9225c28f7c130c70fc4791",
+    "lib/services/sound_check_tags.dart": "3544378dedac617747aa87b36b6e8a879877d3250bd5bb3e5b64025aa1759321",
+    "lib/services/player.dart": "65a00c101e2bbfbd665787a5e50571920985beee285ee41ce34f833b00f00e1b",
+    "lib/services/manual_crossfade.dart": "c3bddfa8cff83a3bdb1466b267f06c466aa93cecc9a0200f5627b8c7b872e4c8",
+    "lib/services/library_folder_sync.dart": "4530ef9aaa501aed15e643c1714ea3baa213ef09eac392f1fc8f66b1b014a372",
+    "lib/services/folder_sync.dart": "cd4396bfc72f2089b932512e5929d234dbcbf0f5d2424db84d44491db144d132",
+    "android/app/src/main/kotlin/dev/sonora/sonora/FolderLibrarySync.kt": "f3303f9400a462ca2a6ef9e8d31f8b93b18a58b57f0bf93060eefde493b664bf"
+  }
+}

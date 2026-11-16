@@ -1,0 +1,28 @@
+{
+  "restored_ui_sha256": {
+    "lib/ui/album_detail.dart": "07a530fbf740c56c875a58437ab1da7aebef54643bfc8b2e6f1d1abe7b0c0a51",
+    "lib/ui/app.dart": "0ed6846bc9e951b10704d896de2e2aa9d9503f465442a99f36112c941faa2bbc",
+    "lib/ui/album_artwork_background.dart": "30f191fe0f9eaf5c6b8225002d7e16ea19d23ba698895f9c36e95030a977cf7e"
+  },
+  "readiness_fix_bridge_sha256": "35239fb717ed19c3d3c82e36f8e1fd10be642c5e22410435936e1e929f74cb7b",
+  "version": "1.0.115+119",
+  "restored_exact_version_113_ui": true,
+  "readiness_fix_preserved": true,
+  "regression_tests_passed": 52,
+  "static_analysis": "passed",
+  "release": {
+    "version": "1.0.115+119",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "281cfbed2cd721402ced5f5b8eb357aec4e88e9c6c127cb1b99bb8e118cbc3e9",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "new_tab_bar_blur_included": false,
+  "physical_device_listening_test": false
+}

@@ -1,0 +1,32 @@
+{
+  "version": "1.0.119+123",
+  "sort_button_location": "same row as play all and shuffle, right aligned",
+  "tested_phone_widths": [
+    390,
+    320
+  ],
+  "sort_and_shuffle_vertical_centers_match": true,
+  "regression_tests_passed": 33,
+  "song_sort_persists_across_restart": true,
+  "repeat_and_lyrics_preferences_preserved": true,
+  "playlist_order_preserved": true,
+  "playlist_add_from_library_preserved": true,
+  "now_playing_code_matches_113": true,
+  "album_detail_code_matches_113": true,
+  "readiness_fix_preserved": true,
+  "static_analysis": "passed",
+  "android_release": {
+    "version": "1.0.119+123",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "7d16b038050b4e2817b9480fe6258f32d7f313e5aeef47f3dc8064aa2cba1bd9",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_device_verification": false
+}

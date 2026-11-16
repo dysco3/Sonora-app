@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-13",
+  "versionName": "1.0.172",
+  "versionCode": 173,
+  "nextPublicVersion": "1.0.173",
+  "nextBuildNumber": 174,
+  "packageName": "dev.sonora.sonora",
+  "abi": "arm64-v8a",
+  "apkSha256": "a7350df0fd4ac5b15a423312f4bdcf6131106931d6b82839f1a2cb7ab240eac9",
+  "apkSizeBytes": 30501777,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches171": true,
+  "zipAlignment16KiB": true,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "flutterRegressionTestsPassed": 107,
+  "testFiles": [
+    "library_offline_mode",
+    "library_back",
+    "album_groups",
+    "artist_groups",
+    "artist_album_sort",
+    "library_song_sort",
+    "library_search_focus",
+    "library_view_refresh",
+    "music_name_order",
+    "album_detail",
+    "now_playing_return_touch",
+    "song_playing_artwork",
+    "song_sort_preferences",
+    "backup_settings",
+    "encrypted_backup",
+    "playlist_add_from_library",
+    "playlist_editing",
+    "notification_navigation"
+  ],
+  "fullSuiteRerun": false,
+  "staticAnalysis": "No issues found",
+  "testedSourcesMatchRelease": true,
+  "productionFilesChanged": [
+    "lib/model/track.dart",
+    "lib/services/app_settings.dart",
+    "lib/ui/app.dart",
+    "pubspec.yaml"
+  ],
+  "sourceFiles": {
+    "lib/model/track.dart": "1ce567d27212675d00d6daffbfd115b24a8f26bb05dcdca66c485969692eb39d",
+    "lib/services/app_settings.dart": "a8a451ae26d831b569a078aa1f787c18d8c67c0516f358a81411d8971d35817f",
+    "lib/ui/app.dart": "26dd8b7b32d55b73103e8e2e8a649c888b39bb5ff32a3f5e54b3eff811c78c7c",
+    "pubspec.yaml": "a655a418c70d064b5d9e0aa4364b102e0180130044b3eb650aef63934db4e08e"
+  },
+  "offlineLibrary": {
+    "menuLocation": "Library heading trailing, before add button",
+    "menuOnlyInLibrary": true,
+    "textButtonWithoutCheckOrSwitch": true,
+    "enabled": "local sources only; import control shown",
+    "disabled": "local sources hidden from songs/albums/artists/genres and count; import control hidden",
+    "choicePersisted": true,
+    "oldBackupsCompatible": true,
+    "playlistsAndQueueUnmodified": true,
+    "doesNotDeleteOrStopMusic": true,
+    "streamingOrDownloadEngineAdded": false,
+    "localAvailabilityProbeAdded": false
+  },
+  "nowPlayingBackgroundUnchangedFrom171": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "limitations": [
+    "No physical Android installation or listening test",
+    "No release runtime smoke test; no emulator started",
+    "iOS-style widget previews are not simulator captures",
+    "iOS source included; no IPA or iOS build",
+    "No streaming library integration; offline disabled may display zero songs",
+    "Local classification is not a guarantee that deleted files or revoked URIs can be opened"
+  ]
+}

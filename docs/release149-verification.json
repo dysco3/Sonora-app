@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "08bc1169a0789720fdf1348b6e8a51922179e838240d8d197a12d1ad9988536c",
+  "versionName": "1.0.149",
+  "versionCode": 150,
+  "nextPublicVersion": "1.0.150",
+  "nextBuildNumber": 151,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "changes": [
+    "Restore both playback action UI source files exactly to backups taken before circular backgrounds were removed",
+    "Restore original selected icon colors, circular active backgrounds, and touch feedback"
+  ],
+  "flutterTestsPassed": 301,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "tagAndPlaybackCodeUnchanged": true,
+  "limitations": [
+    "Android ARM64 release build and Flutter widget tests; no physical-device validation",
+    "iOS not rebuilt"
+  ]
+}

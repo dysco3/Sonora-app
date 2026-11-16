@@ -1,0 +1,47 @@
+{
+  "versionName": "1.0.155",
+  "versionCode": 156,
+  "nextPublicVersion": "1.0.156",
+  "nextBuildNumber": 157,
+  "apkSha256": "7d8f99c538598af468c0b4cf97312e75fda817028fb31092045b2df025914e6f",
+  "packageName": "dev.sonora.sonora",
+  "changes": [
+    "Hide Dolby bit depth in source-quality details",
+    "Read Dolby core channel bed and LFE layout; place the channel field last",
+    "Use ch in all source-quality detail units",
+    "Read layout for legacy entries on demand without writing source or library"
+  ],
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "flutterTestsPassed": 324,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "abi": "arm64-v8a",
+  "nativeAudioLibrariesUnchanged": true,
+  "playbackPermissionsAndTagSaveCodeUnchangedFrom154": true,
+  "dolbyBitDepthHidden": true,
+  "channelsUseCh": true,
+  "channelIsLast": true,
+  "sourceAndLibraryNotRewrittenByQualityReader": true,
+  "sourceFiles": {
+    "pubspec.yaml": "043230a14dfb6256cce69adaadcbd01a2b1d674d732a6a32985499bdb1e1ef6e",
+    "lib/services/manual_crossfade.dart": "c3bddfa8cff83a3bdb1466b267f06c466aa93cecc9a0200f5627b8c7b872e4c8",
+    "lib/model/track.dart": "853c34ff6ca3eee99fb110fd2dda7600346bb29303c18251aaeb411feb90cc5d",
+    "lib/services/probe.dart": "a50656d7a2bbbb1db601096c8dad9e6a9137adb590a904e9280dba97b9d1dc57",
+    "lib/services/quality_details.dart": "f7a844274864b572192f6ac0fce3eaf46341cd8ab95e1af496bf67ec4e02e8d9",
+    "lib/services/player.dart": "65a00c101e2bbfbd665787a5e50571920985beee285ee41ce34f833b00f00e1b",
+    "lib/services/app_settings.dart": "ac134faeaadaea636e3a8ee6685f972ccaee5f88aaf4e0e33aa6f8e3ab7773e4",
+    "lib/ui/app.dart": "d0d779a076f8a2e90108ec5a725c0e1f620ed3e98e9c0f62d11901b6ba24286c",
+    "lib/ui/manual_crossfade_settings.dart": "de674028389bdb1de035383cfd6298825b344feb56aa1af279bb32caeca11ee2"
+  },
+  "limitations": [
+    "No physical-device listening test",
+    "Channel-layout display uses core bed metadata; no Atmos height-object or output-layout analysis added",
+    "No distribution IPA generated"
+  ]
+}

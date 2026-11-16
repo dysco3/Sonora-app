@@ -1,0 +1,49 @@
+{
+  "change": "Restore only tag READ input transport from before integrated147 restoration",
+  "version": "1.0.146+150",
+  "changedExistingRuntimeFiles": [
+    "android/app/src/main/kotlin/dev/sonora/sonora/MusicoletTagReader.kt"
+  ],
+  "newRuntimeFiles": [
+    "android/app/src/main/kotlin/dev/sonora/sonora/MusicoletTagReadSource.kt"
+  ],
+  "allDartAndOtherPriorRuntimeSourcesUnchanged": true,
+  "original147ClassesVerified": 598,
+  "nativeAudioLibrariesUnchanged": true,
+  "permissionScannerEditorSaveStartupUnchanged": true,
+  "arm64ReleaseBuild": true,
+  "signatureMatchesPrevious": true,
+  "zipalign16KiB": true,
+  "nativeTests": {
+    "passed": true,
+    "formats": [
+      "AAC/M4A",
+      "ALAC16/96k",
+      "ALAC24/96k",
+      "MP3",
+      "FLAC",
+      "WAV"
+    ],
+    "transports": [
+      "direct",
+      "file URI",
+      "document local path",
+      "reopenable document FD",
+      "non-seekable/private-provider temporary fallback"
+    ],
+    "transportLogCounts": {
+      "local": 6,
+      "descriptor": 6,
+      "temporary": 25
+    },
+    "sourceFilesUnchanged": true,
+    "temporaryFilesRemovedOnSuccessAndFailure": true,
+    "revokedGrantPropagates": true,
+    "tagResultCacheNotReintroduced": true,
+    "physicalPhoneTested": false,
+    "testHarnessRepair": "Added test anonymous ContextWrapper class to test-only DEX; app code unchanged"
+  },
+  "flutterTestsNotRepeated": "Dart sources unchanged; preceding integrated147 run passed300",
+  "iOSRebuilt": false,
+  "audioListeningPerformed": false
+}

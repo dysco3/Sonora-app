@@ -1,0 +1,23 @@
+{
+  "verificationScope": "source hashes and connections; build/runtime results are separate",
+  "engineClassesIdenticalToOriginal": 595,
+  "allNonPlatformDependenciesIncluded": true,
+  "existingEditorUiUnchanged": true,
+  "manifestAndPermissionsUnchanged": true,
+  "playerAndFilePickerUnchanged": true,
+  "versionUnchanged": true,
+  "changedExistingFiles": [
+    "android/app/build.gradle.kts",
+    "android/app/src/main/kotlin/dev/sonora/sonora/MainActivity.kt",
+    "lib/services/album_tags.dart",
+    "lib/services/library.dart",
+    "lib/services/lyrics.dart",
+    "lib/services/sound_check.dart",
+    "lib/services/sound_check_tags.dart",
+    "lib/services/tag_editor_service.dart"
+  ],
+  "dartAnalysis": "passed",
+  "hostConnectionAndExistingFeatureTests": 54,
+  "soundCheckRegressionTests": 13,
+  "kotlinSyntax": "passed (no app classes or DEX generated)"
+}

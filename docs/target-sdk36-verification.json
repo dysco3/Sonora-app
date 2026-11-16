@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-24",
+  "version": "1.0.146+150",
+  "applicationId": "dev.sonora.sonora",
+  "targetSdk": 36,
+  "minSdk": 24,
+  "apkSha256": "7a7aad0a031bcb3c5df136ba4471598fdb27a7066e25794f9f4ab8af1e15264c",
+  "updateInstall": true,
+  "musicPermissionDialogAndGrant": true,
+  "systemFolderImportWithTags": true,
+  "libraryPreservedAfterUpdate": true,
+  "nativeGeneratedAlacReadCancelSave": "passed",
+  "savedGeneratedPcm": [
+    {
+      "file": "musicolet-alac16.m4a",
+      "pcmBytes": 6144000,
+      "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391"
+    },
+    {
+      "file": "saved-generated.m4a",
+      "pcmBytes": 6144000,
+      "sha256": "1f93fb2b7622dbcbb74067581266269c1ae9557550fb511af72974c47e744391"
+    }
+  ],
+  "static": {
+    "apkSha256": "7a7aad0a031bcb3c5df136ba4471598fdb27a7066e25794f9f4ab8af1e15264c",
+    "unmodifiedOriginalClassesVerified": 596,
+    "audioHeaderRecoveryClass": "org/jaudiotagger/audio/mp4/Mp4FileReader.getEncodingInfo",
+    "unchangedTagParsersEditorAndWriters": true,
+    "sourceBytesEqualExceptDocumentedHeaderRecoveryAndSafLookup": true,
+    "finalApkInstructionsEqualExceptDocumentedHeaderRecoveryAndSafLookup": true,
+    "finalApkNormalization": "ignore blank lines and explicit zero/null/false field defaults only",
+    "originalPermissionDeclarationsPreserved": false,
+    "targetSdk": 36,
+    "originalPermissionOnCreateAndRequestEntryPreserved": "Only requested permission name changed for target36; grant/denial logic retained",
+    "permissionResultChange": "previously requested completion toast removal only",
+    "originalTag2ActivityAndWorkersPreserved": true,
+    "originalNativeFileAndUriHelpersPreserved": "Original copy/write instructions preserved; grantedDocument lookup added to original DocumentFile resolver",
+    "customDescriptorShimRemoved": true,
+    "customTagWriterSourceRemoved": true,
+    "audioNativeLibrariesUnchanged": [
+      "lib/arm64-v8a/libflutter.so",
+      "lib/arm64-v8a/libmediakitandroidhelper.so",
+      "lib/arm64-v8a/libmpv.so",
+      "lib/arm64-v8a/libdartjni.so"
+    ],
+    "fileLibrary": "system ACTION_OPEN_DOCUMENT/TREE; granted URI/FD; additive registration",
+    "integrationBoundary": "Original editor initialization is deferred until edit. Native DB is not the Sonora library source; no observer feeds Sonora. Tag2Activity and original save controllers remain unchanged."
+  },
+  "signature": "v2/v3 verified",
+  "alignment": "16KiB verified",
+  "flutterUiAndAudioEngineSource": "unchanged; prior 298 Dart tests not rerun for native SDK migration",
+  "notVerified": [
+    "physical Samsung Now Bar",
+    "other Android versions",
+    "listening",
+    "iOS rebuild"
+  ],
+  "notifications": {
+    "finalApkPlayingPausedResumed": "passed with actual system notification button taps",
+    "actualPreviousButton": "restarted Beautiful at 9ms after >3s playback, same metadata expected",
+    "systemButtonsVisible": [
+      "Previous track",
+      "Play/Pause",
+      "Next track",
+      "종료"
+    ],
+    "physicalSamsungNotVerified": true
+  },
+  "permissions": {
+    "legacyGrantDenialUiRetained": true,
+    "requestAndNativeInitializationUseOsAudioPermission": true,
+    "persistedSafReadWriteGrantsUsedForExistingDocuments": true,
+    "allFilesAccessAdded": false
+  }
+}

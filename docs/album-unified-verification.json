@@ -1,0 +1,626 @@
+{
+  "version": "1.0.100+104",
+  "static_analysis": "passed",
+  "full_tests": 166,
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "android_release_install_and_cold_launch": "passed",
+  "single_quality_album": "passed",
+  "mixed_quality_album_labels": [
+    "Dolby Atmos",
+    "고해상도 무손실",
+    "무손실",
+    "AAC"
+  ],
+  "mixed_quality_labels_checked": "passed",
+  "dolby_first": "passed",
+  "dot_separators": "passed",
+  "codec_deduplication": "passed",
+  "atmos_not_inferred_from_eac3_or_multichannel": "passed",
+  "ios_album_cover_top": 0,
+  "ios_album_title_top": 458,
+  "existing_cover_and_title_position": "preserved",
+  "shared_background": "single_full_viewport_layer",
+  "album_and_bottom_controls_expand_together": "passed",
+  "quality_spacing_removed": "passed",
+  "audio_engine_unchanged": true,
+  "physical_device_fps_or_listening_test": false,
+  "ios_transition_frame_samples": {
+    "beautiful": [
+      {
+        "scale": 0.9646888330578804,
+        "cover": 424.4630865454674,
+        "mini": 397.45179921984675,
+        "nav": 424.4630865454674,
+        "backdropWidth": 424.4630865454674,
+        "backdropHeight": 922.2425244033337
+      },
+      {
+        "scale": 0.9710769975557924,
+        "cover": 427.2738789245486,
+        "mini": 400.08372299298645,
+        "nav": 427.2738789245486,
+        "backdropWidth": 427.2738789245486,
+        "backdropHeight": 928.3496096633374
+      },
+      {
+        "scale": 0.9951111486414448,
+        "cover": 437.8489054022357,
+        "mini": 409.98579324027526,
+        "nav": 437.8489054022357,
+        "backdropWidth": 437.8489054022357,
+        "backdropHeight": 951.3262581012212
+      },
+      {
+        "scale": 0.9974151931935922,
+        "cover": 438.86268500518054,
+        "mini": 410.93505959576,
+        "nav": 438.86268500518054,
+        "backdropWidth": 438.86268500518054,
+        "backdropHeight": 953.5289246930741
+      },
+      {
+        "scale": 0.9987961237085983,
+        "cover": 439.47029443178326,
+        "mini": 411.5040029679425,
+        "nav": 439.47029443178326,
+        "backdropWidth": 439.47029443178326,
+        "backdropHeight": 954.8490942654199
+      },
+      {
+        "scale": 0.9996350646018982,
+        "cover": 439.8394284248352,
+        "mini": 411.84964661598207,
+        "nav": 439.8394284248352,
+        "backdropWidth": 439.8394284248352,
+        "backdropHeight": 955.6511217594147
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      }
+    ],
+    "echo": [
+      {
+        "scale": 0.796771939098835,
+        "cover": 350.5796532034874,
+        "mini": 328.27003890872004,
+        "nav": 350.5796532034874,
+        "backdropWidth": 350.5796532034874,
+        "backdropHeight": 761.7139737784863
+      },
+      {
+        "scale": 0.8820008739829064,
+        "cover": 388.0803845524788,
+        "mini": 363.38436008095744,
+        "nav": 388.0803845524788,
+        "backdropWidth": 388.0803845524788,
+        "backdropHeight": 843.1928355276585
+      },
+      {
+        "scale": 0.9147359741851687,
+        "cover": 402.48382864147425,
+        "mini": 376.8712213642895,
+        "nav": 402.48382864147425,
+        "backdropWidth": 402.48382864147425,
+        "backdropHeight": 874.4875913210213
+      },
+      {
+        "scale": 0.9550023010000587,
+        "cover": 420.2010124400258,
+        "mini": 393.4609480120242,
+        "nav": 420.2010124400258,
+        "backdropWidth": 420.2010124400258,
+        "backdropHeight": 912.982199756056
+      },
+      {
+        "scale": 0.9636295676231384,
+        "cover": 423.9970097541809,
+        "mini": 397.01538186073304,
+        "nav": 423.9970097541809,
+        "backdropWidth": 423.9970097541809,
+        "backdropHeight": 921.2298666477203
+      },
+      {
+        "scale": 0.9834210539236665,
+        "cover": 432.70526372641325,
+        "mini": 405.1694742165506,
+        "nav": 432.70526372641325,
+        "backdropWidth": 432.70526372641325,
+        "backdropHeight": 940.1505275510252
+      },
+      {
+        "scale": 0.9887411192059516,
+        "cover": 435.04609245061874,
+        "mini": 407.3613411128521,
+        "nav": 435.04609245061874,
+        "backdropWidth": 435.04609245061874,
+        "backdropHeight": 945.2365099608897
+      },
+      {
+        "scale": 0.9934844439849257,
+        "cover": 437.13315535336733,
+        "mini": 409.3155909217894,
+        "nav": 437.13315535336733,
+        "backdropWidth": 437.13315535336733,
+        "backdropHeight": 949.771128449589
+      },
+      {
+        "scale": 0.9992476463317871,
+        "cover": 439.6689643859863,
+        "mini": 411.6900302886963,
+        "nav": 439.6689643859863,
+        "backdropWidth": 439.6689643859863,
+        "backdropHeight": 955.2807498931885
+      },
+      {
+        "scale": 0.9998660972109065,
+        "cover": 439.94108277279884,
+        "mini": 411.94483205089347,
+        "nav": 439.94108277279884,
+        "backdropWidth": 439.94108277279884,
+        "backdropHeight": 955.8719889336265
+      },
+      {
+        "scale": 0.9999957159161568,
+        "cover": 439.998115003109,
+        "mini": 411.9982349574566,
+        "nav": 439.998115003109,
+        "backdropWidth": 439.998115003109,
+        "backdropHeight": 955.9959044158459
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      },
+      {
+        "scale": 1.0,
+        "cover": 440.0,
+        "mini": 412.0,
+        "nav": 440.0,
+        "backdropWidth": 440.0,
+        "backdropHeight": 956.0
+      }
+    ]
+  }
+}

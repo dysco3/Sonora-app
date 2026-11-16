@@ -1,0 +1,139 @@
+{
+  "version": "1.0.96+100",
+  "full_tests": 162,
+  "static_analysis": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "native_audio_libraries_unchanged": true,
+  "physical_device_audio_test": false,
+  "ios_native_modes": [
+    {
+      "phase": "library-repeat-all",
+      "repeat": "all",
+      "shuffle": false,
+      "saved": "all",
+      "processing": "ready"
+    },
+    {
+      "phase": "queue-shuffle",
+      "repeat": "none",
+      "shuffle": true,
+      "saved": "all",
+      "processing": "ready"
+    },
+    {
+      "phase": "queue-next",
+      "repeat": "none",
+      "shuffle": true,
+      "saved": "all",
+      "processing": "buffering"
+    },
+    {
+      "phase": "library-restore-all",
+      "repeat": "all",
+      "shuffle": false,
+      "saved": "all",
+      "processing": "ready"
+    },
+    {
+      "phase": "playlist-shuffle",
+      "repeat": "none",
+      "shuffle": true,
+      "saved": "one",
+      "processing": "ready"
+    },
+    {
+      "phase": "playlist-restore-one",
+      "repeat": "one",
+      "shuffle": false,
+      "saved": "one",
+      "processing": "ready"
+    },
+    {
+      "phase": "playlist-play-all",
+      "repeat": "one",
+      "shuffle": false,
+      "saved": "one",
+      "processing": "ready"
+    },
+    {
+      "phase": "explicit-repeat-off",
+      "repeat": "none",
+      "shuffle": false,
+      "saved": "none",
+      "processing": "ready"
+    },
+    {
+      "phase": "restart-restore-all",
+      "repeat": "all",
+      "shuffle": false,
+      "saved": "all",
+      "processing": "ready"
+    }
+  ],
+  "android_native_modes": [
+    {
+      "phase": "library-repeat-all",
+      "repeat": "all",
+      "shuffle": false,
+      "saved": "all",
+      "processing": "ready"
+    },
+    {
+      "phase": "queue-shuffle",
+      "repeat": "none",
+      "shuffle": true,
+      "saved": "all",
+      "processing": "ready"
+    },
+    {
+      "phase": "queue-next",
+      "repeat": "none",
+      "shuffle": true,
+      "saved": "all",
+      "processing": "ready"
+    },
+    {
+      "phase": "library-restore-all",
+      "repeat": "all",
+      "shuffle": false,
+      "saved": "all",
+      "processing": "ready"
+    },
+    {
+      "phase": "playlist-shuffle",
+      "repeat": "none",
+      "shuffle": true,
+      "saved": "one",
+      "processing": "ready"
+    },
+    {
+      "phase": "playlist-restore-one",
+      "repeat": "one",
+      "shuffle": false,
+      "saved": "one",
+      "processing": "ready"
+    },
+    {
+      "phase": "playlist-play-all",
+      "repeat": "one",
+      "shuffle": false,
+      "saved": "one",
+      "processing": "ready"
+    },
+    {
+      "phase": "explicit-repeat-off",
+      "repeat": "none",
+      "shuffle": false,
+      "saved": "none",
+      "processing": "ready"
+    },
+    {
+      "phase": "restart-restore-all",
+      "repeat": "all",
+      "shuffle": false,
+      "saved": "all",
+      "processing": "ready"
+    }
+  ]
+}

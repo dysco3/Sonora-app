@@ -46,3 +46,14 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Source-only repository: omit verification code, data and local artifacts.
+/test/
+/integration_test/
+/test_driver/
+/tool/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.sonorabackup

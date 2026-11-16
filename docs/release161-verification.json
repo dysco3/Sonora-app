@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-04",
+  "versionName": "1.0.161",
+  "versionCode": 162,
+  "nextPublicVersion": "1.0.162",
+  "nextBuildNumber": 163,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "9002633ccb0668ca293837c2a58fc3e02971d41aa157612c426860df5188d7d1",
+  "apkSizeBytes": 30436237,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependencyChanges": [
+    "cryptography 2.9.0 only; existing locked versions unchanged"
+  ],
+  "flutterTestsPassed": 404,
+  "staticAnalysis": "No issues found",
+  "runtimeSourcesMatch404PassedTests": true,
+  "onlyVersionMetadataChangedAfterTests": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches160": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "backupIncludedInCompiledAot": true,
+  "passwordDialogExcludedFromCompiledAot": true,
+  "newDependencyLicenseIncluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "settingsLabel": "백업/복원",
+  "settingsItems": [
+    "백업 만들기",
+    "복원"
+  ],
+  "settingsDescriptionsPresent": false,
+  "userPasswordRequired": false,
+  "backupScope": [
+    "playlist IDs/names/ordered song IDs",
+    "app settings"
+  ],
+  "libraryAndMusicFilesBackedUp": false,
+  "backupFormat": ".sonorabackup v2",
+  "backupCrypto": "AES-256-GCM with HKDF-SHA256, stable application key ID 1; no user password",
+  "backupCompatibilityFixtureSha256": "1034a68a246f0725456c6045918d94001b76ae9dca3a1682e4195c8701cfc698",
+  "productionFilesChanged": [
+    "lib/services/app_settings.dart",
+    "lib/services/library.dart",
+    "lib/services/library_folder_sync.dart",
+    "lib/ui/app.dart",
+    "pubspec.lock",
+    "pubspec.yaml"
+  ],
+  "productionFilesAdded": [
+    "lib/ui/backup_settings.dart",
+    "lib/services/backup_files.dart",
+    "lib/services/encrypted_backup.dart",
+    "lib/services/library_backup.dart"
+  ],
+  "limitations": [
+    "No physical Android installation, file-picker, playback or storage-device test",
+    "No release APK runtime smoke test; Android emulator not started",
+    "iOS project included; no distribution IPA; final label/password/description changes verified by widget tests"
+  ],
+  "sourceFiles": {
+    "lib/services/app_settings.dart": "2eaa9eab2c3eae7aec57c0a856589e04a0ae9a76dd2b93a4055099b14a4ceded",
+    "lib/services/library.dart": "a845c3eb84ad8990a36dae43afa77e4c83cba608bee7513fa90427e89869e6bb",
+    "lib/services/library_folder_sync.dart": "0638788b70e5f0bb6f6c1b73da377e08d858110418ce3178158db9e651b8cc0e",
+    "lib/ui/app.dart": "68316c7677bc9674b6c35b8794206a29a0cd6b998ae0d1823e6fca7a59e4c2d5",
+    "pubspec.lock": "acb9b08e091bca65774f9d97d59cb9a1772df7c876b87ae87718ec9706547875",
+    "pubspec.yaml": "686522c35bd3964205b1ae6fbd1cfbf4c1e6932dc03bf0bf5dd0bbb920ab398c",
+    "lib/ui/backup_settings.dart": "fb333ce93061bac4cb3f929ba245b6b7be760cda4b6fc2685d78500d21caae98",
+    "lib/services/backup_files.dart": "ef1d6ea6fefe4ff0ab10ce6c6eeeef5c14bb66124ad27a033d9250baf7809b19",
+    "lib/services/encrypted_backup.dart": "718788764f997bc0c483883c66cb763bbf80c3f0366233bf90b1eaf0ce5b8bc7",
+    "lib/services/library_backup.dart": "f871ee1c5e8c502e0b69254408f6b182362d840da67828a859332189cc215489",
+    "test/encrypted_backup_test.dart": "0886445bbb7533b6b4148bf82494e205e03d9a026e09a0c5bcd250c90125e106",
+    "test/backup_settings_test.dart": "e3d1f923545c18d86772685e9106789faddfde14f5ac9f3917ed3b358fb94a04",
+    "test/fixtures/backup-v2.sonorabackup": "1034a68a246f0725456c6045918d94001b76ae9dca3a1682e4195c8701cfc698"
+  }
+}

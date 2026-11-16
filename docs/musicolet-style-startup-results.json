@@ -1,0 +1,21 @@
+{
+  "version": "1.0.140+144",
+  "platform": "Android emulator profile",
+  "savedCount": 617,
+  "firstFrameMs": 111.665,
+  "initializeMs": 233.502,
+  "libraryVisibleMs": 724.523,
+  "previousLibraryVisibleMs": 1173.043,
+  "libraryVisibleImprovementMs": 448.52,
+  "savedQueueRestoredMs": 1757.434,
+  "sourcePreparedBeforeInteractiveLibrary": false,
+  "singleTapDuringRestore": true,
+  "firstTapToPlayingMs": 1032.541,
+  "firstTapTo250msPositionAdvanceMs": 1032.544,
+  "resumeIndex": 308,
+  "resumePositionMs": 3411,
+  "flutterAnalyze": "passed",
+  "flutterTests": 256,
+  "nativePositionAdvanced": true,
+  "physicalDeviceListeningTest": false
+}

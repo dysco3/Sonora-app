@@ -1,0 +1,85 @@
+{
+  "version": "1.0.105+109",
+  "static_analysis": "passed",
+  "targeted_album_tests": 27,
+  "previous_full_tests": {
+    "version": "1.0.100+104",
+    "passed": 166
+  },
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "android_release_install_and_cold_launch": "passed",
+  "single_quality_album": "passed",
+  "mixed_quality_album_labels": [
+    "Dolby Atmos",
+    "고해상도 무손실",
+    "무손실",
+    "AAC"
+  ],
+  "mixed_quality_labels_checked": "passed",
+  "dolby_first": "passed",
+  "dot_separators": "passed",
+  "codec_deduplication": "passed",
+  "atmos_not_inferred_from_eac3_or_multichannel": "passed",
+  "ios_album_cover_top": 0,
+  "ios_album_title_top": 458,
+  "existing_cover_and_title_position": "preserved",
+  "shared_background": "single_full_viewport_layer",
+  "album_background_and_details_expand_together": "passed",
+  "bottom_controls_fixed": "passed",
+  "full_viewport_background_extends_under_fixed_controls": "passed",
+  "background_not_shown_before_details": "passed",
+  "initial_background_opacity": 0,
+  "content_only_dim_removed": "passed",
+  "quality_name_spaces_restored": "passed",
+  "header_reference_gaps": [
+    0,
+    0,
+    16
+  ],
+  "separator_token": " · ",
+  "separator_style_matches_genre_year": "passed",
+  "separator_width_matches_genre_year": "passed",
+  "extra_artist_gaps_removed": true,
+  "header_height_compensation": 16,
+  "backdrop_reuses_grid_decode_size": true,
+  "audio_engine_unchanged": true,
+  "physical_device_fps_or_listening_test": false,
+  "ios_reference_separator_width": 11.543750762939453,
+  "ios_frame_measurements": {
+    "beautiful": {
+      "opening_frames": 13,
+      "closing_frames": 21,
+      "total_frames": 188,
+      "mini_rect": [
+        14.0,
+        781.0,
+        412.0,
+        62.0
+      ],
+      "navigation_rect": [
+        0.0,
+        846.0,
+        440.0,
+        110.0
+      ]
+    },
+    "echo": {
+      "opening_frames": 23,
+      "closing_frames": 21,
+      "total_frames": 199,
+      "mini_rect": [
+        14.0,
+        781.0,
+        412.0,
+        62.0
+      ],
+      "navigation_rect": [
+        0.0,
+        846.0,
+        440.0,
+        110.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-08",
+  "versionName": "1.0.167",
+  "versionCode": 168,
+  "nextPublicVersion": "1.0.168",
+  "nextBuildNumber": 169,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "169f267a0c6da91b1efc63c65e0a4b7df3f6b8889746a621a1a2b7a640a54899",
+  "apkSizeBytes": 30436241,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "officialDependencyCacheVerifiedAfterHttp504": true,
+  "flutterTestsPassed": 18,
+  "fullSuiteRerun": false,
+  "staticAnalysis": "No issues found",
+  "newFeatureTests": 7,
+  "testedSourcesMatchRelease": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches166": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "muteToast": "현재 음소거 중입니다",
+  "muteToastVerifiedInApkDex": true,
+  "muteToastBridgeVerifiedInApkAot": true,
+  "idleMuteChecksNotify": false,
+  "toastFailureIsPlaybackError": false,
+  "productionFilesChanged": [
+    "lib/ui/song_playing_artwork.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical Android installation, artwork visual check or listening test",
+    "No release APK runtime smoke test; no emulator started",
+    "iOS source included; no IPA or iOS simulator built"
+  ],
+  "newProductionFiles": [],
+  "songArtworkIndicator": {
+    "maskAlpha": 0.32,
+    "bars": 4,
+    "sizeDp": 16,
+    "barWidthDp": 3,
+    "gapDp": 1,
+    "oneWayDurationMs": 270
+  },
+  "artworkPixelsTimingPauseTrackChangeAndTapsVerified": true,
+  "miniArtworkUnchangedVerified": true,
+  "pausedMaskVisible": true,
+  "pausedFrameFrozenVerifiedByPixels": true,
+  "pausedReentryStaticBarsVerified": true,
+  "resumeNoFrameJumpVerifiedByPixels": true,
+  "sourceFiles": {
+    "lib/ui/song_playing_artwork.dart": "6852604a71334a8a25af5137f1913caca8954ace41a886f3b91f9ad5cff97b03",
+    "pubspec.yaml": "9cd426de0dd0b4aab0e9b3dcb85107cfa37717cdb1a085d09b578550083304dd"
+  }
+}

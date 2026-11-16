@@ -1,0 +1,173 @@
+[
+  {
+    "source": "MusicService.smali",
+    "method": "S()V",
+    "sha256": "c471149f39975d3984f8f94c543d66314db81512fd729eefa0c5bdbb247dc2c1",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/MusicService;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicActivity;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        ".method private S()V",
+        ".method public S()V"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicService$5;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow$Observer;"
+      ]
+    ]
+  },
+  {
+    "source": "MusicActivity.smali",
+    "method": "a(J)V",
+    "sha256": "58e67ff7d5e357889bfb3482b62741ff4871656974fab9165cf8e5a22a64450a",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/MusicService;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicActivity;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/z;->a(J)V",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;->schedule(J)V"
+      ],
+      [
+        ".method a(J)V",
+        ".method public a(J)V"
+      ]
+    ]
+  },
+  {
+    "source": "MusicActivity.smali",
+    "method": "D()V",
+    "sha256": "01c7b9955754aeb83d5dcbe276854e3f9704d35d0ae2ce773754f03ac521bfe2",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/MusicService;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicActivity;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        ".method private D()V",
+        ".method public D()V"
+      ]
+    ]
+  },
+  {
+    "source": "z.smali",
+    "method": "a(J)V",
+    "sha256": "25597059d0e742c01d1b42893e64ec3a839a823ef7ea71019f464b78d19b6eb6",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/z;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        ".method public static a(J)V",
+        ".method public static schedule(J)V"
+      ]
+    ]
+  },
+  {
+    "source": "MusicService$5.smali",
+    "method": "<init>(Lin/krosbits/musicolet/MusicService;Landroid/os/Handler;)V",
+    "sha256": "fe2096b8e1f17c5787ad4c2c097c3306d0ea1cf3c8ab475fa0c3fba4c5ce381f",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/MusicService;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicActivity;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicService$5;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow$Observer;"
+      ]
+    ]
+  },
+  {
+    "source": "MusicService$5.smali",
+    "method": "deliverSelfNotifications()Z",
+    "sha256": "8e932774e329ec0e2b1bc16d4f51f05e4b88187577e12bd9b0c070d30dd8cefa",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/MusicService;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicActivity;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicService$5;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow$Observer;"
+      ]
+    ]
+  },
+  {
+    "source": "MusicService$5.smali",
+    "method": "onChange(Z)V",
+    "sha256": "f9415b3d9a223645c9f5b70a18a8ca62cf01e88c5871932fde7e0d293fea04f6",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/MusicService;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicActivity;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicService$5;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow$Observer;"
+      ]
+    ]
+  },
+  {
+    "source": "MusicService$5.smali",
+    "method": "onChange(ZLandroid/net/Uri;)V",
+    "sha256": "f243b5bb65f176ae58e0288badf71303671085e13e943d8e49edc474bf925ae2",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/MusicService;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicActivity;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow;"
+      ],
+      [
+        "Lin/krosbits/musicolet/MusicService$5;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow$Observer;"
+      ]
+    ]
+  },
+  {
+    "source": "z$12.smali",
+    "method": "run()V",
+    "sha256": "c8733dc4367236d5c60d86070e24432e3789cba60654b41fc43936005e400fd3",
+    "replacements": [
+      [
+        "Lin/krosbits/musicolet/z$12;",
+        "Ldev/sonora/sonora/MusicoletLibraryFlow$Refresh;"
+      ],
+      [
+        "Lin/krosbits/musicolet/z;->a(Landroid/content/Context;Landroid/app/Activity;ZZ)V",
+        "Ldev/sonora/sonora/MusicoletLibraryHooks;->refresh(Landroid/content/Context;Landroid/app/Activity;ZZ)V"
+      ]
+    ]
+  }
+]

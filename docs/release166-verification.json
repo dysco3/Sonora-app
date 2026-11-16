@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-08",
+  "versionName": "1.0.166",
+  "versionCode": 167,
+  "nextPublicVersion": "1.0.167",
+  "nextBuildNumber": 168,
+  "packageName": "dev.sonora.sonora",
+  "apkSha256": "ef1a6e99d0727038f2b8568258164916f5d975e003968d1bb02e47b4eac05c2c",
+  "apkSizeBytes": 30436237,
+  "abi": "arm64-v8a",
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "permissionsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "flutterTestsPassed": 16,
+  "fullSuiteRerun": false,
+  "staticAnalysis": "No issues found",
+  "newFeatureTests": 5,
+  "testedSourcesMatchRelease": true,
+  "signingCertificateSha256": "a113a528b3aecada828e2271bb994c709411871bf4339bbd7dd58ad4ad957641",
+  "signatureMatches165": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "releaseEntrypoint": "lib/main.dart",
+  "qaEntrypointExcluded": true,
+  "gradleMaxWorkers": 1,
+  "javaActiveProcessorCount": 2,
+  "emulatorStartedForRelease": false,
+  "muteToast": "현재 음소거 중입니다",
+  "muteToastVerifiedInApkDex": true,
+  "muteToastBridgeVerifiedInApkAot": true,
+  "idleMuteChecksNotify": false,
+  "toastFailureIsPlaybackError": false,
+  "productionFilesChanged": [
+    "lib/ui/app.dart",
+    "pubspec.yaml"
+  ],
+  "limitations": [
+    "No physical Android installation, artwork visual check or listening test",
+    "No release APK runtime smoke test; no emulator started",
+    "iOS source included; no IPA or iOS simulator built"
+  ],
+  "newProductionFiles": [
+    "lib/ui/song_playing_artwork.dart"
+  ],
+  "songArtworkIndicator": {
+    "maskAlpha": 0.32,
+    "bars": 4,
+    "sizeDp": 16,
+    "barWidthDp": 3,
+    "gapDp": 1,
+    "oneWayDurationMs": 270
+  },
+  "artworkPixelsTimingPauseTrackChangeAndTapsVerified": true,
+  "miniArtworkUnchangedVerified": true,
+  "sourceFiles": {
+    "lib/ui/app.dart": "68f789802f92c4c70fef2ccf57af941a2fdfba18e2fac97bc887b2f4b96fa061",
+    "pubspec.yaml": "27764a9e07bd6f64d8902c17d748434d111a1040cbd049ddda6a2fc98aa50df0",
+    "lib/ui/song_playing_artwork.dart": "f4bf2ff45c812edf0869d9f56796e177f10809fa19e72bf2ee5d984d8eba8bda"
+  }
+}

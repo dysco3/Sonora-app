@@ -1,0 +1,93 @@
+--- a/audio/out/buffer.c
++++ b/audio/out/buffer.c
+@@ -78,6 +78,33 @@
+     bool need_wakeup;
+     bool terminate;             // exit thread
+ };
++
++
++// Diagnostic-only: single player; setter and snapshots run on the player
++// filter thread. Queue counters use the same locks as ao_get_delay().
++static struct ao *sonora_pcm_ao;
++void sonora_pcm_set_ao(struct ao *ao) { sonora_pcm_ao = ao; }
++void sonora_pcm_snapshot(struct mp_log *log, const char *stage,
++                         const char *input, const char *output, int64_t swr)
++{
++    struct ao *ao = sonora_pcm_ao;
++    if (!ao || !ao->buffer_state) {
++        mp_info(log, "SONORA_PCM stage=%s input=%s output=%s ao_available=0 swr_delay=%" PRId64 "\n", stage, input, output, swr);
++        return;
++    }
++    struct buffer_state *p = ao->buffer_state;
++    pthread_mutex_lock(&p->lock);
++    int queue = mp_async_queue_get_samples(p->queue);
++    int pending = p->pending ? mp_aframe_get_size(p->pending) : 0;
++    double driver = MPMAX(0, (p->end_time_us - mp_time_us()) / 1000000.0);
++    int playing = p->playing;
++    int paused = p->paused;
++    pthread_mutex_unlock(&p->lock);
++    mp_info(log, "SONORA_PCM stage=%s input=%s output=%s ao_available=1 queue_frames=%d pending_frames=%d driver_delay_ms=%.3f total_pcm_ms=%.3f playing=%d paused=%d swr_delay=%" PRId64 "\n",
++            stage, input, output, queue, pending, driver * 1000,
++            driver * 1000 + (queue + pending) * 1000.0 / ao->samplerate,
++            playing, paused, swr);
++}
+ 
+ static void *playthread(void *arg);
+ 
+--- a/filters/f_swresample.c
++++ b/filters/f_swresample.c
+@@ -35,6 +35,8 @@
+ 
+ #include "f_swresample.h"
+ #include "filter_internal.h"
++
++extern void sonora_pcm_snapshot(struct mp_log *, const char *, const char *, const char *, int64_t);
+ 
+ struct priv {
+     struct mp_log *log;
+@@ -530,6 +532,7 @@
+                 }
+             }
+ 
++            sonora_pcm_snapshot(p->log, "before_swr_init", af_fmt_to_str(in_format), af_fmt_to_str(out_format), p->avrctx && p->in_rate ? swr_get_delay(p->avrctx, p->in_rate) : 0);
+             MP_VERBOSE(p, "format change, reinitializing resampler\n");
+ 
+             p->in_rate_user = in_rate;
+@@ -543,6 +546,8 @@
+                 talloc_free(input);
+                 return;
+             }
++
++            sonora_pcm_snapshot(p->log, "after_swr_init", af_fmt_to_str(in_format), af_fmt_to_str(out_format), p->avrctx && p->in_rate ? swr_get_delay(p->avrctx, p->in_rate) : 0);
+ 
+             if (!input) {
+                 // continue filtering next time
+--- a/player/audio.c
++++ b/player/audio.c
+@@ -231,6 +231,7 @@
+     mpctx->logged_async_diff = -1;
+ }
+ 
++extern void sonora_pcm_set_ao(struct ao *ao);
+ void uninit_audio_out(struct MPContext *mpctx)
+ {
+     struct ao_chain *ao_c = mpctx->ao_chain;
+@@ -247,6 +248,7 @@
+             MP_VERBOSE(mpctx, "draining left over audio\n");
+             ao_drain(mpctx->ao);
+         }
++        sonora_pcm_set_ao(NULL);
+         ao_uninit(mpctx->ao);
+ 
+         mp_notify(mpctx, MPV_EVENT_AUDIO_RECONFIG, NULL);
+@@ -327,8 +329,10 @@
+     return res;
+ }
+ 
++extern void sonora_pcm_set_ao(struct ao *ao);
+ static void ao_chain_set_ao(struct ao_chain *ao_c, struct ao *ao)
+ {
++    sonora_pcm_set_ao(ao);
+     if (ao_c->ao != ao) {
+         assert(!ao_c->ao);
+         ao_c->ao = ao;

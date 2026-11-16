@@ -1,0 +1,34 @@
+{
+  "version": "1.0.146",
+  "build": 150,
+  "change": "Re-add only original case-insensitive English and hiragana/katakana music name ordering",
+  "orderExample": [
+    "あ…",
+    "ア…",
+    "い…",
+    "イ…"
+  ],
+  "scope": [
+    "Library songs/albums/artists/genres",
+    "Playlist title/artist/album sorting",
+    "Add songs from library",
+    "Album date ties"
+  ],
+  "productionFiles": [
+    "lib/model/album_groups.dart",
+    "lib/model/music_name_order.dart",
+    "lib/model/playlist_sort.dart",
+    "lib/ui/app.dart",
+    "lib/ui/playlist_song_picker.dart"
+  ],
+  "testsPassed": 280,
+  "apkVersionVerified": true,
+  "signatureVerified": true,
+  "abis": [
+    "arm64-v8a"
+  ],
+  "nativeAudioLibrariesUnchanged": true,
+  "userMusicFilesModified": false,
+  "apkSha256": "e778ae757cf5cda6c03a994d1f80ecc0c09df7d708a68c111a7b3301277a0214",
+  "analyze": "No issues found"
+}

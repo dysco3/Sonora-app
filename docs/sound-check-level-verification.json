@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-05",
+  "status": "shipped",
+  "targetLufs": -10,
+  "previousTargetLufs": -14,
+  "referenceLosslessMeasured": false,
+  "replayGainReferenceLufsApproximate": -18,
+  "maximumLinearGain": 4,
+  "peakHeadroomPreserved": true,
+  "attenuateLoudTracks": false,
+  "missingMetadataGain": 1,
+  "systemVolumeChanged": false,
+  "nativePlayerFiltersChanged": false,
+  "quietPassagesIndividuallyBoosted": false,
+  "fullTestsPassed": 406,
+  "focusedTestsPassed": 29,
+  "staticAnalysis": "No issues found",
+  "androidDeviceOrEmulatorTestRun": false,
+  "physicalListeningTestRun": false,
+  "apkBuilt": true,
+  "versionBumped": true,
+  "changedArchivedFiles": [
+    "docs/sound-check.md",
+    "integration_test/android_sound_check_test.dart",
+    "lib/services/sound_check.dart",
+    "test/sound_check_lossless_test.dart",
+    "test/sound_check_test.dart"
+  ],
+  "sourceHashes": {
+    "lib/services/sound_check.dart": {
+      "sha256": "75d487bd829ed20402329a1be8ebaaf8624f61f48952db3c5bf577071db3c262",
+      "addedLines": 14,
+      "removedLines": 2
+    },
+    "test/sound_check_test.dart": {
+      "sha256": "6d53a296df08b4eee5c4b6d8164c7920b97df8028640dfec33767e65a8e703ff",
+      "addedLines": 23,
+      "removedLines": 4
+    },
+    "test/sound_check_lossless_test.dart": {
+      "sha256": "0eb7666acdf1e52f2266aad48e33d195bca6af6c150f75a6388b90559b905be7",
+      "addedLines": 31,
+      "removedLines": 11
+    },
+    "integration_test/android_sound_check_test.dart": {
+      "sha256": "453368df77441e9b9584fc47b4a308b09f2e9389ad57e6f9f5c3a58a59438aec",
+      "addedLines": 7,
+      "removedLines": 6
+    },
+    "docs/sound-check.md": {
+      "sha256": "cd9209b4dcce6790fa48c1fe7f434edbd2a581836bcaae4a914f1f6ba09f8ccc",
+      "addedLines": 23,
+      "removedLines": 0
+    }
+  },
+  "shippedVersionName": "1.0.162",
+  "shippedVersionCode": 163
+}

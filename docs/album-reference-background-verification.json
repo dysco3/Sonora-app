@@ -1,0 +1,38 @@
+{
+  "version": "1.0.112+116",
+  "top_toolbar_blur_removed": true,
+  "original_upper_shading_restored": true,
+  "lower_cover_fade_start": 0.62,
+  "body": "constant muted color sampled from full album cover",
+  "cover_title_play_geometry_unchanged": true,
+  "fixed_mini_and_navigation_unchanged": true,
+  "static_analysis": "passed",
+  "regression_tests": 42,
+  "ios_screen_and_scroll": "passed",
+  "android_arm64_release": "passed",
+  "ios_simulator_build": "passed",
+  "apk_signature": "passed",
+  "android_install_and_cold_launch": "passed",
+  "native_libraries_except_flutter_app_unchanged": true,
+  "physical_device_listening_test": false,
+  "visual": {
+    "beautiful": {
+      "body_rgb": [
+        92,
+        92,
+        91
+      ],
+      "geometry_unchanged": true,
+      "lower_background_matches_approved_preview": true
+    },
+    "echo": {
+      "body_rgb": [
+        37,
+        48,
+        54
+      ],
+      "geometry_unchanged": true,
+      "lower_background_matches_approved_preview": true
+    }
+  }
+}

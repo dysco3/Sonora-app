@@ -1,0 +1,32 @@
+{
+  "version": "1.0.124+128",
+  "song_quality_restored_in": [
+    "library songs",
+    "playlist detail",
+    "playlist editor"
+  ],
+  "row_spacing_unchanged": true,
+  "song_dividers_absent": true,
+  "quality_position": "beside artist",
+  "tile_height": 56,
+  "total_row_height": 57,
+  "artwork_size": 48,
+  "album_detail_and_now_playing_unchanged": true,
+  "playlist_editing_and_audio_code_unchanged": true,
+  "regression_tests_passed": 12,
+  "static_analysis": "passed",
+  "android_release": {
+    "version": "1.0.124+128",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "35ecf4dd4d9d114c01234b1981ea8cad277b9c200868d4e483f419b61fb73732",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "physical_device_verification": false
+  },
+  "ios_simulator_build": "passed",
+  "physical_device_verification": false
+}

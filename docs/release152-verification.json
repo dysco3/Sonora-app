@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-25",
+  "apkSha256": "2e93db9ab623e0a4d50129e9668f3d84eeba63a3bed601a13b8a9c9065d3d48a",
+  "versionName": "1.0.152",
+  "versionCode": 153,
+  "nextPublicVersion": "1.0.153",
+  "nextBuildNumber": 154,
+  "sdk": {
+    "compile": 36,
+    "target": 36,
+    "min": 24,
+    "changed": false
+  },
+  "changes": [
+    "Fade the entire mini player with opacity equal to one minus movement progress",
+    "Card opacity is 1 at rest, 0.5 halfway, and 0 at full displacement before releasing the gesture",
+    "Restore full opacity when cancelling; retain -2 logical pixel gap and all playback behavior"
+  ],
+  "flutterTestsPassed": 301,
+  "focusedTestsPassed": 7,
+  "staticAnalysis": "No issues found",
+  "signatureMatchesPrevious": true,
+  "zipAlignment16KiB": true,
+  "nativeAudioLibrariesUnchanged": true,
+  "tagAndPlaybackCodeUnchanged": true,
+  "actualIOSSimulatorVerification": {
+    "actualIOSSimulator": true,
+    "previewData": true,
+    "device": "4C468660-4B12-4007-818C-5AE8F88B2237",
+    "gapLogicalPixels": -2,
+    "wholeCardOpacity": {
+      "start": 1,
+      "halfway": 0.5,
+      "fullyDown": 0,
+      "cancelled": 1
+    },
+    "video": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1320,
+          "height": 2868
+        }
+      ],
+      "format": {
+        "duration": "8.356667"
+      }
+    },
+    "productionSourceUnchangedDuringCapture": true,
+    "changedFiles": []
+  },
+  "limitations": [
+    "iOS video uses preview data; not an audio-output test",
+    "Android ARM64 release build; no physical-device validation",
+    "No distribution IPA generated"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "fixedBottomPixelBounds": [
+    0,
+    2316,
+    1320,
+    552
+  ],
+  "referenceSeconds": 1.5,
+  "video": "iOS Simulator recording",
+  "samples": [
+    {
+      "seconds": 1.5,
+      "meanRgbDifference": 0.0
+    },
+    {
+      "seconds": 1.9,
+      "meanRgbDifference": 0.018664452495974235
+    },
+    {
+      "seconds": 2.15,
+      "meanRgbDifference": 0.020619693309910703
+    },
+    {
+      "seconds": 2.6,
+      "meanRgbDifference": 0.10713338091055483
+    }
+  ],
+  "note": "lossy recording has small compression differences; does not measure physical-phone FPS"
+}

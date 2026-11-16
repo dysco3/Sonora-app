@@ -1,0 +1,20 @@
+{
+  "version": "1.0.128+132",
+  "change": "플레이리스트 삭제 → 이 플레이리스트 삭제",
+  "playlist_menu_and_deletion_tests_passed": 5,
+  "android_release": {
+    "version": "1.0.128+132",
+    "android_arm64_release": "passed",
+    "signature_matches_previous": true,
+    "update_install": "passed",
+    "cold_launch": "passed",
+    "process_survived_seconds": 10,
+    "installed_apk_sha256_matches_built": true,
+    "apk_sha256": "4ed2b1dd82a5d67ee8f9c7e5e1aa9b8503b748ec10790f6715c3b0edd7484ec5",
+    "native_libraries_except_flutter_app_unchanged": true,
+    "native_binary_comparison_note": "Compared with the retained 1.0.127 ARM64 APK; all native libraries except Flutter/app are identical",
+    "physical_device_verification": false
+  },
+  "audio_code_unchanged": true,
+  "ios_build_this_change": false
+}
