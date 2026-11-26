@@ -1606,6 +1606,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
       ListTile(
         key: const Key('settings-playback'),
         contentPadding: EdgeInsets.zero,
+        minTileHeight: 56,
         title: const Text(
           '재생',
           style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
@@ -1617,10 +1618,11 @@ class _LibraryScreenState extends State<LibraryScreen> {
           ),
         ),
       ),
-      const SizedBox(height: 24),
+      const SizedBox(height: 11),
       ListTile(
         key: const Key('settings-audio'),
         contentPadding: EdgeInsets.zero,
+        minTileHeight: 56,
         title: const Text(
           '오디오',
           style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
@@ -1633,10 +1635,14 @@ class _LibraryScreenState extends State<LibraryScreen> {
           ),
         ),
       ),
-      const SizedBox(height: 24),
-      const Text(
-        '가사 동기화',
-        style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+      const SizedBox(height: 12),
+      const ListTile(
+        contentPadding: EdgeInsets.zero,
+        minTileHeight: 56,
+        title: Text(
+          '가사 동기화',
+          style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+        ),
       ),
       ListenableBuilder(
         listenable: lib.settings,
@@ -1649,10 +1655,11 @@ class _LibraryScreenState extends State<LibraryScreen> {
               action(() => lib.settings.setLyricsLineBreaks(value)),
         ),
       ),
-      const SizedBox(height: 24),
+      const SizedBox(height: 17),
       ListTile(
         key: const Key('settings-backup'),
         contentPadding: EdgeInsets.zero,
+        minTileHeight: 56,
         title: const Text(
           '백업/복원',
           style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
@@ -1667,7 +1674,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           ),
         ),
       ),
-      const SizedBox(height: 24),
+      const SizedBox(height: 9),
       ListTile(
         key: const Key('settings-information'),
         leading: const Icon(Icons.info_outline, color: accent),
@@ -1717,7 +1724,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         ),
         const SizedBox(height: 24),
         const Text(
-          'Sonora 1.0.58\n자체 UI · Apple과 무관한 독립 프로젝트',
+          'Sonora 1.0.3\n자체 UI · Apple과 무관한 독립 프로젝트',
           style: TextStyle(color: Colors.white38),
         ),
         const SizedBox(height: 12),
@@ -1725,7 +1732,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           onPressed: () => showLicensePage(
             context: context,
             applicationName: 'Sonora',
-            applicationVersion: '1.0.58',
+            applicationVersion: '1.0.3',
           ),
           child: const Text('오픈소스 라이선스'),
         ),
