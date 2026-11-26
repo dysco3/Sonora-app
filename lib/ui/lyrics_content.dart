@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../model/lyrics.dart';
 import '../model/track.dart';
 import '../services/lyrics.dart';
+import 'lyrics_screen_awake.dart';
 
 /// Lyrics stay inside the existing playback screen, immediately below its cover.
 class LyricsContent extends StatelessWidget {
@@ -17,6 +18,7 @@ class LyricsContent extends StatelessWidget {
     this.initialPosition = Duration.zero,
     this.onSeek,
     this.preserveLineBreaks = false,
+    this.keepScreenOn = false,
   });
   final Track? track;
   final String root;
@@ -25,6 +27,7 @@ class LyricsContent extends StatelessWidget {
   final Duration initialPosition;
   final Future<void> Function(Duration)? onSeek;
   final bool preserveLineBreaks;
+  final bool keepScreenOn;
 
   @override
   Widget build(BuildContext context) => FutureBuilder<String?>(
@@ -53,13 +56,16 @@ class LyricsContent extends StatelessWidget {
           ),
         );
       }
-      return _LyricsText(
-        key: ValueKey((track?.path(root), text, preserveLineBreaks)),
-        text: text,
-        preserveLineBreaks: preserveLineBreaks,
-        positionStream: positionStream,
-        initialPosition: initialPosition,
-        onSeek: onSeek,
+      return LyricsScreenAwake(
+        enabled: keepScreenOn && track != null,
+        child: _LyricsText(
+          key: ValueKey((track?.path(root), text, preserveLineBreaks)),
+          text: text,
+          preserveLineBreaks: preserveLineBreaks,
+          positionStream: positionStream,
+          initialPosition: initialPosition,
+          onSeek: onSeek,
+        ),
       );
     },
   );

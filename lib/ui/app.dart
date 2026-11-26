@@ -34,6 +34,8 @@ import 'compact_song_row.dart';
 import 'song_playing_artwork.dart';
 import 'track_tag_editor.dart';
 import 'audio_settings.dart';
+import 'playback_settings.dart';
+import 'tab_content_transition.dart';
 import 'backup_settings.dart';
 
 const accent = Color(0xffbded9a);
@@ -178,12 +180,171 @@ class LibraryScreen extends StatefulWidget {
   final SonoraPlayer player;
   final Stream<bool>? notificationClicks;
   @override
+  State<LibraryScreen> createState() => _LibraryShellState();
+}
+
+/// Each tab owns its navigator and retained root view, sharing one audio player.
+class _LibraryShellState extends State<LibraryScreen>
+    with TickerProviderStateMixin {
+  int tab = 0;
+  int? outgoingTab;
+  final visited = <int>{0};
+  final navigators = List.generate(3, (_) => GlobalKey<NavigatorState>());
+  final contents = List.generate(3, (_) => GlobalKey<_LibraryScreenState>());
+  final heroes = List.generate(
+    3,
+    (_) => MaterialApp.createMaterialHeroController(),
+  );
+  late final fades = List.generate(
+    3,
+    (_) => AnimationController(
+      vsync: this,
+      value: 1,
+      duration: const Duration(milliseconds: 150),
+    ),
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    for (var index = 0; index < fades.length; index++) {
+      fades[index].addStatusListener((status) {
+        if (status == AnimationStatus.completed &&
+            tab == index &&
+            outgoingTab != null &&
+            mounted) {
+          setState(() => outgoingTab = null);
+        }
+      });
+    }
+  }
+
+  @override
+  void dispose() {
+    for (final fade in fades) {
+      fade.dispose();
+    }
+    for (final hero in heroes) {
+      hero.dispose();
+    }
+    super.dispose();
+  }
+
+  void selectTab(int value) {
+    contents[tab].currentState?.dismissSearch();
+    if (value == tab) {
+      final navigator = navigators[value].currentState;
+      final content = contents[value].currentState;
+      if (navigator != null && navigator.canPop()) {
+        navigator.popUntil((route) => route.isFirst);
+        content?.closeDetail();
+      } else if (content?.showingDetail == true) {
+        content!.closeDetail();
+      } else {
+        content?.scrollToTop();
+      }
+      return;
+    }
+    for (final fade in fades) {
+      fade.stop();
+    }
+    final previous = tab;
+    final reduceMotion = MediaQuery.disableAnimationsOf(context);
+    setState(() {
+      visited.add(value);
+      outgoingTab = reduceMotion ? null : previous;
+      tab = value;
+    });
+    if (reduceMotion) {
+      fades[previous].value = 0;
+      fades[value].value = 1;
+    } else {
+      fades[previous].reverse(from: 1);
+      fades[value].forward(from: 0);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) => ColoredBox(
+    color: canvas,
+    child: Stack(
+      fit: StackFit.expand,
+      children: [...List.generate(3, (i) => i).where((i) => i != tab), tab].map(
+        (index) {
+          if (!visited.contains(index)) return const SizedBox.shrink();
+          return Offstage(
+            key: ValueKey('retained-tab-$index'),
+            offstage: index != tab && index != outgoingTab,
+            child: TickerMode(
+              enabled: tab == index || outgoingTab == index,
+              child: HeroMode(
+                enabled: tab == index,
+                child: ExcludeFocus(
+                  excluding: tab != index,
+                  child: IgnorePointer(
+                    ignoring: tab != index,
+                    child: NavigatorPopHandler<Object?>(
+                      enabled: tab == index,
+                      onPopWithResult: (_) =>
+                          navigators[index].currentState?.maybePop(),
+                      child: TabContentTransition(
+                        animation: fades[index],
+                        active: tab == index,
+                        child: HeroControllerScope(
+                          controller: heroes[index],
+                          child: Navigator(
+                            key: navigators[index],
+                            onGenerateRoute: (_) => MaterialPageRoute<void>(
+                              builder: (_) => _LibraryBranch(
+                                key: contents[index],
+                                library: widget.library,
+                                player: widget.player,
+                                notificationClicks: widget.notificationClicks,
+                                tabIndex: index,
+                                onTabSelected: selectTab,
+                                isActive: () => tab == index,
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          );
+        },
+      ).toList(),
+    ),
+  );
+}
+
+class _LibraryBranch extends LibraryScreen {
+  const _LibraryBranch({
+    super.key,
+    required super.library,
+    required super.player,
+    super.notificationClicks,
+    required this.tabIndex,
+    required this.onTabSelected,
+    required this.isActive,
+  });
+
+  final int tabIndex;
+  final ValueChanged<int> onTabSelected;
+  final bool Function() isActive;
+
+  @override
   State<LibraryScreen> createState() => _LibraryScreenState();
 }
 
 class _LibraryScreenState extends State<LibraryScreen> {
   late final PlayingArtworkState playingArtwork;
-  int tab = 0;
+  _LibraryBranch get branch => widget as _LibraryBranch;
+  int get tab => branch.tabIndex;
+  final pageScrolls = <String, ScrollController>{};
+  final settingsScroll = ScrollController();
   final searchFocus = FocusNode(debugLabel: 'library-search');
   String category = '노래', query = '';
   SongSort get songSort => lib.settings.songSort;
@@ -226,7 +387,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         (widget.notificationClicks ?? AudioService.notificationClicked).listen((
           clicked,
         ) {
-          if (!clicked) return;
+          if (!clicked || !branch.isActive()) return;
           notificationPending = true;
           notificationWait?.cancel();
           // An activity may attach before the current media item arrives.
@@ -248,6 +409,10 @@ class _LibraryScreenState extends State<LibraryScreen> {
 
   @override
   void dispose() {
+    for (final controller in pageScrolls.values) {
+      controller.dispose();
+    }
+    settingsScroll.dispose();
     playingArtwork.dispose();
     searchFocus.dispose();
     lib.removeListener(refresh);
@@ -260,7 +425,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
   }
 
   void scheduleNotificationOpen() {
-    if (!mounted || notificationOpenScheduled) return;
+    if (!mounted || !branch.isActive() || notificationOpenScheduled) return;
     notificationOpenScheduled = true;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       notificationOpenScheduled = false;
@@ -291,9 +456,11 @@ class _LibraryScreenState extends State<LibraryScreen> {
   }
 
   void openNowPlaying({Rect? sourceRect}) {
-    if (!mounted || player.mediaItem.value == null) return;
+    if (!mounted || !branch.isActive() || player.mediaItem.value == null) {
+      return;
+    }
     dismissSearch();
-    final nav = Navigator.of(context);
+    final nav = Navigator.of(context, rootNavigator: true);
     final existing = nowPlayingRoute;
     if (existing != null && existing.isActive && !existing.isDismissing) {
       nav.popUntil((route) => identical(route, existing));
@@ -320,13 +487,17 @@ class _LibraryScreenState extends State<LibraryScreen> {
           albums = AlbumGroups(indexedTracks);
           artists = ArtistGroups(indexedTracks);
         }
+        if (selectedPlaylist != null &&
+            !lib.playlists.contains(selectedPlaylist)) {
+          selectedPlaylist = null;
+        }
         visibleRows = null;
       });
     }
   }
 
   void message(String text) {
-    if (mounted) {
+    if (mounted && branch.isActive()) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(text), duration: const Duration(seconds: 7)),
       );
@@ -551,11 +722,8 @@ class _LibraryScreenState extends State<LibraryScreen> {
                   showQuality(albumContext, track, root: lib.root),
               miniPlayer: miniPlayer(),
               navigation: NavigationBar(
-                selectedIndex: 0,
-                onDestinationSelected: (value) {
-                  nav.pop();
-                  changeTab(value);
-                },
+                selectedIndex: tab,
+                onDestinationSelected: changeTab,
                 destinations: const [
                   NavigationDestination(
                     icon: Icon(Icons.library_music_outlined),
@@ -641,16 +809,32 @@ class _LibraryScreenState extends State<LibraryScreen> {
   }
 
   void changeTab(int value) {
-    dismissSearch();
-    setState(() {
-      tab = value;
-      group = null;
-      selectedPlaylist = null;
-      query = '';
-    });
+    branch.onTabSelected(value);
   }
 
   bool get showingDetail => group != null || selectedPlaylist != null;
+
+  String get pageScrollKey =>
+      '$category/${group ?? ''}/${selectedPlaylist?.id ?? ''}';
+
+  ScrollController get pageScroll =>
+      pageScrolls.putIfAbsent(pageScrollKey, () => ScrollController());
+
+  void scrollToTop() {
+    final controller = tab == 2 ? settingsScroll : pageScroll;
+    if (!controller.hasClients) return;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      controller.jumpTo(0);
+    } else {
+      unawaited(
+        controller.animateTo(
+          0,
+          duration: const Duration(milliseconds: 300),
+          curve: Curves.easeOut,
+        ),
+      );
+    }
+  }
 
   Widget playlistPlaybackMenu(List<Track> rows) => Material(
     color: canvas,
@@ -704,6 +888,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
   @override
   Widget build(BuildContext context) {
     final wide = MediaQuery.sizeOf(context).width >= 760;
+    final active = TabContentTransition.of(context)?.active != false;
     final navigation = wide
         ? null
         : NavigationBar(
@@ -737,66 +922,76 @@ class _LibraryScreenState extends State<LibraryScreen> {
         if (!didPop) closeDetail();
       },
       child: Scaffold(
+        backgroundColor: Colors.transparent,
         body: SafeArea(
           bottom: false,
           child: wide
               ? Row(
                   children: [
-                    SizedBox(
-                      width: 218,
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Padding(
-                            padding: EdgeInsets.fromLTRB(24, 32, 20, 36),
-                            child: Text(
-                              'sonora',
-                              style: TextStyle(
-                                fontSize: 32,
-                                fontWeight: FontWeight.w700,
-                                letterSpacing: -1.5,
-                              ),
-                            ),
-                          ),
-                          ...[
-                            (Icons.library_music_outlined, '보관함'),
-                            (Icons.queue_music, '재생목록'),
-                            (Icons.tune, '설정'),
-                          ].indexed.map(
-                            (e) => Padding(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 12,
-                                vertical: 4,
-                              ),
-                              child: ListTile(
-                                selected: tab == e.$1,
-                                selectedTileColor: panel,
-                                shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(14),
+                    Opacity(
+                      opacity: active ? 1 : 0,
+                      child: SizedBox(
+                        width: 218,
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            const Padding(
+                              padding: EdgeInsets.fromLTRB(24, 32, 20, 36),
+                              child: Text(
+                                'sonora',
+                                style: TextStyle(
+                                  fontSize: 32,
+                                  fontWeight: FontWeight.w700,
+                                  letterSpacing: -1.5,
                                 ),
-                                leading: Icon(e.$2.$1),
-                                title: Text(e.$2.$2),
-                                onTap: () => changeTab(e.$1),
                               ),
                             ),
-                          ),
-                          const Spacer(),
-                          const Padding(
-                            padding: EdgeInsets.all(24),
-                            child: Text(
-                              'YOUR MUSIC.\nYOUR SPACE.',
-                              style: TextStyle(
-                                color: Colors.white38,
-                                height: 1.8,
-                                letterSpacing: 2,
-                                fontSize: 10,
+                            ...[
+                              (Icons.library_music_outlined, '보관함'),
+                              (Icons.queue_music, '재생목록'),
+                              (Icons.tune, '설정'),
+                            ].indexed.map(
+                              (e) => Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 12,
+                                  vertical: 4,
+                                ),
+                                child: ListTile(
+                                  selected: tab == e.$1,
+                                  selectedTileColor: panel,
+                                  shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(14),
+                                  ),
+                                  leading: Icon(e.$2.$1),
+                                  title: Text(e.$2.$2),
+                                  onTap: () => changeTab(e.$1),
+                                ),
                               ),
                             ),
-                          ),
-                        ],
+                            const Spacer(),
+                            const Padding(
+                              padding: EdgeInsets.all(24),
+                              child: Text(
+                                'YOUR MUSIC.\nYOUR SPACE.',
+                                style: TextStyle(
+                                  color: Colors.white38,
+                                  height: 1.8,
+                                  letterSpacing: 2,
+                                  fontSize: 10,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
                     ),
-                    const VerticalDivider(width: 1, color: Colors.white10),
+                    Opacity(
+                      opacity: active ? 1 : 0,
+                      child: const VerticalDivider(
+                        width: 1,
+                        color: Colors.white10,
+                      ),
+                    ),
                     Expanded(child: content),
                   ],
                 )
@@ -836,6 +1031,8 @@ class _LibraryScreenState extends State<LibraryScreen> {
         : sortedByMusicName(groups.keys, tileLabel);
     return LayoutBuilder(
       builder: (context, viewport) => CustomScrollView(
+        key: ValueKey('tab-$tab/$pageScrollKey'),
+        controller: pageScroll,
         slivers: [
           SliverToBoxAdapter(
             child: Padding(
@@ -1398,6 +1595,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
 
   Widget settings({double bottomInset = 0}) => ListView(
     key: const PageStorageKey('settings-page'),
+    controller: settingsScroll,
     padding: EdgeInsets.fromLTRB(28, 28, 28, 28 + bottomInset),
     children: [
       const Text(
@@ -1405,6 +1603,21 @@ class _LibraryScreenState extends State<LibraryScreen> {
         style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
       ),
       const SizedBox(height: 28),
+      ListTile(
+        key: const Key('settings-playback'),
+        contentPadding: EdgeInsets.zero,
+        title: const Text(
+          '재생',
+          style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+        ),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.of(context).push<void>(
+          MaterialPageRoute<void>(
+            builder: (_) => PlaybackSettings(settings: lib.settings),
+          ),
+        ),
+      ),
+      const SizedBox(height: 24),
       ListTile(
         key: const Key('settings-audio'),
         contentPadding: EdgeInsets.zero,
@@ -1561,8 +1774,8 @@ class _LibraryScreenState extends State<LibraryScreen> {
       }
       BuildContext? coverContext;
       return Transform.translate(
-        // The 3px bottom padding minus this translation leaves a -2.5px gap.
-        offset: Offset(0, MediaQuery.sizeOf(context).width >= 760 ? 0 : 5.5),
+        // The 3px bottom padding minus this translation leaves a -2.8px gap.
+        offset: Offset(0, MediaQuery.sizeOf(context).width >= 760 ? 0 : 5.8),
         child: MiniPlayerDismiss(
           key: ValueKey('mini-player-dismiss-${media.id}'),
           onClose: player.closePlayback,
@@ -3599,6 +3812,8 @@ class _PlaybackDetailsScreen extends StatelessWidget {
                                   root: library.root,
                                   preserveLineBreaks:
                                       library.settings.lyricsLineBreaks,
+                                  keepScreenOn:
+                                      library.settings.keepScreenOnWithLyrics,
                                   positionStream: player.engine.positionStream,
                                   initialPosition: player.engine.position,
                                   onSeek: player.seek,

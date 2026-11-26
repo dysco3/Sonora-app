@@ -16,6 +16,7 @@ import android.provider.OpenableColumns
 import android.system.Os
 import android.system.OsConstants
 import android.provider.DocumentsContract
+import android.view.WindowManager
 import com.ryanheise.audioservice.AudioServiceActivity
 import com.ryanheise.audioservice.AudioServicePlugin
 import com.ryanheise.audio_session.AudioSessionPlugin
@@ -128,6 +129,21 @@ class SonoraActivity : AudioServiceActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "dev.sonora/screen_awake")
+            .setMethodCallHandler { call, result ->
+                if (call.method != "setEnabled") {
+                    result.notImplemented()
+                } else {
+                    val enabled = call.arguments as? Boolean
+                    if (enabled == null) {
+                        result.error("invalid_argument", "Expected a screen flag", null)
+                    } else {
+                        if (enabled) window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                        else window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                        result.success(null)
+                    }
+                }
+            }
         folderSync = folderSyncHosts.getOrPut(flutterEngine) {
             FolderLibrarySync(applicationContext).also {
                 EventChannel(flutterEngine.dartExecutor.binaryMessenger, "dev.sonora.folder_changes")
@@ -469,6 +485,7 @@ class SonoraActivity : AudioServiceActivity() {
     }
 
     override fun onDestroy() {
+        window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         pendingFolderResult?.error("activity_destroyed", "Folder selection was interrupted", null)
         pendingFolderResult = null
         fileExecutor.execute {

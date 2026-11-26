@@ -15,6 +15,8 @@ class AppSettings extends ChangeNotifier {
   final String root;
   bool _lyricsLineBreaks = false;
   bool _savedLineBreaks = false;
+  bool _keepScreenOnWithLyrics = false;
+  bool _savedKeepScreenOnWithLyrics = false;
   bool _soundCheckEnabled = true;
   bool _savedSoundCheckEnabled = true;
   bool _pauseOnDisconnect = true;
@@ -43,6 +45,7 @@ class AppSettings extends ChangeNotifier {
   Future<void> _pending = Future.value();
   int _pendingWrites = 0;
   bool get lyricsLineBreaks => _lyricsLineBreaks;
+  bool get keepScreenOnWithLyrics => _keepScreenOnWithLyrics;
   bool get soundCheckEnabled => _soundCheckEnabled;
   bool get pauseOnDisconnect => _pauseOnDisconnect;
   bool get restrictMutedPlayback => _restrictMutedPlayback;
@@ -56,6 +59,7 @@ class AppSettings extends ChangeNotifier {
   Map<String, dynamic> get backupValues => {
     'version': 1,
     'lyricsLineBreaks': _lyricsLineBreaks,
+    'keepScreenOnWithLyrics': _keepScreenOnWithLyrics,
     'soundCheckEnabled': _soundCheckEnabled,
     'pauseOnDisconnect': _pauseOnDisconnect,
     'restrictMutedPlayback': _restrictMutedPlayback,
@@ -69,8 +73,11 @@ class AppSettings extends ChangeNotifier {
   };
 
   static void validateBackupValues(Map<String, dynamic> data) {
-    if (data.containsKey('offlineMode') &&
-        data['offlineMode'] is! bool) {
+    if (data.containsKey('keepScreenOnWithLyrics') &&
+        data['keepScreenOnWithLyrics'] is! bool) {
+      throw const FormatException('잘못된 백업 설정');
+    }
+    if (data.containsKey('offlineMode') && data['offlineMode'] is! bool) {
       throw const FormatException('잘못된 백업 설정');
     }
     if (data['version'] != 1 ||
@@ -98,6 +105,7 @@ class AppSettings extends ChangeNotifier {
     validateBackupValues(data);
     await _pending;
     _lyricsLineBreaks = data['lyricsLineBreaks'];
+    _keepScreenOnWithLyrics = data['keepScreenOnWithLyrics'] == true;
     _soundCheckEnabled = data['soundCheckEnabled'];
     _pauseOnDisconnect = data['pauseOnDisconnect'];
     _restrictMutedPlayback = data['restrictMutedPlayback'];
@@ -125,6 +133,8 @@ class AppSettings extends ChangeNotifier {
         }
         _lyricsLineBreaks = data['lyricsLineBreaks'] as bool;
         _savedLineBreaks = _lyricsLineBreaks;
+        _keepScreenOnWithLyrics = data['keepScreenOnWithLyrics'] == true;
+        _savedKeepScreenOnWithLyrics = _keepScreenOnWithLyrics;
         _soundCheckEnabled = data['soundCheckEnabled'] != false;
         _savedSoundCheckEnabled = _soundCheckEnabled;
         _pauseOnDisconnect = data['pauseOnDisconnect'] != false;
@@ -176,6 +186,12 @@ class AppSettings extends ChangeNotifier {
   Future<void> setLyricsLineBreaks(bool enabled) {
     if (_lyricsLineBreaks == enabled) return Future.value();
     _lyricsLineBreaks = enabled;
+    return _save();
+  }
+
+  Future<void> setKeepScreenOnWithLyrics(bool enabled) {
+    if (_keepScreenOnWithLyrics == enabled) return Future.value();
+    _keepScreenOnWithLyrics = enabled;
     return _save();
   }
 
@@ -248,6 +264,7 @@ class AppSettings extends ChangeNotifier {
     _pendingWrites++;
     final revision = ++_revision;
     final enabled = _lyricsLineBreaks;
+    final keepScreenOnWithLyrics = _keepScreenOnWithLyrics;
     final soundCheck = _soundCheckEnabled;
     final pauseOnDisconnect = _pauseOnDisconnect;
     final restrictMutedPlayback = _restrictMutedPlayback;
@@ -268,6 +285,7 @@ class AppSettings extends ChangeNotifier {
         jsonEncode({
           'version': 1,
           'lyricsLineBreaks': enabled,
+          'keepScreenOnWithLyrics': keepScreenOnWithLyrics,
           'soundCheckEnabled': soundCheck,
           'pauseOnDisconnect': pauseOnDisconnect,
           'restrictMutedPlayback': restrictMutedPlayback,
@@ -285,6 +303,7 @@ class AppSettings extends ChangeNotifier {
       if (await file.exists()) await file.copy('${file.path}.bak');
       await temp.rename(file.path);
       _savedLineBreaks = enabled;
+      _savedKeepScreenOnWithLyrics = keepScreenOnWithLyrics;
       _savedSoundCheckEnabled = soundCheck;
       _savedPauseOnDisconnect = pauseOnDisconnect;
       _savedRestrictMutedPlayback = restrictMutedPlayback;
@@ -303,6 +322,7 @@ class AppSettings extends ChangeNotifier {
     return next.catchError((Object error, StackTrace stack) {
       if (_revision == revision) {
         _lyricsLineBreaks = _savedLineBreaks;
+        _keepScreenOnWithLyrics = _savedKeepScreenOnWithLyrics;
         _soundCheckEnabled = _savedSoundCheckEnabled;
         _pauseOnDisconnect = _savedPauseOnDisconnect;
         _restrictMutedPlayback = _savedRestrictMutedPlayback;

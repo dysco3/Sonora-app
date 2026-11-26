@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'tab_content_transition.dart';
+
 /// Content paints behind the floating card; trailing padding keeps its end usable.
 class FloatingMiniPlayer extends StatefulWidget {
   const FloatingMiniPlayer({
@@ -54,35 +56,48 @@ class _FloatingMiniPlayerState extends State<FloatingMiniPlayer> {
   Widget build(BuildContext context) => CustomMultiChildLayout(
     delegate: _MiniPlayerLayout(),
     children: [
-      LayoutId(id: _Slot.body, child: widget.bodyBuilder(context, inset)),
+      LayoutId(
+        id: _Slot.body,
+        child: TabContentTransition.fade(
+          context,
+          widget.bodyBuilder(context, inset),
+          backgroundColor: widget.backgroundColor,
+        ),
+      ),
       if (widget.navigation != null)
         LayoutId(
           id: _Slot.navigation,
-          child: MediaQuery.removePadding(
-            context: context,
-            removeTop: true,
-            child: widget.navigation!,
+          child: Opacity(
+            opacity: TabContentTransition.of(context)?.active == false ? 0 : 1,
+            child: MediaQuery.removePadding(
+              context: context,
+              removeTop: true,
+              child: widget.navigation!,
+            ),
           ),
         ),
       LayoutId(
         id: _Slot.player,
-        child: NotificationListener<SizeChangedLayoutNotification>(
-          onNotification: (_) {
-            measureAfterLayout();
-            return false;
-          },
-          child: SizeChangedLayoutNotifier(
-            child: KeyedSubtree(
-              key: miniBounds,
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  _MiniPlayerBackdrop(
-                    color: widget.backgroundColor,
-                    child: widget.miniPlayer,
-                  ),
-                ],
+        child: Opacity(
+          opacity: TabContentTransition.of(context)?.active == false ? 0 : 1,
+          child: NotificationListener<SizeChangedLayoutNotification>(
+            onNotification: (_) {
+              measureAfterLayout();
+              return false;
+            },
+            child: SizeChangedLayoutNotifier(
+              child: KeyedSubtree(
+                key: miniBounds,
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _MiniPlayerBackdrop(
+                      color: widget.backgroundColor,
+                      child: widget.miniPlayer,
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
