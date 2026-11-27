@@ -5,7 +5,7 @@ import 'dart:ui' as ui;
 
 import 'package:audio_service/audio_service.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/foundation.dart' show listEquals;
+import 'package:flutter/foundation.dart' show ValueListenable, listEquals;
 import 'package:flutter/services.dart';
 
 import '../model/track.dart';
@@ -207,6 +207,20 @@ class LibraryScreen extends StatefulWidget {
 class _LibraryShellState extends State<LibraryScreen>
     with TickerProviderStateMixin {
   int tab = 0;
+  final miniArtworkHidden = ValueNotifier<bool>(false);
+  final movingArtworkOwners = <Object>{};
+  bool disposed = false;
+
+  void setMiniArtworkMoving(Object owner, bool moving) {
+    if (disposed) return;
+    if (moving) {
+      movingArtworkOwners.add(owner);
+    } else {
+      movingArtworkOwners.remove(owner);
+    }
+    miniArtworkHidden.value = movingArtworkOwners.isNotEmpty;
+  }
+
   int? outgoingTab;
   final visited = <int>{0};
   final navigators = List.generate(3, (_) => GlobalKey<NavigatorState>());
@@ -241,6 +255,9 @@ class _LibraryShellState extends State<LibraryScreen>
 
   @override
   void dispose() {
+    disposed = true;
+    movingArtworkOwners.clear();
+    miniArtworkHidden.dispose();
     for (final fade in fades) {
       fade.dispose();
     }
@@ -323,6 +340,8 @@ class _LibraryShellState extends State<LibraryScreen>
                                 tabIndex: index,
                                 onTabSelected: selectTab,
                                 isActive: () => tab == index,
+                                miniArtworkHidden: miniArtworkHidden,
+                                onArtworkMoving: setMiniArtworkMoving,
                               ),
                             ),
                           ),
@@ -349,11 +368,15 @@ class _LibraryBranch extends LibraryScreen {
     required this.tabIndex,
     required this.onTabSelected,
     required this.isActive,
+    required this.miniArtworkHidden,
+    required this.onArtworkMoving,
   });
 
   final int tabIndex;
   final ValueChanged<int> onTabSelected;
   final bool Function() isActive;
+  final ValueListenable<bool> miniArtworkHidden;
+  final void Function(Object, bool) onArtworkMoving;
 
   @override
   State<LibraryScreen> createState() => _LibraryScreenState();
@@ -491,6 +514,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
       player: player,
       reduceMotion: MediaQuery.disableAnimationsOf(context),
       sourceRect: sourceRect ?? latestArtworkRect(),
+      onArtworkMoving: branch.onArtworkMoving,
     );
     nowPlayingRoute = route;
     nav.push<void>(route).whenComplete(() {
@@ -1744,7 +1768,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         ),
         const SizedBox(height: 24),
         const Text(
-          'Sonora 1.0.4\n자체 UI · Apple과 무관한 독립 프로젝트',
+          'Sonora 1.0.5\n자체 UI · Apple과 무관한 독립 프로젝트',
           style: TextStyle(color: Colors.white38),
         ),
         const SizedBox(height: 12),
@@ -1752,7 +1776,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           onPressed: () => showLicensePage(
             context: context,
             applicationName: 'Sonora',
-            applicationVersion: '1.0.4',
+            applicationVersion: '1.0.5',
           ),
           child: const Text('오픈소스 라이선스'),
         ),
@@ -1846,10 +1870,20 @@ class _LibraryScreenState extends State<LibraryScreen> {
                                       !old.mounted || identical(old, context),
                                 );
                                 miniArtworkContexts.add(context);
-                                return Artwork(
-                                  track: track,
-                                  root: lib.root,
-                                  size: 44,
+                                return ValueListenableBuilder<bool>(
+                                  valueListenable: branch.miniArtworkHidden,
+                                  builder: (_, hidden, cover) => Opacity(
+                                    key: const Key(
+                                      'mini-player-artwork-visibility',
+                                    ),
+                                    opacity: hidden ? 0 : 1,
+                                    child: cover,
+                                  ),
+                                  child: Artwork(
+                                    track: track,
+                                    root: lib.root,
+                                    size: 44,
+                                  ),
                                 );
                               },
                             ),
@@ -2416,12 +2450,14 @@ class NowPlayingRoute extends PageRouteBuilder<void>
     required SonoraPlayer player,
     bool reduceMotion = false,
     Rect? sourceRect,
+    void Function(Object, bool)? onArtworkMoving,
   }) => NowPlayingRoute._(
     library,
     player,
     ValueNotifier<double>(0),
     reduceMotion,
     sourceRect,
+    onArtworkMoving,
   );
 
   NowPlayingRoute._(
@@ -2430,6 +2466,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
     this.displacement,
     bool reduceMotion,
     this.sourceRect,
+    this.onArtworkMoving,
   ) : super(
         opaque: false,
         barrierDismissible: false,
@@ -2475,6 +2512,22 @@ class NowPlayingRoute extends PageRouteBuilder<void>
 
   final ValueNotifier<double> displacement;
   final Rect? sourceRect;
+  final void Function(Object, bool)? onArtworkMoving;
+  bool artworkMoving = false;
+
+  void updateArtworkMoving() {
+    final moving = displacement.value > 0;
+    if (moving == artworkMoving) return;
+    artworkMoving = moving;
+    onArtworkMoving?.call(this, moving);
+  }
+
+  void returnMiniArtwork() {
+    if (!artworkMoving) return;
+    artworkMoving = false;
+    onArtworkMoving?.call(this, false);
+  }
+
   late final CurvedAnimation movement;
   @override
   bool isDismissing = false;
@@ -2496,6 +2549,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
   @override
   void install() {
     super.install();
+    displacement.addListener(updateArtworkMoving);
     // Preserve the active curve when a push is reversed partway through.
     // Switching solely on animation.status would jump between two positions.
     movement = CurvedAnimation(
@@ -2508,7 +2562,8 @@ class NowPlayingRoute extends PageRouteBuilder<void>
   @override
   void finishDragDismiss() {
     if (!isActive) return;
-    // The gesture spring has already returned the window to its mini cover.
+    // Reveal the destination cover in the same handoff that retires the window.
+    returnMiniArtwork();
     controller?.reverseDuration = Duration.zero;
     if (isCurrent) {
       navigator!.pop();
@@ -2520,6 +2575,8 @@ class NowPlayingRoute extends PageRouteBuilder<void>
 
   @override
   void dispose() {
+    displacement.removeListener(updateArtworkMoving);
+    returnMiniArtwork();
     movement.dispose();
     super.dispose();
     displacement.dispose();
@@ -2556,10 +2613,29 @@ class NowPlayingWindowTransition extends StatelessWidget {
             height: 44,
           );
       final dragProgress = (displacement / size.height).clamp(0.0, 1.0);
-      final windowProgress = (progress * (1 - dragProgress)).clamp(0.0, 1.0);
-      final bounds = Rect.lerp(start, Offset.zero & size, windowProgress)!;
+      final shrink = dragProgress * dragProgress * (3 - 2 * dragProgress);
+      final windowProgress = (progress * (1 - shrink)).clamp(0.0, 1.0);
+      var bounds = Rect.lerp(start, Offset.zero & size, progress)!;
+      if (dragProgress > 0) {
+        // Follow the finger before shrinking strongly. Drift toward the mini
+        // cover later, then arrive with zero vertical speed at the endpoint.
+        final t = dragProgress;
+        final width = ui.lerpDouble(size.width, start.width, shrink)!;
+        final height = ui.lerpDouble(size.height, start.height, shrink)!;
+        final centerX = ui.lerpDouble(
+          size.width / 2,
+          start.center.dx,
+          t * t * t,
+        )!;
+        final top =
+            size.height * t +
+            (3 * start.top - 2 * size.height) * t * t +
+            (size.height - 2 * start.top) * t * t * t;
+        final dragged = Rect.fromLTWH(centerX - width / 2, top, width, height);
+        bounds = Rect.lerp(start, dragged, progress)!;
+      }
       final scale = bounds.width / size.width;
-      final radius =
+      var radius =
           ui.lerpDouble(12, 28, windowProgress)! *
           (1 -
               const Interval(
@@ -2567,11 +2643,20 @@ class NowPlayingWindowTransition extends StatelessWidget {
                 1,
                 curve: Curves.easeOut,
               ).transform(windowProgress));
-      final opacity = const Interval(
-        0,
-        .18,
-        curve: Curves.easeOut,
-      ).transform(windowProgress);
+      if (dragProgress > 0) {
+        final rounding = (dragProgress / .16).clamp(0.0, 1.0);
+        final softRounding = rounding * rounding * (3 - 2 * rounding);
+        final dragRadius =
+            28 * softRounding * (1 - dragProgress) + 12 * dragProgress;
+        radius = ui.lerpDouble(12, dragRadius, progress)!;
+      }
+      final opacity = displacement > 0
+          ? 1.0
+          : const Interval(
+              0,
+              .18,
+              curve: Curves.easeOut,
+            ).transform(windowProgress);
       return Stack(
         fit: StackFit.expand,
         children: [
@@ -2648,7 +2733,7 @@ class _NowPlayingPresentation extends StatefulWidget {
 
 class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
     with SingleTickerProviderStateMixin {
-  static const spring = SpringDescription(mass: 1, stiffness: 380, damping: 40);
+  static const spring = SpringDescription(mass: 1, stiffness: 260, damping: 34);
   late final AnimationController offset =
       AnimationController.unbounded(vsync: this)..addListener(() {
         widget.displacement.value = offset.value.clamp(
