@@ -2082,6 +2082,7 @@ void showQuality(BuildContext context, Track track, {required String root}) {
 const _nowPlayingIvory = Colors.white;
 const _nowPlayingMuted = Color(0xb3ffffff);
 
+/// The full player artwork and its background share one transition rectangle.
 /// One clipped surface owns the image, its album-color blend and lower shade.
 /// The cover stays square while the shared rectangle changes aspect ratio.
 class _PlaybackArtworkSurface extends StatelessWidget {
@@ -2089,22 +2090,18 @@ class _PlaybackArtworkSurface extends StatelessWidget {
     super.key,
     required this.artwork,
     this.backgroundFraction = 0,
-    this.paintArtwork = true,
-    this.paintBase = true,
+    this.paintBackground = true,
   });
   final Artwork artwork;
   final double backgroundFraction;
-  final bool paintArtwork;
-  final bool paintBase;
+  final bool paintBackground;
 
   @override
   Widget build(BuildContext context) => ClipRRect(
     key: const Key('playback-artwork-clip'),
     borderRadius: BorderRadius.circular(artwork.radius),
     child: backgroundFraction == 0
-        ? paintArtwork
-              ? artwork
-              : const SizedBox.expand()
+        ? artwork
         : LayoutBuilder(
             builder: (context, constraints) {
               final path = artwork.track?.artPath(artwork.root);
@@ -2112,14 +2109,14 @@ class _PlaybackArtworkSurface extends StatelessWidget {
               return Stack(
                 fit: StackFit.expand,
                 children: [
-                  if (paintBase)
+                  if (paintBackground)
                     Opacity(
                       opacity: backgroundFraction,
                       child: const ColoredBox(color: Color(0xff242a28)),
                     ),
-                  if (paintArtwork && path == null)
+                  if (path == null)
                     const _NowPlayingFallback()
-                  else if (paintArtwork)
+                  else
                     Positioned.fromRect(
                       rect: rect,
                       child: Artwork(
@@ -2138,65 +2135,91 @@ class _PlaybackArtworkSurface extends StatelessWidget {
                   if (path != null)
                     Opacity(
                       opacity: backgroundFraction,
-                      child: AlbumArtworkBlendOverlay(path: path, cover: rect),
-                    ),
-                  Opacity(
-                    opacity: backgroundFraction,
-                    child: ClipRect(
-                      clipper: _NowPlayingShadeClipper(
-                        path == null ? 0 : rect.bottom,
-                      ),
-                      child: ShaderMask(
-                        blendMode: BlendMode.dstIn,
-                        shaderCallback: (bounds) {
-                          if (path == null) {
-                            return const LinearGradient(
-                              colors: [Colors.white, Colors.white],
-                            ).createShader(bounds);
-                          }
-                          final bottom = rect.bottom;
-                          return LinearGradient(
-                            begin: Alignment.topCenter,
-                            end: Alignment.bottomCenter,
-                            stops: [
-                              0,
-                              (bottom / bounds.height).clamp(0.0, 1.0),
-                              ((bottom + 24) / bounds.height).clamp(0.0, 1.0),
-                              1,
-                            ],
-                            colors: const [
-                              Colors.transparent,
-                              Colors.transparent,
-                              Colors.white,
-                              Colors.white,
-                            ],
-                          ).createShader(bounds);
-                        },
-                        child: const IgnorePointer(
-                          child: DecoratedBox(
-                            decoration: BoxDecoration(
-                              gradient: LinearGradient(
-                                begin: Alignment.topCenter,
-                                end: Alignment.bottomCenter,
-                                stops: [0, .44, .57, .78, 1],
-                                colors: [
-                                  Color(0x28000000),
-                                  Color(0x00000000),
-                                  Color(0x38000000),
-                                  Color(0x50000000),
-                                  Color(0x70000000),
-                                ],
-                              ),
-                            ),
-                          ),
+                      child: ClipRect(
+                        clipper: paintBackground
+                            ? null
+                            : _PlaybackCoverBlendClipper(rect),
+                        child: AlbumArtworkBlendOverlay(
+                          path: path,
+                          cover: rect,
                         ),
                       ),
                     ),
-                  ),
+                  if (paintBackground)
+                    Opacity(
+                      opacity: backgroundFraction,
+                      child: _PlaybackBackgroundShade(
+                        coverBottom: path == null ? 0 : rect.bottom,
+                      ),
+                    ),
                 ],
               );
             },
           ),
+  );
+}
+
+/// Keep the existing cover blend inside the artwork when the page owns the body.
+class _PlaybackCoverBlendClipper extends CustomClipper<Rect> {
+  const _PlaybackCoverBlendClipper(this.cover);
+  final Rect cover;
+  @override
+  Rect getClip(Size size) => cover;
+  @override
+  bool shouldReclip(_PlaybackCoverBlendClipper old) => old.cover != cover;
+}
+
+/// Readability shade below the cover.
+class _PlaybackBackgroundShade extends StatelessWidget {
+  const _PlaybackBackgroundShade({required this.coverBottom});
+  final double coverBottom;
+  @override
+  Widget build(BuildContext context) => ClipRect(
+    clipper: _NowPlayingShadeClipper(coverBottom),
+    child: ShaderMask(
+      blendMode: BlendMode.dstIn,
+      shaderCallback: (bounds) {
+        if (coverBottom == 0) {
+          return const LinearGradient(colors: [Colors.white, Colors.white])
+              .createShader(bounds);
+        }
+        final bottom = coverBottom;
+        return LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          stops: [
+            0,
+            (bottom / bounds.height).clamp(0.0, 1.0),
+            ((bottom + 24) / bounds.height).clamp(0.0, 1.0),
+            1,
+          ],
+          colors: const [
+            Colors.transparent,
+            Colors.transparent,
+            Colors.white,
+            Colors.white,
+          ],
+        ).createShader(bounds);
+      },
+      child: const IgnorePointer(
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              stops: [0, .44, .57, .78, 1],
+              colors: [
+                Color(0x28000000),
+                Color(0x00000000),
+                Color(0x38000000),
+                Color(0x50000000),
+                Color(0x70000000),
+              ],
+            ),
+          ),
+        ),
+      ),
+    ),
   );
 }
 

@@ -161,7 +161,7 @@ class _NowPlayingState extends State<NowPlaying>
         final largeTitleOpacity = (1 - progress * 3).clamp(0.0, 1.0);
         final smallTitleOpacity = ((progress - .75) * 4).clamp(0.0, 1.0);
         final surfaceBounds = Rect.lerp(
-          NowPlayingLayout.artworkRect(screen),
+          Offset.zero & screen,
           smallCover,
           progress,
         )!;
@@ -170,7 +170,10 @@ class _NowPlayingState extends State<NowPlaying>
           fit: StackFit.expand,
           children: [
             IgnorePointer(
-              child: _PlaybackBackdrop(track: track, root: widget.library.root),
+              child: _PlaybackPaletteBackdrop(
+                track: track,
+                root: widget.library.root,
+              ),
             ),
             if (progress > 0)
               IgnorePointer(
@@ -198,8 +201,9 @@ class _NowPlayingState extends State<NowPlaying>
                 ),
               ),
             // Presentation is painted in this page, below the fixed transport.
-            // Only the cover moves. The full-screen backdrop never shrinks or switches palettes.
+            // Keep the existing presentation geometry without a moving body tint.
             IgnorePointer(
+              key: const Key('playback-moving-presentation'),
               child: SizedBox.expand(
                 key: const Key('now-playing-full-cover-artwork'),
                 child: Stack(
@@ -209,7 +213,8 @@ class _NowPlayingState extends State<NowPlaying>
                       child: RepaintBoundary(
                         child: _PlaybackArtworkSurface(
                           key: const Key('playback-presentation-surface'),
-                          backgroundFraction: 0,
+                          backgroundFraction: 1 - progress,
+                          paintBackground: false,
                           artwork: Artwork(
                             track: track,
                             root: widget.library.root,
@@ -233,21 +238,6 @@ class _NowPlayingState extends State<NowPlaying>
                       ),
                     ),
                   ],
-                ),
-              ),
-            ),
-            IgnorePointer(
-              child: ClipPath(
-                clipper: AlbumRevealClipper(surfaceBounds, 10 * progress),
-                child: _PlaybackArtworkSurface(
-                  backgroundFraction: 1,
-                  paintArtwork: false,
-                  paintBase: false,
-                  artwork: Artwork(
-                    track: track,
-                    root: widget.library.root,
-                    cornerRadius: 0,
-                  ),
                 ),
               ),
             ),
@@ -394,22 +384,17 @@ class _NowPlayingState extends State<NowPlaying>
   }
 }
 
-/// A single lower-edge color and gradient remain behind every player pane.
-class _PlaybackBackdrop extends StatelessWidget {
-  const _PlaybackBackdrop({required this.track, required this.root});
+/// Both sides of the existing transition use the same lower-edge sample.
+class _PlaybackPaletteBackdrop extends StatelessWidget {
+  const _PlaybackPaletteBackdrop({required this.track, required this.root});
   final Track? track;
   final String root;
   @override
   Widget build(BuildContext context) {
     final path = track?.artPath(root);
-    final shade = _PlaybackArtworkSurface(
-      backgroundFraction: 1,
-      paintArtwork: false,
-      paintBase: false,
-      artwork: Artwork(track: track, root: root, cornerRadius: 0),
-    );
+    final screen = MediaQuery.sizeOf(context);
     return SizedBox.expand(
-      key: const Key('playback-backdrop'),
+      key: const Key('playback-palette-backdrop'),
       child: Stack(
         fit: StackFit.expand,
         children: [
@@ -420,11 +405,15 @@ class _PlaybackBackdrop extends StatelessWidget {
               key: ValueKey(path),
               future: nowPlayingArtworkEdgeTone(path),
               builder: (context, snapshot) => ColoredBox(
-                key: const Key('playback-backdrop-color'),
+                key: const Key('playback-palette-color'),
                 color: snapshot.data ?? const Color(0xff242a28),
               ),
             ),
-          shade,
+          _PlaybackBackgroundShade(
+            coverBottom: path == null
+                ? 0
+                : NowPlayingLayout.artworkRect(screen).bottom,
+          ),
         ],
       ),
     );
