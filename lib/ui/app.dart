@@ -118,10 +118,25 @@ class Artwork extends StatelessWidget {
     required this.track,
     required this.root,
     this.size = 52,
+    this.cornerRadius,
+    this.fit = BoxFit.cover,
+    this.alignment = Alignment.center,
+    this.decodePixels,
+    this.imageKey,
+    this.semanticLabel,
+    this.errorArtwork,
   });
   final Track? track;
   final String root;
   final double size;
+  final double? cornerRadius;
+  final BoxFit fit;
+  final Alignment alignment;
+  final int? decodePixels;
+  final Key? imageKey;
+  final String? semanticLabel;
+  final Widget? errorArtwork;
+  double get radius => cornerRadius ?? (size > 100 ? 24 : 10);
   @override
   Widget build(BuildContext context) {
     final seed = track?.album.codeUnits.fold<int>(0, (a, b) => a + b) ?? 5;
@@ -150,20 +165,25 @@ class Artwork extends StatelessWidget {
       ),
     );
     return ClipRRect(
-      borderRadius: BorderRadius.circular(size > 100 ? 24 : 10),
+      borderRadius: BorderRadius.circular(radius),
       child: track?.art == null
           ? fallback
           : Image(
+              key: imageKey,
               image: boundedArtwork(
                 track!.artPath(root)!,
-                pixels: (size * MediaQuery.devicePixelRatioOf(context))
-                    .ceil()
-                    .clamp(1, 512),
+                pixels:
+                    decodePixels ??
+                    (size * MediaQuery.devicePixelRatioOf(context))
+                        .ceil()
+                        .clamp(1, 512),
               ),
               width: size,
               height: size,
-              fit: BoxFit.cover,
-              errorBuilder: (_, e, s) => fallback,
+              fit: fit,
+              alignment: alignment,
+              semanticLabel: semanticLabel,
+              errorBuilder: (_, e, s) => errorArtwork ?? fallback,
             ),
     );
   }
@@ -1724,7 +1744,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         ),
         const SizedBox(height: 24),
         const Text(
-          'Sonora 1.0.3\n자체 UI · Apple과 무관한 독립 프로젝트',
+          'Sonora 1.0.4\n자체 UI · Apple과 무관한 독립 프로젝트',
           style: TextStyle(color: Colors.white38),
         ),
         const SizedBox(height: 12),
@@ -1732,7 +1752,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           onPressed: () => showLicensePage(
             context: context,
             applicationName: 'Sonora',
-            applicationVersion: '1.0.3',
+            applicationVersion: '1.0.4',
           ),
           child: const Text('오픈소스 라이선스'),
         ),
@@ -2026,7 +2046,7 @@ void showQuality(BuildContext context, Track track, {required String root}) {
 const _nowPlayingIvory = Colors.white;
 const _nowPlayingMuted = Color(0xb3ffffff);
 
-/// Full-width original artwork flush with the screen top, without an upper backdrop.
+/// The full player artwork and its background share one transition rectangle.
 class _NowPlayingFullCoverArtwork extends StatelessWidget {
   const _NowPlayingFullCoverArtwork({required this.track, required this.root});
   final Track? track;
@@ -2034,42 +2054,142 @@ class _NowPlayingFullCoverArtwork extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final artPath = track?.artPath(root);
     final screen = MediaQuery.sizeOf(context);
-    final rect = NowPlayingLayout.artworkRect(screen);
-    final decodeSize = playbackArtworkPixels(
-      screen,
-      MediaQuery.devicePixelRatioOf(context),
-    );
-    if (artPath == null) {
-      return const SizedBox.expand(
-        key: Key('now-playing-full-cover-artwork'),
-        child: _NowPlayingFallback(),
-      );
-    }
-    final original = Image(
-      image: boundedArtwork(artPath, pixels: decodeSize),
-      key: const Key('now-playing-artwork-image'),
-      fit: BoxFit.contain,
-      alignment: Alignment.topCenter,
-      semanticLabel: '원본 앨범아트 전체',
-      errorBuilder: (_, _, _) => const _NowPlayingFallbackArt(),
-    );
     return SizedBox.expand(
       key: const Key('now-playing-full-cover-artwork'),
-      child: ClipRect(
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            Positioned.fromRect(
-              rect: rect,
-              child: _QueueCoverHero(track: track, root: root, child: original),
+      child: _PlaybackCoverHero(
+        child: _PlaybackArtworkSurface(
+          backgroundFraction: 1,
+          artwork: Artwork(
+            track: track,
+            root: root,
+            size: NowPlayingLayout.artworkRect(screen).width,
+            cornerRadius: 0,
+            decodePixels: playbackArtworkPixels(
+              screen,
+              MediaQuery.devicePixelRatioOf(context),
             ),
-          ],
+            imageKey: const Key('now-playing-artwork-image'),
+            fit: BoxFit.contain,
+            alignment: Alignment.topCenter,
+            semanticLabel: '원본 앨범아트 전체',
+            errorArtwork: const _NowPlayingFallbackArt(),
+          ),
         ),
       ),
     );
   }
+}
+
+/// One clipped surface owns the image, its album-color blend and lower shade.
+/// The cover stays square while the shared rectangle changes aspect ratio.
+class _PlaybackArtworkSurface extends StatelessWidget {
+  const _PlaybackArtworkSurface({
+    super.key,
+    required this.artwork,
+    this.backgroundFraction = 0,
+  });
+  final Artwork artwork;
+  final double backgroundFraction;
+
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+    key: const Key('playback-artwork-clip'),
+    borderRadius: BorderRadius.circular(artwork.radius),
+    child: backgroundFraction == 0
+        ? artwork
+        : LayoutBuilder(
+            builder: (context, constraints) {
+              final path = artwork.track?.artPath(artwork.root);
+              final rect = NowPlayingLayout.artworkRect(constraints.biggest);
+              return Stack(
+                fit: StackFit.expand,
+                children: [
+                  Opacity(
+                    opacity: backgroundFraction,
+                    child: const ColoredBox(color: Color(0xff242a28)),
+                  ),
+                  if (path == null)
+                    const _NowPlayingFallback()
+                  else
+                    Positioned.fromRect(
+                      rect: rect,
+                      child: Artwork(
+                        track: artwork.track,
+                        root: artwork.root,
+                        size: rect.width,
+                        cornerRadius: 0,
+                        decodePixels: artwork.decodePixels,
+                        imageKey: artwork.imageKey,
+                        fit: BoxFit.contain,
+                        alignment: artwork.alignment,
+                        semanticLabel: artwork.semanticLabel,
+                        errorArtwork: artwork.errorArtwork,
+                      ),
+                    ),
+                  if (path != null)
+                    Opacity(
+                      opacity: backgroundFraction,
+                      child: AlbumArtworkBlendOverlay(path: path, cover: rect),
+                    ),
+                  Opacity(
+                    opacity: backgroundFraction,
+                    child: ClipRect(
+                      clipper: _NowPlayingShadeClipper(
+                        path == null ? 0 : rect.bottom,
+                      ),
+                      child: ShaderMask(
+                        blendMode: BlendMode.dstIn,
+                        shaderCallback: (bounds) {
+                          if (path == null) {
+                            return const LinearGradient(
+                              colors: [Colors.white, Colors.white],
+                            ).createShader(bounds);
+                          }
+                          final bottom = rect.bottom;
+                          return LinearGradient(
+                            begin: Alignment.topCenter,
+                            end: Alignment.bottomCenter,
+                            stops: [
+                              0,
+                              (bottom / bounds.height).clamp(0.0, 1.0),
+                              ((bottom + 24) / bounds.height).clamp(0.0, 1.0),
+                              1,
+                            ],
+                            colors: const [
+                              Colors.transparent,
+                              Colors.transparent,
+                              Colors.white,
+                              Colors.white,
+                            ],
+                          ).createShader(bounds);
+                        },
+                        child: const IgnorePointer(
+                          child: DecoratedBox(
+                            decoration: BoxDecoration(
+                              gradient: LinearGradient(
+                                begin: Alignment.topCenter,
+                                end: Alignment.bottomCenter,
+                                stops: [0, .44, .57, .78, 1],
+                                colors: [
+                                  Color(0x28000000),
+                                  Color(0x00000000),
+                                  Color(0x38000000),
+                                  Color(0x50000000),
+                                  Color(0x70000000),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              );
+            },
+          ),
+  );
 }
 
 /// Clip only the black readability shade below the cover. Color blending keeps
@@ -2091,35 +2211,52 @@ class _NowPlayingShadeClipper extends CustomClipper<Rect> {
       oldClipper.coverBottom != coverBottom;
 }
 
-class _QueueCoverHero extends StatelessWidget {
-  const _QueueCoverHero({
-    required this.track,
-    required this.root,
-    required this.child,
-  });
-  final Track? track;
-  final String root;
-  final Widget child;
+/// Shared-element motion includes the full album background on the large page.
+class _PlaybackCoverHero extends StatelessWidget {
+  const _PlaybackCoverHero({required this.child});
+  final _PlaybackArtworkSurface child;
 
   @override
   Widget build(BuildContext context) {
-    final path = track?.artPath(root);
-    if (path == null) return child;
-    final screen = MediaQuery.sizeOf(context);
-    // Reuse the full cover's cached decode so the first flight frame is ready.
-    final pixels = playbackArtworkPixels(
-      screen,
-      MediaQuery.devicePixelRatioOf(context),
-    );
+    if (child.artwork.track?.artPath(child.artwork.root) == null) return child;
     return Hero(
       tag: 'now-playing-queue-cover',
       createRectTween: (begin, end) => RectTween(begin: begin, end: end),
-      flightShuttleBuilder: (_, _, _, _, _) => Image(
-        key: const Key('queue-cover-flight'),
-        image: boundedArtwork(path, pixels: pixels),
-        fit: BoxFit.contain,
-        errorBuilder: (_, _, _) => const _NowPlayingFallbackArt(),
-      ),
+      flightShuttleBuilder: (_, animation, direction, from, to) {
+        final start = (from.widget as Hero).child as _PlaybackArtworkSurface;
+        final finish = (to.widget as Hero).child as _PlaybackArtworkSurface;
+        final pushing = direction == HeroFlightDirection.push;
+        final radius = Tween<double>(
+          begin: pushing ? start.artwork.radius : finish.artwork.radius,
+          end: pushing ? finish.artwork.radius : start.artwork.radius,
+        );
+        final background = Tween<double>(
+          begin: pushing ? start.backgroundFraction : finish.backgroundFraction,
+          end: pushing ? finish.backgroundFraction : start.backgroundFraction,
+        );
+        final target = finish.artwork;
+        return AnimatedBuilder(
+          animation: animation,
+          builder: (_, _) => _PlaybackArtworkSurface(
+            key: const Key('playback-artwork-flight'),
+            backgroundFraction: background.evaluate(animation),
+            artwork: Artwork(
+              track: target.track,
+              root: target.root,
+              size: target.size,
+              cornerRadius: radius.evaluate(animation),
+              decodePixels: target.decodePixels,
+              imageKey: const Key('queue-cover-flight'),
+              fit: start.artwork.fit == target.fit
+                  ? target.fit
+                  : BoxFit.contain,
+              alignment: target.alignment,
+              semanticLabel: target.semanticLabel,
+              errorArtwork: target.errorArtwork,
+            ),
+          ),
+        );
+      },
       child: child,
     );
   }
@@ -2292,7 +2429,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
     SonoraPlayer player,
     this.displacement,
     bool reduceMotion,
-    Rect? sourceRect,
+    this.sourceRect,
   ) : super(
         opaque: false,
         barrierDismissible: false,
@@ -2337,6 +2474,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
       );
 
   final ValueNotifier<double> displacement;
+  final Rect? sourceRect;
   late final CurvedAnimation movement;
   @override
   bool isDismissing = false;
@@ -2370,7 +2508,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
   @override
   void finishDragDismiss() {
     if (!isActive) return;
-    // The gesture spring has already carried the page below the viewport.
+    // The gesture spring has already returned the window to its mini cover.
     controller?.reverseDuration = Duration.zero;
     if (isCurrent) {
       navigator!.pop();
@@ -2388,7 +2526,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
   }
 }
 
-/// Grow the player as one window while retaining a separate downward drag.
+/// Opening and downward dismissal follow the same mini-cover window path.
 class NowPlayingWindowTransition extends StatelessWidget {
   const NowPlayingWindowTransition({
     super.key,
@@ -2396,10 +2534,14 @@ class NowPlayingWindowTransition extends StatelessWidget {
     required this.child,
     this.sourceRect,
     this.displacement = 0,
+    this.drawDim = true,
+    this.pageTranslationKey = const Key('now-playing-page-translation'),
   });
   final double progress;
   final Rect? sourceRect;
   final double displacement;
+  final bool drawDim;
+  final Key pageTranslationKey;
   final Widget child;
 
   @override
@@ -2413,34 +2555,34 @@ class NowPlayingWindowTransition extends StatelessWidget {
             width: 44,
             height: 44,
           );
-      final bounds = Rect.lerp(start, Offset.zero & size, progress)!;
+      final dragProgress = (displacement / size.height).clamp(0.0, 1.0);
+      final windowProgress = (progress * (1 - dragProgress)).clamp(0.0, 1.0);
+      final bounds = Rect.lerp(start, Offset.zero & size, windowProgress)!;
       final scale = bounds.width / size.width;
       final radius =
-          ui.lerpDouble(12, 28, progress)! *
+          ui.lerpDouble(12, 28, windowProgress)! *
           (1 -
               const Interval(
                 .92,
                 1,
                 curve: Curves.easeOut,
-              ).transform(progress));
+              ).transform(windowProgress));
       final opacity = const Interval(
         0,
         .18,
         curve: Curves.easeOut,
-      ).transform(progress);
-      final dragProgress = (displacement / size.height).clamp(0.0, 1.0);
+      ).transform(windowProgress);
       return Stack(
         fit: StackFit.expand,
         children: [
           // These decorations must not intercept the exposed library on drag.
-          IgnorePointer(
-            child: ColoredBox(
-              key: const Key('now-playing-window-dim'),
-              color: Colors.black.withValues(
-                alpha: .18 * progress * (1 - dragProgress),
+          if (drawDim)
+            IgnorePointer(
+              child: ColoredBox(
+                key: const Key('now-playing-window-dim'),
+                color: Colors.black.withValues(alpha: .18 * windowProgress),
               ),
             ),
-          ),
           Positioned.fromRect(
             rect: bounds,
             child: IgnorePointer(
@@ -2450,7 +2592,7 @@ class NowPlayingWindowTransition extends StatelessWidget {
                   boxShadow: [
                     BoxShadow(
                       color: Colors.black.withValues(
-                        alpha: .24 * (1 - progress) * opacity,
+                        alpha: .24 * (1 - windowProgress) * opacity,
                       ),
                       blurRadius: 24,
                       offset: const Offset(0, 6),
@@ -2471,12 +2613,10 @@ class NowPlayingWindowTransition extends StatelessWidget {
               child: Opacity(
                 opacity: opacity,
                 child: Transform.translate(
-                  key: const Key('now-playing-page-translation'),
-                  offset: Offset(0, displacement),
+                  key: pageTranslationKey,
+                  offset: Offset.zero,
                   child: ClipRRect(
-                    borderRadius: BorderRadius.circular(
-                      (displacement / 8).clamp(0.0, 24.0),
-                    ),
+                    borderRadius: BorderRadius.zero,
                     child: child,
                   ),
                 ),
@@ -2517,6 +2657,7 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
         );
       });
   bool dragging = false;
+  double? dragGlobalY;
   bool closing = false;
 
   void start(DragStartDetails details) {
@@ -2527,11 +2668,15 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
     }
     offset.stop();
     dragging = true;
+    dragGlobalY = details.globalPosition.dy;
   }
 
   void update(DragUpdateDetails details) {
     if (!dragging) return;
-    offset.value = (offset.value + details.delta.dy).clamp(
+    final currentY = details.globalPosition.dy;
+    final delta = currentY - (dragGlobalY ?? currentY);
+    dragGlobalY = currentY;
+    offset.value = (offset.value + delta).clamp(
       0.0,
       MediaQuery.sizeOf(context).height,
     );
@@ -2540,6 +2685,7 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
   void end(DragEndDetails details) {
     if (!dragging) return;
     dragging = false;
+    dragGlobalY = null;
     final height = MediaQuery.sizeOf(context).height;
     final velocity = (details.primaryVelocity ?? 0).clamp(-3000.0, 3000.0);
     final shouldClose =
@@ -2557,6 +2703,7 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
   void dismiss() {
     if (closing) return;
     dragging = false;
+    dragGlobalY = null;
     setState(() => closing = true);
     widget.onDismissStarted?.call();
     settle(MediaQuery.sizeOf(context).height, 0, after: finishDismiss);
@@ -2604,6 +2751,7 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
   void reset() {
     if (closing) return;
     dragging = false;
+    dragGlobalY = null;
     settle(0, 0);
   }
 
@@ -2693,20 +2841,29 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
             final slide = leavingPlayer.value
                 ? height * (1 - progress) + displacement.value * progress
                 : displacement.value;
-            final sheet = Transform.translate(
-              key: Key(
-                lyricsMode
-                    ? 'lyrics-page-translation'
-                    : 'queue-page-translation',
-              ),
-              offset: Offset(0, slide),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(
-                  (displacement.value / 8).clamp(0.0, 24.0),
-                ),
-                child: HeroMode(enabled: !leavingPlayer.value, child: child!),
-              ),
+            final pageKey = Key(
+              lyricsMode ? 'lyrics-page-translation' : 'queue-page-translation',
             );
+            final page = HeroMode(enabled: !leavingPlayer.value, child: child!);
+            final sheet = parent != null
+                ? NowPlayingWindowTransition(
+                    progress: 1,
+                    sourceRect: parent.sourceRect,
+                    displacement: displacement.value,
+                    drawDim: false,
+                    pageTranslationKey: pageKey,
+                    child: page,
+                  )
+                : Transform.translate(
+                    key: pageKey,
+                    offset: Offset(0, slide),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(
+                        (displacement.value / 8).clamp(0.0, 24.0),
+                      ),
+                      child: page,
+                    ),
+                  );
             if (leavingPlayer.value) return sheet;
             return FadeTransition(
               key: Key(
@@ -2750,7 +2907,7 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
     if (route != null && route.isActive && !route.isFirst) {
       nav.removeRoute(route);
     }
-    // Avoid a second route animation after the spring has settled off screen.
+    // The spring has already returned both pages to the mini cover.
     controller?.reverseDuration = Duration.zero;
     if (isCurrent) {
       nav.pop();
@@ -2859,64 +3016,6 @@ class NowPlaying extends StatelessWidget {
                     child: _NowPlayingFullCoverArtwork(
                       track: track,
                       root: library.root,
-                    ),
-                  ),
-                  if (track?.artPath(library.root) case final String path)
-                    AlbumArtworkBlendOverlay(
-                      path: path,
-                      cover: NowPlayingLayout.artworkRect(screen),
-                    ),
-                  ClipRect(
-                    clipper: _NowPlayingShadeClipper(
-                      track?.artPath(library.root) == null
-                          ? 0
-                          : NowPlayingLayout.artworkRect(screen).bottom,
-                    ),
-                    child: ShaderMask(
-                      blendMode: BlendMode.dstIn,
-                      shaderCallback: (bounds) {
-                        if (track?.artPath(library.root) == null) {
-                          return const LinearGradient(
-                            colors: [Colors.white, Colors.white],
-                          ).createShader(bounds);
-                        }
-                        final bottom = NowPlayingLayout.artworkRect(screen)
-                            .bottom;
-                        return LinearGradient(
-                          begin: Alignment.topCenter,
-                          end: Alignment.bottomCenter,
-                          stops: [
-                            0,
-                            (bottom / bounds.height).clamp(0.0, 1.0),
-                            ((bottom + 24) / bounds.height).clamp(0.0, 1.0),
-                            1,
-                          ],
-                          colors: const [
-                            Colors.transparent,
-                            Colors.transparent,
-                            Colors.white,
-                            Colors.white,
-                          ],
-                        ).createShader(bounds);
-                      },
-                      child: const IgnorePointer(
-                        child: DecoratedBox(
-                          decoration: BoxDecoration(
-                            gradient: LinearGradient(
-                              begin: Alignment.topCenter,
-                              end: Alignment.bottomCenter,
-                              stops: [0, .44, .57, .78, 1],
-                              colors: [
-                                Color(0x28000000),
-                                Color(0x00000000),
-                                Color(0x38000000),
-                                Color(0x50000000),
-                                Color(0x70000000),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ),
                     ),
                   ),
                   SafeArea(
@@ -3678,13 +3777,17 @@ class _PlaybackDetailsScreen extends StatelessWidget {
                               : 'queue-current-track',
                         ),
                         children: [
-                          _QueueCoverHero(
-                            track: track,
-                            root: library.root,
-                            child: Artwork(
-                              track: track,
-                              root: library.root,
-                              size: 56,
+                          _PlaybackCoverHero(
+                            child: _PlaybackArtworkSurface(
+                              artwork: Artwork(
+                                track: track,
+                                root: library.root,
+                                size: 56,
+                                decodePixels: playbackArtworkPixels(
+                                  screen,
+                                  MediaQuery.devicePixelRatioOf(context),
+                                ),
+                              ),
                             ),
                           ),
                           const SizedBox(width: 12),
