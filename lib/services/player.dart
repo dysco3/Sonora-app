@@ -370,9 +370,14 @@ class SonoraPlayer extends BaseAudioHandler with SeekHandler {
   Future<void> _applyStoredPreferences({bool forceShuffle = false}) =>
       _command(() async {
         _savedRepeat = settings?.repeatMode ?? AudioServiceRepeatMode.none;
-        await _applyRepeat(savedRepeatMode);
-        if (forceShuffle || settings?.shuffleEnabled == true) {
-          await engine.setShuffleModeEnabled(settings?.shuffleEnabled == true);
+        final snapshot = queue.value.isEmpty || _restoringQueue
+            ? settings?.queueSnapshot
+            : null;
+        await _applyRepeat(snapshot?.repeatMode ?? savedRepeatMode);
+        final shuffled =
+            snapshot?.shuffleEnabled ?? settings?.shuffleEnabled == true;
+        if (forceShuffle || shuffled) {
+          await engine.setShuffleModeEnabled(shuffled);
         }
         _broadcast(force: true);
       });
@@ -698,6 +703,13 @@ class SonoraPlayer extends BaseAudioHandler with SeekHandler {
           shuffleOrder: engine.shuffleIndices,
           index: engine.currentIndex!,
           positionMs: engine.position.inMilliseconds,
+          shuffleEnabled: engine.shuffleModeEnabled,
+          repeatMode: switch (_manualCrossfade.logicalLoopMode ??
+              engine.loopMode) {
+            LoopMode.off => AudioServiceRepeatMode.none,
+            LoopMode.one => AudioServiceRepeatMode.one,
+            LoopMode.all => AudioServiceRepeatMode.all,
+          },
         ),
       );
     } catch (_) {
@@ -761,6 +773,16 @@ class SonoraPlayer extends BaseAudioHandler with SeekHandler {
     var resumePreparedSource = false;
     try {
       await _preferencesReady;
+      await _modeCommand(() async {
+        // Restore the modes belonging to this queue, not the last explicit
+        // toggle preferences. A header shuffle/play command is temporary but
+        // must survive restarting this same queue.
+        _savedRepeat = settings?.repeatMode ?? AudioServiceRepeatMode.none;
+        await _applyRepeat(snapshot.repeatMode ?? savedRepeatMode);
+        await engine.setShuffleModeEnabled(
+          snapshot.shuffleEnabled ?? settings?.shuffleEnabled == true,
+        );
+      });
       await loadTracks(restoredTracks, root, index: snapshot.index);
     } finally {
       deferred = _startAfterRestore;

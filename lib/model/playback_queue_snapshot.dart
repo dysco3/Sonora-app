@@ -1,12 +1,15 @@
+import 'package:audio_service/audio_service.dart';
 import 'package:just_audio/just_audio.dart';
 
-/// Canonical queue plus its playback permutation, independent of file paths.
+/// Queue, cursor and active modes, independent of file paths.
 class PlaybackQueueSnapshot {
   PlaybackQueueSnapshot({
     required List<String> trackIds,
     required List<int> shuffleOrder,
     required this.index,
     required this.positionMs,
+    this.shuffleEnabled,
+    this.repeatMode,
   }) : trackIds = List.unmodifiable(trackIds),
        shuffleOrder = List.unmodifiable(shuffleOrder);
 
@@ -14,12 +17,17 @@ class PlaybackQueueSnapshot {
   final List<int> shuffleOrder;
   final int index;
   final int positionMs;
+  // Null in older snapshots: fall back to the saved global preferences.
+  final bool? shuffleEnabled;
+  final AudioServiceRepeatMode? repeatMode;
 
   Map<String, Object> toJson() => {
     'trackIds': trackIds,
     'shuffleOrder': shuffleOrder,
     'index': index,
     'positionMs': positionMs,
+    'shuffleEnabled': ?shuffleEnabled,
+    'repeatMode': ?repeatMode?.name,
   };
 
   static PlaybackQueueSnapshot? fromJson(Object? value) {
@@ -47,6 +55,15 @@ class PlaybackQueueSnapshot {
       shuffleOrder: permutation,
       index: index,
       positionMs: position,
+      shuffleEnabled: value['shuffleEnabled'] is bool
+          ? value['shuffleEnabled'] as bool
+          : null,
+      repeatMode: switch (value['repeatMode']) {
+        'none' => AudioServiceRepeatMode.none,
+        'one' => AudioServiceRepeatMode.one,
+        'all' => AudioServiceRepeatMode.all,
+        _ => null,
+      },
     );
   }
 
@@ -70,6 +87,8 @@ class PlaybackQueueSnapshot {
           .toList(),
       index: next ?? 0,
       positionMs: next == null ? 0 : positionMs,
+      shuffleEnabled: shuffleEnabled,
+      repeatMode: repeatMode,
     );
   }
 }
