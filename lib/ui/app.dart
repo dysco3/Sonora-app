@@ -1768,7 +1768,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         ),
         const SizedBox(height: 24),
         const Text(
-          'Sonora 1.0.5\n자체 UI · Apple과 무관한 독립 프로젝트',
+          'Sonora 1.0.6\n자체 UI · Apple과 무관한 독립 프로젝트',
           style: TextStyle(color: Colors.white38),
         ),
         const SizedBox(height: 12),
@@ -1776,7 +1776,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           onPressed: () => showLicensePage(
             context: context,
             applicationName: 'Sonora',
-            applicationVersion: '1.0.5',
+            applicationVersion: '1.0.6',
           ),
           child: const Text('오픈소스 라이선스'),
         ),
@@ -2455,6 +2455,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
     library,
     player,
     ValueNotifier<double>(0),
+    ValueNotifier<Rect?>(null),
     reduceMotion,
     sourceRect,
     onArtworkMoving,
@@ -2464,6 +2465,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
     Library library,
     SonoraPlayer player,
     this.displacement,
+    this.windowBounds,
     bool reduceMotion,
     this.sourceRect,
     this.onArtworkMoving,
@@ -2479,6 +2481,8 @@ class NowPlayingRoute extends PageRouteBuilder<void>
             : const Duration(milliseconds: 380),
         pageBuilder: (context, _, _) => _NowPlayingPresentation(
           displacement: displacement,
+          windowBounds: windowBounds,
+          sourceRect: sourceRect,
           onDismissStarted: () =>
               (ModalRoute.of(context) as NowPlayingRoute).beginDragDismiss(),
           onDismiss: () =>
@@ -2486,7 +2490,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
           child: NowPlaying(library: library, player: player),
         ),
         transitionsBuilder: (context, animation, _, child) => AnimatedBuilder(
-          animation: Listenable.merge([animation, displacement]),
+          animation: Listenable.merge([animation, displacement, windowBounds]),
           child: RepaintBoundary(child: child),
           builder: (context, child) {
             final route = ModalRoute.of(context)! as NowPlayingRoute;
@@ -2503,6 +2507,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
                 progress: progress,
                 sourceRect: sourceRect,
                 displacement: displacement.value,
+                boundsOverride: windowBounds.value,
                 child: child!,
               ),
             );
@@ -2511,12 +2516,13 @@ class NowPlayingRoute extends PageRouteBuilder<void>
       );
 
   final ValueNotifier<double> displacement;
+  final ValueNotifier<Rect?> windowBounds;
   final Rect? sourceRect;
   final void Function(Object, bool)? onArtworkMoving;
   bool artworkMoving = false;
 
   void updateArtworkMoving() {
-    final moving = displacement.value > 0;
+    final moving = windowBounds.value != null;
     if (moving == artworkMoving) return;
     artworkMoving = moving;
     onArtworkMoving?.call(this, moving);
@@ -2550,6 +2556,7 @@ class NowPlayingRoute extends PageRouteBuilder<void>
   void install() {
     super.install();
     displacement.addListener(updateArtworkMoving);
+    windowBounds.addListener(updateArtworkMoving);
     // Preserve the active curve when a push is reversed partway through.
     // Switching solely on animation.status would jump between two positions.
     movement = CurvedAnimation(
@@ -2576,14 +2583,16 @@ class NowPlayingRoute extends PageRouteBuilder<void>
   @override
   void dispose() {
     displacement.removeListener(updateArtworkMoving);
+    windowBounds.removeListener(updateArtworkMoving);
     returnMiniArtwork();
     movement.dispose();
     super.dispose();
     displacement.dispose();
+    windowBounds.dispose();
   }
 }
 
-/// Opening and downward dismissal follow the same mini-cover window path.
+/// Grow from the mini cover, follow a live drag, then return after release.
 class NowPlayingWindowTransition extends StatelessWidget {
   const NowPlayingWindowTransition({
     super.key,
@@ -2591,12 +2600,14 @@ class NowPlayingWindowTransition extends StatelessWidget {
     required this.child,
     this.sourceRect,
     this.displacement = 0,
+    this.boundsOverride,
     this.drawDim = true,
     this.pageTranslationKey = const Key('now-playing-page-translation'),
   });
   final double progress;
   final Rect? sourceRect;
   final double displacement;
+  final Rect? boundsOverride;
   final bool drawDim;
   final Key pageTranslationKey;
   final Widget child;
@@ -2634,6 +2645,7 @@ class NowPlayingWindowTransition extends StatelessWidget {
         final dragged = Rect.fromLTWH(centerX - width / 2, top, width, height);
         bounds = Rect.lerp(start, dragged, progress)!;
       }
+      bounds = boundsOverride ?? bounds;
       final scale = bounds.width / size.width;
       var radius =
           ui.lerpDouble(12, 28, windowProgress)! *
@@ -2650,7 +2662,7 @@ class NowPlayingWindowTransition extends StatelessWidget {
             28 * softRounding * (1 - dragProgress) + 12 * dragProgress;
         radius = ui.lerpDouble(12, dragRadius, progress)!;
       }
-      final opacity = displacement > 0
+      final opacity = boundsOverride != null || displacement > 0
           ? 1.0
           : const Interval(
               0,
@@ -2717,11 +2729,15 @@ class NowPlayingWindowTransition extends StatelessWidget {
 class _NowPlayingPresentation extends StatefulWidget {
   const _NowPlayingPresentation({
     required this.displacement,
+    required this.windowBounds,
+    this.sourceRect,
     required this.child,
     this.onDismissStarted,
     this.onDismiss,
   });
   final ValueNotifier<double> displacement;
+  final ValueNotifier<Rect?> windowBounds;
+  final Rect? sourceRect;
   final Widget child;
   final VoidCallback? onDismissStarted;
   final VoidCallback? onDismiss;
@@ -2734,16 +2750,80 @@ class _NowPlayingPresentation extends StatefulWidget {
 class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
     with SingleTickerProviderStateMixin {
   static const spring = SpringDescription(mass: 1, stiffness: 260, damping: 34);
-  late final AnimationController offset =
-      AnimationController.unbounded(vsync: this)..addListener(() {
-        widget.displacement.value = offset.value.clamp(
-          0.0,
-          MediaQuery.sizeOf(context).height,
-        );
-      });
+  late final AnimationController offset = AnimationController.unbounded(
+    vsync: this,
+  )..addListener(syncWindow);
   bool dragging = false;
-  double? dragGlobalY;
   bool closing = false;
+  Offset? pointer;
+  Offset? anchor;
+  Rect? dragStartBounds;
+  double dragStartDistance = 0;
+  double? settleStart;
+  double? settleEnd;
+  double settleStartDistance = 0;
+  double settleEndDistance = 0;
+  Rect? settleStartBounds;
+  Rect? settleEndBounds;
+
+  Rect miniRect(Size size) =>
+      widget.sourceRect ??
+      Rect.fromCenter(
+        center: Offset(38, size.height - 140),
+        width: 44,
+        height: 44,
+      );
+
+  double smooth(double value) {
+    final t = value.clamp(0.0, 1.0);
+    return t * t * (3 - 2 * t);
+  }
+
+  void syncWindow() {
+    final size = MediaQuery.sizeOf(context);
+    if (dragging &&
+        pointer != null &&
+        anchor != null &&
+        dragStartBounds != null) {
+      final distance = offset.value.clamp(0.0, size.height);
+      final delta = distance - dragStartDistance;
+      final base = dragStartBounds!;
+      final baseScale = base.width / size.width;
+      final minScale = miniRect(size).width / size.width;
+      final scale = delta >= 0
+          ? ui.lerpDouble(
+              baseScale,
+              minScale,
+              smooth(delta / math.max(1.0, size.height - dragStartDistance)),
+            )!
+          : ui.lerpDouble(
+              baseScale,
+              1,
+              smooth(-delta / math.max(1.0, dragStartDistance)),
+            )!;
+      // The same point in the scaled page remains directly under the finger.
+      widget.windowBounds.value = Rect.fromLTWH(
+        pointer!.dx - anchor!.dx * scale,
+        math.max(0.0, pointer!.dy - anchor!.dy * scale),
+        size.width * scale,
+        base.height * scale / baseScale,
+      );
+      widget.displacement.value = distance;
+    } else if (settleStart != null && settleEnd != null) {
+      final t = ((offset.value - settleStart!) / (settleEnd! - settleStart!))
+          .clamp(0.0, 1.0);
+      widget.windowBounds.value = Rect.lerp(
+        settleStartBounds,
+        settleEndBounds,
+        t,
+      );
+      widget.displacement.value = ui.lerpDouble(
+        settleStartDistance,
+        settleEndDistance,
+        t,
+      )!;
+    }
+  }
 
   void start(DragStartDetails details) {
     if (closing ||
@@ -2752,30 +2832,43 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
       return;
     }
     offset.stop();
+    final size = MediaQuery.sizeOf(context);
+    final base = widget.windowBounds.value ?? Offset.zero & size;
+    final scale = base.width / size.width;
+    dragStartBounds = base;
+    dragStartDistance = widget.displacement.value;
+    pointer = details.globalPosition;
+    anchor = Offset(
+      (pointer!.dx - base.left) / scale,
+      (pointer!.dy - base.top) / scale,
+    );
+    settleStart = null;
+    settleEnd = null;
     dragging = true;
-    dragGlobalY = details.globalPosition.dy;
+    offset.value = dragStartDistance;
   }
 
   void update(DragUpdateDetails details) {
     if (!dragging) return;
-    final currentY = details.globalPosition.dy;
-    final delta = currentY - (dragGlobalY ?? currentY);
-    dragGlobalY = currentY;
-    offset.value = (offset.value + delta).clamp(
+    final previous = pointer ?? details.globalPosition;
+    pointer = details.globalPosition;
+    offset.value = (offset.value + pointer!.dy - previous.dy).clamp(
       0.0,
       MediaQuery.sizeOf(context).height,
     );
+    // Horizontal motion and a held drag beyond the shrink limit still follow.
+    syncWindow();
   }
 
   void end(DragEndDetails details) {
     if (!dragging) return;
     dragging = false;
-    dragGlobalY = null;
     final height = MediaQuery.sizeOf(context).height;
     final velocity = (details.primaryVelocity ?? 0).clamp(-3000.0, 3000.0);
+    final distance = widget.displacement.value;
     final shouldClose =
         velocity >= -650 &&
-        (offset.value >= height * .18 || (offset.value > 20 && velocity > 650));
+        (distance >= height * .18 || (distance > 20 && velocity > 650));
     if (shouldClose) {
       setState(() => closing = true);
       widget.onDismissStarted?.call();
@@ -2788,7 +2881,6 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
   void dismiss() {
     if (closing) return;
     dragging = false;
-    dragGlobalY = null;
     setState(() => closing = true);
     widget.onDismissStarted?.call();
     settle(MediaQuery.sizeOf(context).height, 0, after: finishDismiss);
@@ -2808,17 +2900,26 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
     VoidCallback? after,
   }) async {
     offset.stop();
+    final size = MediaQuery.sizeOf(context);
+    settleStart = offset.value;
+    settleEnd = target == 0
+        ? 0
+        : math.max(size.height, offset.value + size.height * .25);
+    if (settleEnd == settleStart) settleEnd = settleStart! + size.height * .25;
+    settleStartDistance = widget.displacement.value;
+    settleEndDistance = target;
+    settleStartBounds = widget.windowBounds.value ?? Offset.zero & size;
+    settleEndBounds = target == 0 ? Offset.zero & size : miniRect(size);
     if (MediaQuery.disableAnimationsOf(context)) {
-      offset.value = target;
+      offset.value = settleEnd!;
     } else {
       try {
-        // Continue at the release velocity instead of restarting a timed curve.
         await offset
             .animateWith(
               ScrollSpringSimulation(
                 spring,
-                offset.value,
-                target,
+                settleStart!,
+                settleEnd!,
                 velocity,
                 tolerance: const Tolerance(distance: .25, velocity: 5),
               ),
@@ -2829,14 +2930,21 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
       }
     }
     if (!mounted) return;
-    offset.value = target;
+    offset.value = settleEnd!;
+    syncWindow();
+    if (target == 0) {
+      settleStart = null;
+      settleEnd = null;
+      widget.windowBounds.value = null;
+      widget.displacement.value = 0;
+      offset.value = 0;
+    }
     after?.call();
   }
 
   void reset() {
     if (closing) return;
     dragging = false;
-    dragGlobalY = null;
     settle(0, 0);
   }
 
@@ -2849,8 +2957,6 @@ class _NowPlayingPresentationState extends State<_NowPlayingPresentation>
   @override
   Widget build(BuildContext context) => Semantics(
     onDismiss: dismiss,
-    // Hero discovery starts inside the route's page subtree. Keep this
-    // gate here, so a closing cover cannot fly into a newly opened player.
     child: HeroMode(enabled: !closing, child: widget.child),
   );
 }
@@ -2890,6 +2996,7 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
     parent,
     lyricsMode,
     ValueNotifier<double>(0),
+    ValueNotifier<Rect?>(null),
     ValueNotifier<bool>(false),
   );
 
@@ -2900,6 +3007,7 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
     this.parent,
     this.lyricsMode,
     this.displacement,
+    this.windowBounds,
     ValueNotifier<bool> leavingPlayer,
   ) : leavingPlayer = leavingPlayer,
       super(
@@ -2908,6 +3016,8 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
         reverseTransitionDuration: duration,
         pageBuilder: (context, _, _) => _NowPlayingPresentation(
           displacement: displacement,
+          windowBounds: windowBounds,
+          sourceRect: parent?.sourceRect,
           onDismissStarted: () =>
               (ModalRoute.of(context) as _PlaybackDetailRoute)
                   .beginDragDismiss(),
@@ -2918,7 +3028,12 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
               : QueueScreen(library: library, player: player),
         ),
         transitionsBuilder: (context, animation, _, child) => AnimatedBuilder(
-          animation: Listenable.merge([animation, displacement, leavingPlayer]),
+          animation: Listenable.merge([
+            animation,
+            displacement,
+            windowBounds,
+            leavingPlayer,
+          ]),
           child: child,
           builder: (context, child) {
             final progress = Curves.easeInOutCubic.transform(animation.value);
@@ -2935,6 +3050,7 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
                     progress: 1,
                     sourceRect: parent.sourceRect,
                     displacement: displacement.value,
+                    boundsOverride: windowBounds.value,
                     drawDim: false,
                     pageTranslationKey: pageKey,
                     child: page,
@@ -2963,11 +3079,13 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
         ),
       ) {
     displacement.addListener(_mirrorParent);
+    windowBounds.addListener(_mirrorParent);
   }
 
   final NowPlayingRoute? parent;
   final bool lyricsMode;
   final ValueNotifier<double> displacement;
+  final ValueNotifier<Rect?> windowBounds;
   final ValueNotifier<bool> leavingPlayer;
   @override
   bool isDismissing = false;
@@ -3004,6 +3122,7 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
   void _mirrorParent() {
     final route = parent;
     if (route != null && route.isActive) {
+      route.windowBounds.value = windowBounds.value;
       route.displacement.value = displacement.value;
     }
   }
@@ -3011,10 +3130,15 @@ class _PlaybackDetailRoute extends PageRouteBuilder<void>
   @override
   void dispose() {
     displacement.removeListener(_mirrorParent);
+    windowBounds.removeListener(_mirrorParent);
     final route = parent;
-    if (route != null && route.isActive) route.displacement.value = 0;
+    if (route != null && route.isActive) {
+      route.windowBounds.value = null;
+      route.displacement.value = 0;
+    }
     super.dispose();
     displacement.dispose();
+    windowBounds.dispose();
     leavingPlayer.dispose();
   }
 }
