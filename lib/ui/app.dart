@@ -38,6 +38,8 @@ import 'playback_settings.dart';
 import 'tab_content_transition.dart';
 import 'backup_settings.dart';
 
+part 'now_playing_shell.dart';
+
 const accent = Color(0xffbded9a);
 const navigationAccent = Color(0xffff375f);
 const canvas = Color(0xff101612);
@@ -2080,41 +2082,6 @@ void showQuality(BuildContext context, Track track, {required String root}) {
 const _nowPlayingIvory = Colors.white;
 const _nowPlayingMuted = Color(0xb3ffffff);
 
-/// The full player artwork and its background share one transition rectangle.
-class _NowPlayingFullCoverArtwork extends StatelessWidget {
-  const _NowPlayingFullCoverArtwork({required this.track, required this.root});
-  final Track? track;
-  final String root;
-
-  @override
-  Widget build(BuildContext context) {
-    final screen = MediaQuery.sizeOf(context);
-    return SizedBox.expand(
-      key: const Key('now-playing-full-cover-artwork'),
-      child: _PlaybackCoverHero(
-        child: _PlaybackArtworkSurface(
-          backgroundFraction: 1,
-          artwork: Artwork(
-            track: track,
-            root: root,
-            size: NowPlayingLayout.artworkRect(screen).width,
-            cornerRadius: 0,
-            decodePixels: playbackArtworkPixels(
-              screen,
-              MediaQuery.devicePixelRatioOf(context),
-            ),
-            imageKey: const Key('now-playing-artwork-image'),
-            fit: BoxFit.contain,
-            alignment: Alignment.topCenter,
-            semanticLabel: '원본 앨범아트 전체',
-            errorArtwork: const _NowPlayingFallbackArt(),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 /// One clipped surface owns the image, its album-color blend and lower shade.
 /// The cover stays square while the shared rectangle changes aspect ratio.
 class _PlaybackArtworkSurface extends StatelessWidget {
@@ -2122,16 +2089,22 @@ class _PlaybackArtworkSurface extends StatelessWidget {
     super.key,
     required this.artwork,
     this.backgroundFraction = 0,
+    this.paintArtwork = true,
+    this.paintBase = true,
   });
   final Artwork artwork;
   final double backgroundFraction;
+  final bool paintArtwork;
+  final bool paintBase;
 
   @override
   Widget build(BuildContext context) => ClipRRect(
     key: const Key('playback-artwork-clip'),
     borderRadius: BorderRadius.circular(artwork.radius),
     child: backgroundFraction == 0
-        ? artwork
+        ? paintArtwork
+              ? artwork
+              : const SizedBox.expand()
         : LayoutBuilder(
             builder: (context, constraints) {
               final path = artwork.track?.artPath(artwork.root);
@@ -2139,13 +2112,14 @@ class _PlaybackArtworkSurface extends StatelessWidget {
               return Stack(
                 fit: StackFit.expand,
                 children: [
-                  Opacity(
-                    opacity: backgroundFraction,
-                    child: const ColoredBox(color: Color(0xff242a28)),
-                  ),
-                  if (path == null)
+                  if (paintBase)
+                    Opacity(
+                      opacity: backgroundFraction,
+                      child: const ColoredBox(color: Color(0xff242a28)),
+                    ),
+                  if (paintArtwork && path == null)
                     const _NowPlayingFallback()
-                  else
+                  else if (paintArtwork)
                     Positioned.fromRect(
                       rect: rect,
                       child: Artwork(
@@ -3149,6 +3123,11 @@ void _showPlaybackDetail(
   required SonoraPlayer player,
   required bool lyricsMode,
 }) {
+  final shell = context.findAncestorStateOfType<_NowPlayingState>();
+  if (shell != null) {
+    shell.selectPane(lyricsMode ? _PlaybackPane.lyrics : _PlaybackPane.queue);
+    return;
+  }
   final current = ModalRoute.of(context);
   final parent = current is NowPlayingRoute
       ? current
@@ -3169,474 +3148,6 @@ void _showPlaybackDetail(
     Navigator.of(context).pushReplacement<void, void>(route);
   } else {
     Navigator.of(context).push<void>(route);
-  }
-}
-
-class NowPlaying extends StatelessWidget {
-  const NowPlaying({super.key, required this.library, required this.player});
-  final Library library;
-  final SonoraPlayer player;
-
-  void _showQueue(BuildContext context) => _showPlaybackDetail(
-    context,
-    library: library,
-    player: player,
-    lyricsMode: false,
-  );
-
-  Future<void> _editTags(BuildContext context, Track track) async {
-    await showTrackTagEditor(
-      context,
-      library: library,
-      player: player,
-      track: track,
-    );
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final screen = MediaQuery.sizeOf(context);
-    final sidePadding = screen.width < 380 ? 24.0 : 32.0;
-    final statusBarInset = MediaQuery.viewPaddingOf(context).top;
-    return AnnotatedRegion<SystemUiOverlayStyle>(
-      value: SystemUiOverlayStyle.light.copyWith(
-        statusBarColor: Colors.transparent,
-        statusBarIconBrightness: Brightness.light,
-        statusBarBrightness: Brightness.dark,
-      ),
-      child: Scaffold(
-        backgroundColor: const Color(0xff242a28),
-        body: ListenableBuilder(
-          listenable: library,
-          builder: (context, _) => StreamBuilder<MediaItem?>(
-            stream: player.mediaItem,
-            initialData: player.mediaItem.value,
-            builder: (context, snapshot) {
-              final media = snapshot.data;
-              final track = media == null
-                  ? null
-                  : library.tracks
-                        .where((t) => t.id == media.extras?['trackId'])
-                        .firstOrNull;
-              return Stack(
-                fit: StackFit.expand,
-                children: [
-                  RepaintBoundary(
-                    child: _NowPlayingFullCoverArtwork(
-                      track: track,
-                      root: library.root,
-                    ),
-                  ),
-                  SafeArea(
-                    child: LayoutBuilder(
-                      builder: (context, constraints) {
-                        final detailGap = math.max(
-                          0.0,
-                          screen.height * NowPlayingLayout.titleTopFraction -
-                              statusBarInset -
-                              42,
-                        );
-                        final titleTop = statusBarInset + 42 + detailGap;
-                        final textWidth = math.min(
-                          540.0,
-                          screen.width - sidePadding * 2,
-                        );
-                        const tagButtonWidth = 38.0;
-                        const titleStyle = TextStyle(
-                          color: _nowPlayingIvory,
-                          fontSize: 22,
-                          height: 1.2,
-                          fontWeight: FontWeight.w700,
-                          letterSpacing: -.55,
-                        );
-                        const artistStyle = TextStyle(
-                          color: _nowPlayingMuted,
-                          fontSize: 17,
-                          height: 1.2,
-                        );
-                        double textHeight(
-                          String text,
-                          TextStyle style,
-                          int lines, {
-                          double? width,
-                        }) {
-                          final painter = TextPainter(
-                            text: TextSpan(
-                              text: text,
-                              style: DefaultTextStyle.of(context).style
-                                  .merge(style),
-                            ),
-                            textDirection: Directionality.of(context),
-                            textScaler: MediaQuery.textScalerOf(context),
-                            maxLines: lines,
-                            ellipsis: '…',
-                          )..layout(maxWidth: width ?? textWidth);
-                          final height = painter.height;
-                          painter.dispose();
-                          return height;
-                        }
-
-                        final headerHeight = math.max(
-                          textHeight(
-                                media?.title ?? '',
-                                titleStyle,
-                                2,
-                                width: textWidth - tagButtonWidth,
-                              ) +
-                              3 +
-                              textHeight(media?.artist ?? '', artistStyle, 1),
-                          screen.height * NowPlayingLayout.seekCenterFraction -
-                              titleTop -
-                              NowPlayingLayout.seekSliderHeight / 2,
-                        );
-                        final seekLabelsHeight =
-                            NowPlayingLayout.seekLabelsHeight(
-                              screen.height,
-                              MediaQuery.textScalerOf(context).scale(12) * 1.2,
-                            );
-                        final actionsGap = math.max(
-                          3.0,
-                          screen.height *
-                                  NowPlayingLayout.actionsCenterFraction -
-                              (titleTop +
-                                  headerHeight +
-                                  NowPlayingLayout.seekSliderHeight +
-                                  math.max(48.0, seekLabelsHeight) +
-                                  4 +
-                                  NowPlayingLayout.playbackControlsHeight +
-                                  NowPlayingLayout.actionsHeight / 2),
-                        );
-                        final actionsSidePadding =
-                            (screen.width *
-                                        NowPlayingLayout
-                                            .leftActionCenterFraction -
-                                    (screen.width - textWidth) / 2 -
-                                    NowPlayingLayout.actionsHeight / 2)
-                                .clamp(
-                                  0.0,
-                                  math.max(0.0, (textWidth - 144) / 2),
-                                )
-                                .toDouble();
-                        return SingleChildScrollView(
-                          child: ConstrainedBox(
-                            constraints: BoxConstraints(
-                              minHeight: constraints.maxHeight,
-                            ),
-                            child: Column(
-                              children: [
-                                const SizedBox(
-                                  width: 96,
-                                  height: 42,
-                                  key: Key('now-playing-close-area'),
-                                ),
-                                if (media == null)
-                                  const Padding(
-                                    padding: EdgeInsets.all(28),
-                                    child: Text('음악을 선택하세요'),
-                                  )
-                                else ...[
-                                  SizedBox(height: detailGap),
-                                  Padding(
-                                    padding: EdgeInsets.symmetric(
-                                      horizontal: sidePadding,
-                                    ),
-                                    child: ConstrainedBox(
-                                      constraints: const BoxConstraints(
-                                        maxWidth: 540,
-                                      ),
-                                      child: Column(
-                                        crossAxisAlignment:
-                                            CrossAxisAlignment.stretch,
-                                        children: [
-                                          SizedBox(
-                                            height: headerHeight,
-                                            child: Column(
-                                              crossAxisAlignment:
-                                                  CrossAxisAlignment.stretch,
-                                              children: [
-                                                Stack(
-                                                  clipBehavior: Clip.none,
-                                                  children: [
-                                                    Padding(
-                                                      padding:
-                                                          const EdgeInsets.only(
-                                                            right:
-                                                                tagButtonWidth,
-                                                          ),
-                                                      child: Column(
-                                                        crossAxisAlignment:
-                                                            CrossAxisAlignment
-                                                                .start,
-                                                        children: [
-                                                          Text(
-                                                            media.title,
-                                                            maxLines: 2,
-                                                            overflow:
-                                                                TextOverflow
-                                                                    .ellipsis,
-                                                            style: titleStyle,
-                                                          ),
-                                                          const SizedBox(
-                                                            height: 3,
-                                                          ),
-                                                          Text(
-                                                            media.artist ?? '',
-                                                            maxLines: 1,
-                                                            overflow:
-                                                                TextOverflow
-                                                                    .ellipsis,
-                                                            style: artistStyle,
-                                                          ),
-                                                        ],
-                                                      ),
-                                                    ),
-                                                    Positioned(
-                                                      top: 0,
-                                                      bottom: 0,
-                                                      right: 0,
-                                                      width: tagButtonWidth,
-                                                      child: IconButton(
-                                                        key: const Key(
-                                                          'now-playing-tag-editor',
-                                                        ),
-                                                        tooltip: '태그 편집',
-                                                        padding:
-                                                            EdgeInsets.zero,
-                                                        style: IconButton.styleFrom(
-                                                          minimumSize:
-                                                              Size.zero,
-                                                          tapTargetSize:
-                                                              MaterialTapTargetSize
-                                                                  .shrinkWrap,
-                                                        ),
-                                                        constraints:
-                                                            const BoxConstraints.tightFor(
-                                                              width:
-                                                                  tagButtonWidth,
-                                                              height: 44,
-                                                            ),
-                                                        alignment: Alignment
-                                                            .centerRight,
-                                                        color: _nowPlayingMuted,
-                                                        iconSize: 22,
-                                                        onPressed: track == null
-                                                            ? null
-                                                            : () => _editTags(
-                                                                context,
-                                                                track,
-                                                              ),
-                                                        icon: const Icon(
-                                                          Icons.info_outline,
-                                                        ),
-                                                      ),
-                                                    ),
-                                                  ],
-                                                ),
-                                              ],
-                                            ),
-                                          ),
-                                          SeekBar(
-                                            player: player,
-                                            duration:
-                                                media.duration ?? Duration.zero,
-                                            track: track,
-                                            root: library.root,
-                                            showThumb: false,
-                                          ),
-                                          const SizedBox(height: 4),
-                                          SizedBox(
-                                            height: NowPlayingLayout
-                                                .playbackControlsHeight,
-                                            child: Row(
-                                              mainAxisAlignment:
-                                                  MainAxisAlignment.spaceEvenly,
-                                              children: [
-                                                IconButton(
-                                                  tooltip: '이전 곡',
-                                                  color: _nowPlayingIvory,
-                                                  iconSize: 50,
-                                                  onPressed:
-                                                      player.skipToPrevious,
-                                                  icon: const Icon(
-                                                    Icons.fast_rewind_rounded,
-                                                  ),
-                                                ),
-                                                PlayButton(
-                                                  player: player,
-                                                  large: true,
-                                                  bare: true,
-                                                ),
-                                                IconButton(
-                                                  tooltip: '다음 곡',
-                                                  color: _nowPlayingIvory,
-                                                  iconSize: 50,
-                                                  onPressed: player.skipToNext,
-                                                  icon: const Icon(
-                                                    Icons.fast_forward_rounded,
-                                                  ),
-                                                ),
-                                              ],
-                                            ),
-                                          ),
-                                          SizedBox(height: actionsGap),
-                                          StreamBuilder<PlaybackState>(
-                                            stream: player.controlsState,
-                                            builder: (context, snapshot) {
-                                              final state = snapshot.data;
-                                              return Padding(
-                                                padding: EdgeInsets.symmetric(
-                                                  horizontal:
-                                                      actionsSidePadding,
-                                                ),
-                                                child: SizedBox(
-                                                  height: NowPlayingLayout
-                                                      .actionsHeight,
-                                                  child: Row(
-                                                    key: const Key(
-                                                      'now-playing-actions',
-                                                    ),
-                                                    mainAxisAlignment:
-                                                        MainAxisAlignment
-                                                            .spaceBetween,
-                                                    children: [
-                                                      LyricsButton(
-                                                        buttonKey: const Key(
-                                                          'now-playing-lyrics',
-                                                        ),
-                                                        track: track,
-                                                        root: library.root,
-                                                        color: _nowPlayingMuted,
-                                                        onOpen: () =>
-                                                            _showPlaybackDetail(
-                                                              context,
-                                                              library: library,
-                                                              player: player,
-                                                              lyricsMode: true,
-                                                            ),
-                                                      ),
-                                                      IconButton(
-                                                        key: const Key(
-                                                          'now-playing-queue',
-                                                        ),
-                                                        constraints:
-                                                            const BoxConstraints.tightFor(
-                                                              width: 48,
-                                                              height: 48,
-                                                            ),
-                                                        tooltip: '재생 대기열',
-                                                        color: _nowPlayingMuted,
-                                                        onPressed: () =>
-                                                            _showQueue(context),
-                                                        icon: const Icon(
-                                                          Icons
-                                                              .queue_music_rounded,
-                                                        ),
-                                                      ),
-                                                      IconButton(
-                                                        key: const Key(
-                                                          'now-playing-repeat',
-                                                        ),
-                                                        constraints:
-                                                            const BoxConstraints.tightFor(
-                                                              width: 48,
-                                                              height: 48,
-                                                            ),
-                                                        tooltip:
-                                                            '반복: ${state?.repeatMode.name ?? 'none'}',
-                                                        color:
-                                                            state?.repeatMode ==
-                                                                AudioServiceRepeatMode
-                                                                    .none
-                                                            ? _nowPlayingMuted
-                                                            : _nowPlayingIvory,
-                                                        onPressed:
-                                                            playbackModesAvailable(
-                                                              player,
-                                                              state,
-                                                            )
-                                                            ? () => player.setRepeatMode(
-                                                                switch (state
-                                                                    ?.repeatMode) {
-                                                                  AudioServiceRepeatMode
-                                                                      .none =>
-                                                                    AudioServiceRepeatMode
-                                                                        .all,
-                                                                  AudioServiceRepeatMode
-                                                                      .all =>
-                                                                    AudioServiceRepeatMode
-                                                                        .one,
-                                                                  _ =>
-                                                                    AudioServiceRepeatMode
-                                                                        .none,
-                                                                },
-                                                              )
-                                                            : null,
-                                                        icon: Icon(
-                                                          state?.repeatMode ==
-                                                                  AudioServiceRepeatMode
-                                                                      .one
-                                                              ? Icons
-                                                                    .repeat_one_rounded
-                                                              : Icons
-                                                                    .repeat_rounded,
-                                                        ),
-                                                      ),
-                                                    ],
-                                                  ),
-                                                ),
-                                              );
-                                            },
-                                          ),
-                                          StreamBuilder<PlaybackState>(
-                                            stream: player.controlsState,
-                                            builder: (context, snapshot) {
-                                              final state = snapshot.data;
-                                              if (state?.processingState ==
-                                                  AudioProcessingState.error) {
-                                                return Padding(
-                                                  padding: const EdgeInsets.all(
-                                                    12,
-                                                  ),
-                                                  child: Text(
-                                                    state?.errorMessage ??
-                                                        '재생 오류',
-                                                    style: const TextStyle(
-                                                      color:
-                                                          Colors.orangeAccent,
-                                                    ),
-                                                  ),
-                                                );
-                                              }
-                                              return const SizedBox.shrink();
-                                            },
-                                          ),
-                                          const SizedBox.shrink(),
-                                        ],
-                                      ),
-                                    ),
-                                  ),
-                                ],
-                              ],
-                            ),
-                          ),
-                        );
-                      },
-                    ),
-                  ),
-                  Positioned(
-                    top: 0,
-                    left: 0,
-                    right: 0,
-                    height: screen.height * .55,
-                    child: const _NowPlayingDragRegion(),
-                  ),
-                ],
-              );
-            },
-          ),
-        ),
-      ),
-    );
   }
 }
 
@@ -3836,23 +3347,39 @@ class _SeekBarState extends State<SeekBar> {
 
 /// Full-screen Up Next view, sharing the approved transport positions.
 class QueueScreen extends StatelessWidget {
-  const QueueScreen({super.key, required this.library, required this.player});
+  const QueueScreen({
+    super.key,
+    required this.library,
+    required this.player,
+    this.embedded = false,
+  });
   final Library library;
   final SonoraPlayer player;
+  final bool embedded;
   @override
-  Widget build(BuildContext context) =>
-      _PlaybackDetailsScreen(library: library, player: player);
+  Widget build(BuildContext context) => _PlaybackDetailsScreen(
+    library: library,
+    player: player,
+    embedded: embedded,
+  );
 }
 
 class LyricsScreen extends StatelessWidget {
-  const LyricsScreen({super.key, required this.library, required this.player});
+  const LyricsScreen({
+    super.key,
+    required this.library,
+    required this.player,
+    this.embedded = false,
+  });
   final Library library;
   final SonoraPlayer player;
+  final bool embedded;
   @override
   Widget build(BuildContext context) => _PlaybackDetailsScreen(
     library: library,
     player: player,
     lyricsMode: true,
+    embedded: embedded,
   );
 }
 
@@ -3861,8 +3388,10 @@ class _PlaybackDetailsScreen extends StatelessWidget {
     required this.library,
     required this.player,
     this.lyricsMode = false,
+    this.embedded = false,
   });
   final bool lyricsMode;
+  final bool embedded;
   final Library library;
   final SonoraPlayer player;
 
@@ -3956,79 +3485,84 @@ class _PlaybackDetailsScreen extends StatelessWidget {
             return AnnotatedRegion<SystemUiOverlayStyle>(
               value: SystemUiOverlayStyle.light,
               child: Scaffold(
-                backgroundColor: const Color(0xff333b39),
+                backgroundColor: embedded
+                    ? Colors.transparent
+                    : const Color(0xff333b39),
                 body: Stack(
                   children: [
-                    Positioned.fill(
-                      child: RepaintBoundary(
-                        child: ArtworkColorBackground(
-                          path: track?.artPath(library.root),
+                    if (!embedded)
+                      Positioned.fill(
+                        child: RepaintBoundary(
+                          child: ArtworkColorBackground(
+                            path: track?.artPath(library.root),
+                          ),
                         ),
                       ),
-                    ),
-                    Positioned(
-                      top: safeTop,
-                      left: (screen.width - 96) / 2,
-                      child: SizedBox(
-                        width: 96,
-                        height: 42,
-                        key: const Key('queue-close'),
-                      ),
-                    ),
-                    Positioned(
-                      top: headerTop,
-                      left: left,
-                      width: width,
-                      child: Row(
-                        key: Key(
-                          lyricsMode
-                              ? 'lyrics-current-track'
-                              : 'queue-current-track',
+                    if (!embedded)
+                      Positioned(
+                        top: safeTop,
+                        left: (screen.width - 96) / 2,
+                        child: SizedBox(
+                          width: 96,
+                          height: 42,
+                          key: const Key('queue-close'),
                         ),
-                        children: [
-                          _PlaybackCoverHero(
-                            child: _PlaybackArtworkSurface(
-                              artwork: Artwork(
-                                track: track,
-                                root: library.root,
-                                size: 56,
-                                decodePixels: playbackArtworkPixels(
-                                  screen,
-                                  MediaQuery.devicePixelRatioOf(context),
+                      ),
+                    if (!embedded)
+                      Positioned(
+                        top: headerTop,
+                        left: left,
+                        width: width,
+                        child: Row(
+                          key: Key(
+                            lyricsMode
+                                ? 'lyrics-current-track'
+                                : 'queue-current-track',
+                          ),
+                          children: [
+                            _PlaybackCoverHero(
+                              child: _PlaybackArtworkSurface(
+                                artwork: Artwork(
+                                  track: track,
+                                  root: library.root,
+                                  size: 56,
+                                  decodePixels: playbackArtworkPixels(
+                                    screen,
+                                    MediaQuery.devicePixelRatioOf(context),
+                                  ),
                                 ),
                               ),
                             ),
-                          ),
-                          const SizedBox(width: 12),
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  media?.title ?? '재생 중인 곡 없음',
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.w600,
+                            const SizedBox(width: 12),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    media?.title ?? '재생 중인 곡 없음',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(
+                                      color: Colors.white,
+                                      fontSize: 16,
+                                      fontWeight: FontWeight.w600,
+                                    ),
                                   ),
-                                ),
-                                Text(
-                                  media?.artist ?? '',
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(
-                                    color: _nowPlayingMuted,
-                                    fontSize: 13,
+                                  Text(
+                                    media?.artist ?? '',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(
+                                      color: _nowPlayingMuted,
+                                      fontSize: 13,
+                                    ),
                                   ),
-                                ),
-                              ],
+                                ],
+                              ),
                             ),
-                          ),
-                        ],
+                          ],
+                        ),
                       ),
-                    ),
                     if (!lyricsMode)
                       Positioned(
                         top: headerTop + 56 + 16,
@@ -4243,160 +3777,169 @@ class _PlaybackDetailsScreen extends StatelessWidget {
                               ),
                       ),
                     ),
-                    Positioned(
-                      top: seekTop,
-                      left: left,
-                      width: width,
-                      child: Column(
-                        children: [
-                          SeekBar(
-                            player: player,
-                            duration: media?.duration ?? Duration.zero,
-                            track: track,
-                            root: library.root,
-                            showThumb: false,
-                          ),
-                          const SizedBox(height: 4),
-                          SizedBox(
-                            height: 76,
-                            child: Row(
-                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                              children: [
-                                IconButton(
-                                  tooltip: '이전 곡',
-                                  color: Colors.white,
-                                  iconSize: 50,
-                                  onPressed: player.skipToPrevious,
-                                  icon: const Icon(Icons.fast_rewind_rounded),
-                                ),
-                                PlayButton(
-                                  player: player,
-                                  large: true,
-                                  bare: true,
-                                ),
-                                IconButton(
-                                  tooltip: '다음 곡',
-                                  color: Colors.white,
-                                  iconSize: 50,
-                                  onPressed: player.skipToNext,
-                                  icon: const Icon(Icons.fast_forward_rounded),
-                                ),
-                              ],
+                    if (!embedded)
+                      Positioned(
+                        top: seekTop,
+                        left: left,
+                        width: width,
+                        child: Column(
+                          children: [
+                            SeekBar(
+                              player: player,
+                              duration: media?.duration ?? Duration.zero,
+                              track: track,
+                              root: library.root,
+                              showThumb: false,
                             ),
-                          ),
-                          SizedBox(height: actionsGap),
-                          Padding(
-                            padding: EdgeInsets.symmetric(
-                              horizontal: actionInset,
-                            ),
-                            child: SizedBox(
-                              height: 48,
+                            const SizedBox(height: 4),
+                            SizedBox(
+                              height: 76,
                               child: Row(
                                 mainAxisAlignment:
-                                    MainAxisAlignment.spaceBetween,
+                                    MainAxisAlignment.spaceEvenly,
                                 children: [
-                                  if (lyricsMode)
+                                  IconButton(
+                                    tooltip: '이전 곡',
+                                    color: Colors.white,
+                                    iconSize: 50,
+                                    onPressed: player.skipToPrevious,
+                                    icon: const Icon(Icons.fast_rewind_rounded),
+                                  ),
+                                  PlayButton(
+                                    player: player,
+                                    large: true,
+                                    bare: true,
+                                  ),
+                                  IconButton(
+                                    tooltip: '다음 곡',
+                                    color: Colors.white,
+                                    iconSize: 50,
+                                    onPressed: player.skipToNext,
+                                    icon: const Icon(
+                                      Icons.fast_forward_rounded,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                            SizedBox(height: actionsGap),
+                            Padding(
+                              padding: EdgeInsets.symmetric(
+                                horizontal: actionInset,
+                              ),
+                              child: SizedBox(
+                                height: 48,
+                                child: Row(
+                                  mainAxisAlignment:
+                                      MainAxisAlignment.spaceBetween,
+                                  children: [
+                                    if (lyricsMode)
+                                      IconButton(
+                                        key: const Key('lyrics-active-button'),
+                                        tooltip: '가사 닫기',
+                                        constraints:
+                                            const BoxConstraints.tightFor(
+                                              width: 48,
+                                              height: 48,
+                                            ),
+                                        style: IconButton.styleFrom(
+                                          foregroundColor: const Color(
+                                            0xff28243b,
+                                          ),
+                                          backgroundColor: const Color(
+                                            0xbfffffff,
+                                          ),
+                                        ),
+                                        onPressed: () => Navigator.pop(context),
+                                        icon: const Icon(Icons.lyrics_outlined),
+                                      )
+                                    else
+                                      LyricsButton(
+                                        buttonKey: const Key('queue-lyrics'),
+                                        track: track,
+                                        root: library.root,
+                                        color: _nowPlayingMuted,
+                                        onOpen: () => _showPlaybackDetail(
+                                          context,
+                                          library: library,
+                                          player: player,
+                                          lyricsMode: true,
+                                        ),
+                                      ),
                                     IconButton(
-                                      key: const Key('lyrics-active-button'),
-                                      tooltip: '가사 닫기',
+                                      tooltip: lyricsMode
+                                          ? '재생 대기열'
+                                          : '재생 대기열 닫기',
+                                      key: Key(
+                                        lyricsMode
+                                            ? 'lyrics-queue-button'
+                                            : 'queue-active-button',
+                                      ),
                                       constraints:
                                           const BoxConstraints.tightFor(
                                             width: 48,
                                             height: 48,
                                           ),
                                       style: IconButton.styleFrom(
-                                        foregroundColor: const Color(
-                                          0xff28243b,
-                                        ),
-                                        backgroundColor: const Color(
-                                          0xbfffffff,
-                                        ),
+                                        foregroundColor: lyricsMode
+                                            ? _nowPlayingMuted
+                                            : const Color(0xff28243b),
+                                        backgroundColor: lyricsMode
+                                            ? Colors.transparent
+                                            : const Color(0xbfffffff),
                                       ),
-                                      onPressed: () => Navigator.pop(context),
-                                      icon: const Icon(Icons.lyrics_outlined),
-                                    )
-                                  else
-                                    LyricsButton(
-                                      buttonKey: const Key('queue-lyrics'),
-                                      track: track,
-                                      root: library.root,
-                                      color: _nowPlayingMuted,
-                                      onOpen: () => _showPlaybackDetail(
-                                        context,
-                                        library: library,
-                                        player: player,
-                                        lyricsMode: true,
+                                      onPressed: () => lyricsMode
+                                          ? _showPlaybackDetail(
+                                              context,
+                                              library: library,
+                                              player: player,
+                                              lyricsMode: false,
+                                            )
+                                          : Navigator.pop(context),
+                                      icon: const Icon(
+                                        Icons.queue_music_rounded,
                                       ),
                                     ),
-                                  IconButton(
-                                    tooltip: lyricsMode
-                                        ? '재생 대기열'
-                                        : '재생 대기열 닫기',
-                                    key: Key(
-                                      lyricsMode
-                                          ? 'lyrics-queue-button'
-                                          : 'queue-active-button',
+                                    IconButton(
+                                      key: const Key('queue-repeat'),
+                                      tooltip:
+                                          '반복: ${state?.repeatMode.name ?? 'none'}',
+                                      color: repeated
+                                          ? _nowPlayingIvory
+                                          : _nowPlayingMuted,
+                                      constraints:
+                                          const BoxConstraints.tightFor(
+                                            width: 48,
+                                            height: 48,
+                                          ),
+                                      onPressed:
+                                          playbackModesAvailable(player, state)
+                                          ? () => player.setRepeatMode(
+                                              switch (state?.repeatMode ??
+                                                  AudioServiceRepeatMode.none) {
+                                                AudioServiceRepeatMode.none =>
+                                                  AudioServiceRepeatMode.all,
+                                                AudioServiceRepeatMode.all =>
+                                                  AudioServiceRepeatMode.one,
+                                                _ =>
+                                                  AudioServiceRepeatMode.none,
+                                              },
+                                            )
+                                          : null,
+                                      icon: Icon(
+                                        state?.repeatMode ==
+                                                AudioServiceRepeatMode.one
+                                            ? Icons.repeat_one_rounded
+                                            : Icons.repeat_rounded,
+                                      ),
                                     ),
-                                    constraints: const BoxConstraints.tightFor(
-                                      width: 48,
-                                      height: 48,
-                                    ),
-                                    style: IconButton.styleFrom(
-                                      foregroundColor: lyricsMode
-                                          ? _nowPlayingMuted
-                                          : const Color(0xff28243b),
-                                      backgroundColor: lyricsMode
-                                          ? Colors.transparent
-                                          : const Color(0xbfffffff),
-                                    ),
-                                    onPressed: () => lyricsMode
-                                        ? _showPlaybackDetail(
-                                            context,
-                                            library: library,
-                                            player: player,
-                                            lyricsMode: false,
-                                          )
-                                        : Navigator.pop(context),
-                                    icon: const Icon(Icons.queue_music_rounded),
-                                  ),
-                                  IconButton(
-                                    key: const Key('queue-repeat'),
-                                    tooltip:
-                                        '반복: ${state?.repeatMode.name ?? 'none'}',
-                                    color: repeated
-                                        ? _nowPlayingIvory
-                                        : _nowPlayingMuted,
-                                    constraints: const BoxConstraints.tightFor(
-                                      width: 48,
-                                      height: 48,
-                                    ),
-                                    onPressed:
-                                        playbackModesAvailable(player, state)
-                                        ? () => player.setRepeatMode(
-                                            switch (state?.repeatMode ??
-                                                AudioServiceRepeatMode.none) {
-                                              AudioServiceRepeatMode.none =>
-                                                AudioServiceRepeatMode.all,
-                                              AudioServiceRepeatMode.all =>
-                                                AudioServiceRepeatMode.one,
-                                              _ => AudioServiceRepeatMode.none,
-                                            },
-                                          )
-                                        : null,
-                                    icon: Icon(
-                                      state?.repeatMode ==
-                                              AudioServiceRepeatMode.one
-                                          ? Icons.repeat_one_rounded
-                                          : Icons.repeat_rounded,
-                                    ),
-                                  ),
-                                ],
+                                  ],
+                                ),
                               ),
                             ),
-                          ),
-                        ],
+                          ],
+                        ),
                       ),
-                    ),
                     Positioned(
                       top: 0,
                       left: 0,
